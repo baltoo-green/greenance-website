@@ -52,6 +52,11 @@ belongs to the site and must be re-applied on top of it:
   letters sit on the same vertical axis as the menu links and the demo button;
   footer logo `assets/logo-footer.webp`; `__gnBrand` uses `logo-dark-crop.webp`
   and `logo-white.webp`
+- favicon: the "G" and green dot cut from `logo-dark-strong.png`, dot at
+  mid-height of the G as in the logo, on a white square. Files at the site
+  root: `favicon.ico` (16, 32, 48), `favicon-96x96.png`, `icon-192.png`,
+  `apple-touch-icon.png` (180); four `<link>` tags after the viewport meta in
+  the 13 pages. No sharper source exists (logo is 1064x230), so no 512 size
 - performance: the five head scripts are `defer` and `<style>x-dc{display:none!important}</style>`
   hides the raw template until the runtime renders it
 - footer: privacy policy link, "Mentions légales", "Gérer les cookies"
