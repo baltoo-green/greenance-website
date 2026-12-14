@@ -155,7 +155,7 @@ body{margin:0;background:#F6F8F4 !important;font-family:'Inter',system-ui,sans-s
           <span data-i18n="artEyebrow" style="font-family:'Plus Jakarta Sans',sans-serif;font-size:14px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#5A9E6F;">Données personnelles</span>
         </div>
         <h1 data-i18n="artTitle" style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:clamp(34px,5vw,58px);line-height:1.06;letter-spacing:-0.035em;margin:0 0 16px;text-wrap:balance;">Politique de confidentialité</h1>
-        <p data-i18n="artSub" style="font-size:16.5px;line-height:1.6;color:#6B7280;margin:0;max-width:560px;margin-left:auto;margin-right:auto;text-wrap:pretty;">Dernière mise à jour : 24 septembre 2026</p>
+        <p data-i18n="artSub" style="font-size:16.5px;line-height:1.6;color:#6B7280;margin:0;max-width:560px;margin-left:auto;margin-right:auto;text-wrap:pretty;">Dernière mise à jour : 14 décembre 2026</p>
       </div>
     </div>
   </section>
@@ -184,7 +184,8 @@ body{margin:0;background:#F6F8F4 !important;font-family:'Inter',system-ui,sans-s
 <strong>Destinataire :</strong> Vercel Inc.</p></div>
 
 <div class="card"><h3>Statistiques de fréquentation sans cookie (PostHog)</h3>
-<p><strong>Données :</strong> pages consultées, source de la visite (y compris le code de campagne figurant dans l'adresse, par exemple celui d'un courrier), types d'appareil et de navigateur, localisation approximative, et le fait qu'une démonstration a été réservée. Aucun cookie n'est déposé et aucun identifiant persistant ne permet de vous reconnaître d'une visite à l'autre.<br>
+<p><strong>Données :</strong> pages consultées, source de la visite (y compris le code de campagne figurant dans l'adresse, par exemple celui d'un courrier), types d'appareil, de navigateur et de système d'exploitation, langue et fuseau horaire du navigateur, et le fait qu'une démonstration a été réservée. PostHog ne dépose aucun cookie et n'enregistre rien dans votre navigateur.<br>
+<strong>Comptage des visiteurs :</strong> PostHog calcule sur ses serveurs une empreinte à partir de votre adresse IP, de votre navigateur, du nom de notre site et d'une clé aléatoire qui change chaque jour. Cette empreinte permet de relier vos visites d'une même journée, mais pas d'un jour à l'autre. Votre adresse IP n'est pas conservée dans ces statistiques, et la clé est supprimée une fois les données de la journée traitées.<br>
 <strong>Finalité :</strong> mesurer l'audience du site et l'efficacité de nos campagnes.<br>
 <strong>Base légale :</strong> intérêt légitime (art. 6.1.f RGPD).<br>
 <strong>Destinataire :</strong> PostHog Inc., données hébergées dans l'Union européenne.</p></div>
@@ -260,7 +261,8 @@ body{margin:0;background:#F6F8F4 !important;font-family:'Inter',system-ui,sans-s
 <strong>Recipient:</strong> Vercel Inc.</p></div>
 
 <div class="card"><h3>Cookieless visit statistics (PostHog)</h3>
-<p><strong>Data:</strong> pages viewed, source of the visit (including any campaign code in the address, for example from a letter), device and browser types, approximate location, and whether a demo was booked. No cookie is set and no persistent identifier can recognise you from one visit to the next.<br>
+<p><strong>Data:</strong> pages viewed, source of the visit (including any campaign code in the address, for example from a letter), device, browser and operating system types, browser language and time zone, and whether a demo was booked. PostHog sets no cookie and stores nothing in your browser.<br>
+<strong>Visitor counting:</strong> PostHog calculates a hash on its servers from your IP address, your browser, our website's name and a random key that changes every day. This hash can link your visits within the same day, but not from one day to the next. Your IP address is not kept in these statistics, and the key is deleted once the day's data has been processed.<br>
 <strong>Purpose:</strong> measure the website's audience and the effectiveness of our campaigns.<br>
 <strong>Legal basis:</strong> legitimate interest (Art. 6(1)(f) GDPR).<br>
 <strong>Recipient:</strong> PostHog Inc., data hosted in the European Union.</p></div>
@@ -360,7 +362,7 @@ class Component extends DCLogic {
       navSolution:"La Solution", 
       footColPlatform:"Plateforme", footColCompany:"Entreprise", footAll:"Tous les articles", footGlossary:"Glossaire", 
       navPlatform:"Plateforme", navWhy:"Pourquoi Greenance", navAbout:"À propos", navMethod:"Méthodologie", navFaq:"FAQ", navResources:"Ressources", demoCta:"Réserver une démo",
-      pageTitle:"Politique de Confidentialité et Cookies | Greenance", artEyebrow:"Données personnelles", artTitle:"Politique de confidentialité", artSub:"Dernière mise à jour : 24 septembre 2026",
+      pageTitle:"Politique de Confidentialité et Cookies | Greenance", artEyebrow:"Données personnelles", artTitle:"Politique de confidentialité", artSub:"Dernière mise à jour : 14 décembre 2026",
       footTagline:"Le risque nature au niveau du site.", footPlatform:"Plateforme", footMethod:"Méthodologie", footFaq:"FAQ", footResources:"Ressources", footAbout:"À propos", footPrivacy:"Politique de confidentialité", footLegal:"Mentions légales", footCookies:"Gérer les cookies",
       footRights:"© 2026 Greenance SAS. Tous droits réservés."
     },
@@ -368,7 +370,7 @@ class Component extends DCLogic {
       navSolution:"The Solution", 
       footColPlatform:"Platform", footColCompany:"Company", footAll:"All articles", footGlossary:"Glossary", 
       navPlatform:"Platform", navWhy:"Why Greenance", navAbout:"About", navMethod:"Methodology", navFaq:"FAQ", navResources:"Resources", demoCta:"Book a demo",
-      pageTitle:"Privacy and Cookie Policy | Greenance", artEyebrow:"Personal data", artTitle:"Privacy policy", artSub:"Last updated: 24 September 2026",
+      pageTitle:"Privacy and Cookie Policy | Greenance", artEyebrow:"Personal data", artTitle:"Privacy policy", artSub:"Last updated: 14 December 2026",
       footTagline:"Nature risk at the site level.", footPlatform:"Platform", footMethod:"Methodology", footFaq:"FAQ", footResources:"Resources", footAbout:"About", footPrivacy:"Privacy policy", footLegal:"Legal notice", footCookies:"Manage cookies",
       footRights:"© 2026 Greenance SAS. All rights reserved."
     }
