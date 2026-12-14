@@ -2,21 +2,28 @@
 # Le code exécuté est toujours celui de main : la proposition n'apporte qu'un fichier de texte (JSON).
 name: Publier un article
 on:
-  pull_request_target:
-    types: [opened, synchronize, reopened]
+  workflow_run:
+    workflows: [Article proposé]
+    types: [completed]
 permissions:
   contents: write
   pull-requests: write
 concurrency: publier-article
+defaults:
+  run:
+    shell: bash
 jobs:
   publier:
-    if: github.event.pull_request.head.repo.full_name == github.repository && startsWith(github.head_ref, 'claude/article-')
+    if: >-
+      github.event.workflow_run.event == 'pull_request' &&
+      github.event.workflow_run.head_repository.full_name == github.repository &&
+      startsWith(github.event.workflow_run.head_branch, 'claude/article-')
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
       GH_TOKEN: ${{ github.token }}
-      PR: ${{ github.event.pull_request.number }}
-      SHA: ${{ github.event.pull_request.head.sha }}
+      BRANCHE: ${{ github.event.workflow_run.head_branch }}
+      SHA: ${{ github.event.workflow_run.head_sha }}
     steps:
       - uses: actions/checkout@v4
         with: { ref: main, fetch-depth: 0 }
@@ -38,11 +45,17 @@ jobs:
           git show "$SHA:redaction/contenus/$SLUG.json" > "redaction/contenus/$SLUG.json"
           [ "$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["slug"])' "redaction/contenus/$SLUG.json")" = "$SLUG" ]
           python3 redaction/build.py
-          python3 redaction/controle.py "$SLUG"
+          python3 redaction/controle.py "$SLUG" | tee /tmp/controle
           git add -A && git diff --cached --exit-code "$SHA" -- redaction/contenus articles sitemap.xml llms.txt
       - name: Mettre en ligne
-        run: gh pr merge "$PR" --squash --match-head-commit "$SHA"
+        run: gh pr merge "$BRANCHE" --squash --match-head-commit "$SHA"
       - name: Vérifier que la page est vraiment en ligne
         run: |
           for i in $(seq 1 20); do curl -fsS "https://greenance.fr/articles/$SLUG.html" -o /dev/null && exit 0; sleep 15; done
           echo "La page n'est pas en ligne après 5 minutes"; exit 1
+      - name: Expliquer un refus
+        if: failure()
+        run: |
+          { echo "Contrôle automatique : article non publié."; echo '```'; cat /tmp/controle 2>/dev/null || cat /tmp/fichiers 2>/dev/null || true; echo '```'
+            echo "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"; } > /tmp/message
+          gh pr comment "$BRANCHE" --body-file /tmp/message
