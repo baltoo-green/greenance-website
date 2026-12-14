@@ -1,0 +1,48 @@
+# Publie seul un article si tous les contrôles passent. Sinon la proposition reste ouverte.
+# Le code exécuté est toujours celui de main : la proposition n'apporte qu'un fichier de texte (JSON).
+name: Publier un article
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened]
+permissions:
+  contents: write
+  pull-requests: write
+concurrency: publier-article
+jobs:
+  publier:
+    if: github.event.pull_request.head.repo.full_name == github.repository && startsWith(github.head_ref, 'claude/article-')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PR: ${{ github.event.pull_request.number }}
+      SHA: ${{ github.event.pull_request.head.sha }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main, fetch-depth: 0 }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+      - name: Un seul article, aucun autre fichier touché
+        run: |
+          git fetch -q origin "$SHA"
+          git diff --name-status "origin/main...$SHA" > /tmp/fichiers
+          cat /tmp/fichiers
+          nouveau=$(sed -nE 's#^A[[:space:]]+(redaction/contenus/[a-z0-9-]+\.json)$#\1#p' /tmp/fichiers)
+          [ "$(printf '%s\n' "$nouveau" | grep -c .)" = 1 ]
+          slug=$(basename "$nouveau" .json)
+          permis="^A[[:space:]]+(redaction/contenus/$slug\.json|articles/$slug\.html)$|^M[[:space:]]+(sitemap\.xml|llms\.txt)$"
+          if grep -vE "$permis" /tmp/fichiers; then echo "Fichier interdit"; exit 1; fi
+          echo "SLUG=$slug" >> "$GITHUB_ENV"
+      - name: Refabriquer la page avec le code de main, puis contrôler
+        run: |
+          mkdir -p redaction/contenus
+          git show "$SHA:redaction/contenus/$SLUG.json" > "redaction/contenus/$SLUG.json"
+          [ "$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["slug"])' "redaction/contenus/$SLUG.json")" = "$SLUG" ]
+          python3 redaction/build.py
+          python3 redaction/controle.py "$SLUG"
+          git add -A && git diff --cached --exit-code "$SHA" -- redaction/contenus articles sitemap.xml llms.txt
+      - name: Mettre en ligne
+        run: gh pr merge "$PR" --squash --match-head-commit "$SHA"
+      - name: Vérifier que la page est vraiment en ligne
+        run: |
+          for i in $(seq 1 20); do curl -fsS "https://greenance.fr/articles/$SLUG.html" -o /dev/null && exit 0; sleep 15; done
+          echo "La page n'est pas en ligne après 5 minutes"; exit 1
