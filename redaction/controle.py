@@ -20,6 +20,19 @@ INTERDITS = [  # ce que Greenance ne dit jamais d'elle-même (voir llms.txt)
 UNITE = r"(?:%|€|euros?|m³|m3|km|litres?|L\b|milliards?|millions?|Md|jours?|mois|ans?\b|fois|°C|degrés?)"
 CHIFFRE = re.compile(rf"(?<![\w/°])(\d[\d\s  ]*(?:[.,]\d+)?)\s*({UNITE})", re.I)
 
+# Seules ces balises sont permises, écrites exactement ainsi. Tout autre « < » est refusé, dans tous les champs.
+TEXTE = re.compile(r'</?(?:strong|em)>|</a>|<a href="(?:https://|/)[^"<>\s]*"(?: target="_blank" rel="noopener")?>')
+DESSIN = re.compile(r"""</?(?:svg|g|path|rect|circle|ellipse|line|polyline|polygon|text|tspan|title)(?:\s+(?!on|href|xlink|style)[a-zA-Z][\w:-]*="[^"<>]*")*\s*/?>""")
+
+
+def chaines(x, cle=""):
+    """Toutes les chaînes du fichier, avec le nom du champ qui les contient."""
+    if isinstance(x, str): yield cle, x
+    elif isinstance(x, dict):
+        for k, v in x.items(): yield k, k; yield from chaines(v, k)
+    elif isinstance(x, list):
+        for v in x: yield from chaines(v, cle)
+
 
 def norm(s):
     s = html.unescape(s).replace("’", "'").replace("ʼ", "'").replace("­", "").replace("m³", "m3")
@@ -84,7 +97,7 @@ def controler(a, autres, en_ligne=True):
             if 'role="img"' not in s or not re.search(r'aria-label="[^"]{20,}"', s): e.append(f"schéma « {b['titre']} » sans description")
             if re.search(r"<script|on\w+=|<foreignObject|href=", s, re.I): e.append("schéma avec du code actif")
     if not any(b["type"] == "exemple" for b in blocs(a)): e.append("aucun exemple parlant")
-    if len({s["url"].split("/")[2] for s in a["sources"]}) < 2: e.append("moins de 2 sources différentes")
+    if len({s["url"].split("/")[2] for s in a["sources"] if s["url"].count("/") > 1}) < 2: e.append("moins de 2 sources différentes")
     for x in autres:
         if x["slug"] == a["slug"] or norm(x["expression"]) == norm(a["expression"]) or x.get("sujet") == a.get("sujet"): e.append(f"sujet déjà traité : {x['slug']}")
     for motif, raison in INTERDITS:
@@ -92,6 +105,10 @@ def controler(a, autres, en_ligne=True):
         if m: e.append(f"formule interdite « {m.group(0)} » : {raison}")
     corps = " ".join(t for t in textes(a))
     if re.search(r"<(script|iframe|img|style)\b|javascript:|\son\w+=", corps, re.I): e.append("balise non autorisée dans le texte")
+    for champ, t in chaines(a):
+        if "<" in (DESSIN if champ == "svg" else TEXTE).sub("", t): e.append(f"balise non autorisée dans « {champ} »")
+    for s in a["sources"]:
+        if not re.fullmatch(r"https://[^\s\"'<>]+", s["url"]): e.append(f"adresse de source invalide : {s['url'][:80]}")
     declares = {s["url"] for s in a["sources"]}
     for u in set(html.unescape(u) for u in re.findall(r'href="([^"]+)"', corps)) | set(a["voir_aussi"]):
         if u.startswith("http"):
