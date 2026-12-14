@@ -1,11 +1,11 @@
 /*
  * PostHog audience measurement, without cookies.
  *
- * - persistence: 'memory' keeps nothing in the browser (no cookie, no local
- *   storage), so PostHog needs no entry in the consent banner.
- * - The flip side: every full page load is a new anonymous visitor. A
- *   campaign (utm_* in the address, e.g. from /ca/<caisse> in vercel.json) is
- *   therefore linked to a booking only when it happens on the landing page.
+ * - cookieless_mode: 'always' keeps nothing in the browser (no cookie, no
+ *   local or session storage), so PostHog needs no entry in the consent
+ *   banner. Visitors are counted with a hash calculated on PostHog's servers.
+ * - It needs "Enable cookieless tracking" in the PostHog project (Settings >
+ *   Project > Web analytics). When that is off, PostHog discards every event.
  * - "demo_reservee" is sent when the Calendly widget reports a booking. The
  *   widget only loads with Calendly consent, so bookings made directly on
  *   calendly.com are not counted.
@@ -18,7 +18,7 @@ posthog.init('phc_u2xb5WB87TfP6cgTRS9chdfMWF2Lwa7Dj9cC36rUsFBX', {
   api_host: 'https://eu.i.posthog.com',
   defaults: '2026-05-30',
   person_profiles: 'identified_only',
-  persistence: 'memory',
+  cookieless_mode: 'always',
   disable_session_recording: true
 });
 
