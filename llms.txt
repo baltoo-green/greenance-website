@@ -26,6 +26,9 @@ Built first for banks (credit analysts, risk management, ESG and compliance team
 - [TNFD and LEAP: the reference framework for nature risk](https://greenance.fr/tnfd-leap.html)
 - [ENCORE: the database behind sector-level nature risk scoring](https://greenance.fr/encore.html)
 
+## Articles (French)
+- [Prélèvement ou consommation d'eau : quelle différence ?](https://greenance.fr/articles/prelevement-ou-consommation-eau.html): Prélever, c'est sortir l'eau du milieu. Consommer, c'est ne pas la rendre. La différence expliquée en un schéma, un exemple parlant et des chiffres publics.
+
 ## Contact
 Balthazar Courtois, CEO and co-founder: balthazar.courtois@greenance.fr
 Website: https://greenance.fr

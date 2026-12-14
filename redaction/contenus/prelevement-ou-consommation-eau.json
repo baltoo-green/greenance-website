@@ -1,0 +1,222 @@
+{
+ "sujet": "lot-1/1",
+ "slug": "prelevement-ou-consommation-eau",
+ "date": "2026-12-14",
+ "expression": "prélèvement d'eau",
+ "rubrique": "Eau",
+ "title": "Prélèvement ou consommation d'eau : la différence",
+ "h1": "Prélèvement ou consommation d'eau : quelle différence ?",
+ "description": "Prélever, c'est sortir l'eau du milieu. Consommer, c'est ne pas la rendre. La différence expliquée en un schéma, un exemple parlant et des chiffres publics.",
+ "reponse": "<strong>Prélever</strong> de l'eau, c'est la sortir d'une rivière ou d'une nappe. <strong>La consommer</strong>, c'est ne pas la rendre au milieu, parce qu'elle s'évapore ou reste dans le produit. Un site peut donc prélever beaucoup et consommer peu.",
+ "schema": {
+  "type": "schema",
+  "titre": "Sur 100 litres prélevés, combien reviennent ?",
+  "svg": [
+   "<svg viewBox=\"0 0 360 350\" role=\"img\" aria-label=\"Énergie : sur 100 litres prélevés, 96 reviennent au milieu et 4 sont consommés\" xmlns=\"http://www.w3.org/2000/svg\"><title>Énergie : sur 100 litres prélevés, 96 reviennent au milieu et 4 sont consommés</title><text x=\"180\" y=\"22\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#1A1A1A\">Production d’énergie</text><rect x=\"179\" y=\"76\" width=\"2\" height=\"74\" fill=\"#D98A2B\"/><path d=\"M171 76L189 76L180 62Z\" fill=\"#D98A2B\"/><rect x=\"85\" y=\"220\" width=\"50\" height=\"72\" fill=\"#3B7FB5\"/><path d=\"M77 220L143 220L110 206Z\" fill=\"#3B7FB5\"/><rect x=\"226\" y=\"206\" width=\"48\" height=\"72\" fill=\"#5A9E6F\"/><path d=\"M218 278L282 278L250 292Z\" fill=\"#5A9E6F\"/><rect x=\"64\" y=\"148\" width=\"232\" height=\"58\" rx=\"14\" fill=\"#F4F8F5\" stroke=\"#CFDDD3\" stroke-width=\"1.5\"/><text x=\"180\" y=\"183\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#1A1A1A\">Le site utilise l’eau</text><path d=\"M0 300q22.5 -12 45 0t45 0t45 0t45 0t45 0t45 0t45 0t45 0V350H0Z\" fill=\"#CFE3F2\"/><text x=\"180\" y=\"334\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#2C5F88\">La rivière</text><text x=\"40\" y=\"244\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#3B7FB5\">100 L</text><text x=\"40\" y=\"262\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"13\" font-weight=\"500\" fill=\"#4B5563\">prélevés</text><text x=\"322\" y=\"244\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#5A9E6F\">96 L</text><text x=\"322\" y=\"262\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"13\" font-weight=\"500\" fill=\"#4B5563\">rendus</text><text x=\"224\" y=\"86\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#D98A2B\">4 L</text><text x=\"224\" y=\"104\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"13\" font-weight=\"500\" fill=\"#4B5563\">consommés</text></svg>",
+   "<svg viewBox=\"0 0 360 350\" role=\"img\" aria-label=\"Agriculture : sur 100 litres prélevés, 20 reviennent au milieu et 80 sont consommés\" xmlns=\"http://www.w3.org/2000/svg\"><title>Agriculture : sur 100 litres prélevés, 20 reviennent au milieu et 80 sont consommés</title><text x=\"180\" y=\"22\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#1A1A1A\">Agriculture</text><rect x=\"160\" y=\"76\" width=\"40\" height=\"74\" fill=\"#D98A2B\"/><path d=\"M152 76L208 76L180 62Z\" fill=\"#D98A2B\"/><rect x=\"85\" y=\"220\" width=\"50\" height=\"72\" fill=\"#3B7FB5\"/><path d=\"M77 220L143 220L110 206Z\" fill=\"#3B7FB5\"/><rect x=\"245\" y=\"206\" width=\"10\" height=\"72\" fill=\"#5A9E6F\"/><path d=\"M237 278L263 278L250 292Z\" fill=\"#5A9E6F\"/><rect x=\"64\" y=\"148\" width=\"232\" height=\"58\" rx=\"14\" fill=\"#F4F8F5\" stroke=\"#CFDDD3\" stroke-width=\"1.5\"/><text x=\"180\" y=\"183\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#1A1A1A\">Le site utilise l’eau</text><path d=\"M0 300q22.5 -12 45 0t45 0t45 0t45 0t45 0t45 0t45 0t45 0V350H0Z\" fill=\"#CFE3F2\"/><text x=\"180\" y=\"334\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#2C5F88\">La rivière</text><text x=\"40\" y=\"244\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#3B7FB5\">100 L</text><text x=\"40\" y=\"262\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"13\" font-weight=\"500\" fill=\"#4B5563\">prélevés</text><text x=\"322\" y=\"244\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#5A9E6F\">20 L</text><text x=\"322\" y=\"262\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"13\" font-weight=\"500\" fill=\"#4B5563\">rendus</text><text x=\"224\" y=\"86\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#D98A2B\">80 L</text><text x=\"224\" y=\"104\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"13\" font-weight=\"500\" fill=\"#4B5563\">consommés</text></svg>"
+  ],
+  "legende": "Moyennes 2020, France hexagonale et Corse. Agriculture : irrigation et élevage. Source : <a href=\"https://www.strategie-plan.gouv.fr/files/files/Publications/Rapport/fs-2024-na_136_enjeux_et_usages_de_leau_avril.pdf\" target=\"_blank\" rel=\"noopener\">France Stratégie, note n° 136, tableau 6</a>."
+ },
+ "blocs": [
+  {
+   "type": "h2",
+   "texte": "Deux mots, deux questions"
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "",
+    "Prélèvement",
+    "Consommation"
+   ],
+   "lignes": [
+    [
+     "Ce qu'on mesure",
+     "L'eau sortie de la rivière ou de la nappe",
+     "La part qui n'y retourne pas directement"
+    ],
+    [
+     "Où va l'eau",
+     "Dans le site, puis souvent vers le milieu",
+     "Dans l'air ou dans le produit"
+    ],
+    [
+     "La question posée",
+     "Que se passe-t-il si l'eau manque ?",
+     "Que reste-t-il pour les voisins d'aval ?"
+    ]
+   ]
+  },
+  {
+   "type": "deux",
+   "gauche": [
+    {
+     "type": "exemple",
+     "titre": "L'exemple de la centrale et du champ",
+     "textes": [
+      "Une centrale électrique pompe dans un fleuve pour se refroidir, puis lui rend presque toute l'eau. Dans un champ irrigué, la plante et le soleil renvoient l'essentiel dans l'air.",
+      "Résultat : <strong>le plus gros préleveur n'est pas le plus gros consommateur.</strong>"
+     ]
+    }
+   ],
+   "droite": [
+    {
+     "type": "schema",
+     "titre": "Le classement s'inverse",
+     "svg": [
+      "<svg viewBox=\"0 0 620 250\" role=\"img\" aria-label=\"L’énergie pèse 47 % des prélèvements et 14 % des consommations ; l’agriculture 11 % et 62 %\" xmlns=\"http://www.w3.org/2000/svg\"><title>Part de l’énergie et de l’agriculture dans les prélèvements et les consommations d’eau</title><text x=\"0\" y=\"26\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#1A1A1A\">Énergie</text><text x=\"0\" y=\"58\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"500\" fill=\"#4B5563\">prélèvements</text><rect x=\"122\" y=\"40\" width=\"310.2\" height=\"26\" rx=\"6\" fill=\"#3B7FB5\"/><text x=\"442.2\" y=\"59\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1A1A1A\">47 %</text><text x=\"0\" y=\"94\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"500\" fill=\"#4B5563\">consommations</text><rect x=\"122\" y=\"76\" width=\"92.4\" height=\"26\" rx=\"6\" fill=\"#D98A2B\"/><text x=\"224.4\" y=\"95\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1A1A1A\">14 %</text><text x=\"0\" y=\"152\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#1A1A1A\">Agriculture</text><text x=\"0\" y=\"184\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"500\" fill=\"#4B5563\">prélèvements</text><rect x=\"122\" y=\"166\" width=\"72.6\" height=\"26\" rx=\"6\" fill=\"#3B7FB5\"/><text x=\"204.6\" y=\"185\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1A1A1A\">11 %</text><text x=\"0\" y=\"220\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"500\" fill=\"#4B5563\">consommations</text><rect x=\"122\" y=\"202\" width=\"409.2\" height=\"26\" rx=\"6\" fill=\"#D98A2B\"/><text x=\"541.2\" y=\"221\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1A1A1A\">62 %</text></svg>"
+     ],
+     "legende": "Part de chaque activité en 2020, France hexagonale et Corse. Source : <a href=\"https://www.strategie-plan.gouv.fr/files/files/Publications/Rapport/fs-2024-na_136_enjeux_et_usages_de_leau_avril.pdf\" target=\"_blank\" rel=\"noopener\">France Stratégie, tableaux 1 et 6</a>."
+    }
+   ]
+  },
+  {
+   "type": "deux",
+   "gauche": [
+    {
+     "type": "h2",
+     "texte": "Et pour une usine ?"
+    },
+    {
+     "type": "p",
+     "texte": "Tout dépend de ce qu'elle fabrique. L'agroalimentaire consomme en moyenne <strong>27 %</strong> de l'eau qu'il prélève, le papier et le carton <strong>13 %</strong> (<a href=\"https://www.strategie-plan.gouv.fr/files/files/Publications/Rapport/fs-2024-na_136_enjeux_et_usages_de_leau_avril.pdf\" target=\"_blank\" rel=\"noopener\">2018-2022, France Stratégie</a>). Deux usines voisines peuvent s'en écarter."
+    },
+    {
+     "type": "p",
+     "texte": "Les prélèvements de plus de 10 000 m³ par an sont recensés dans la base nationale BNPE. La consommation, elle, est le plus souvent estimée : on applique au volume prélevé un taux propre à chaque activité (<a href=\"https://www.strategie-plan.gouv.fr/files/files/Publications/Rapport/fs-2024-na_136_enjeux_et_usages_de_leau_avril.pdf\" target=\"_blank\" rel=\"noopener\">France Stratégie</a>)."
+    }
+   ],
+   "droite": [
+    {
+     "type": "h2",
+     "texte": "Pourquoi un analyste crédit regarde les deux"
+    },
+    {
+     "type": "liste",
+     "items": [
+      "<strong>Le prélèvement dit si l'activité peut s'arrêter.</strong> Quand le débit de la rivière devient trop faible, une centrale doit <a href=\"https://www.eaufrance.fr/les-impacts-du-changement-climatique-sur-leau\" target=\"_blank\" rel=\"noopener\">interrompre son fonctionnement</a>.",
+      "<strong>La consommation dit la pression sur le bassin.</strong> L'eau qui ne revient pas manque aux autres usagers, en aval."
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "La bonne lecture se fait site par site : c'est le principe de notre <a href=\"/methodologie.html\">méthodologie</a>."
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Une eau prélevée est-elle toujours consommée ?",
+   "r": "Non. Une partie revient souvent à la rivière ou à la nappe. Seule la part évaporée ou incorporée dans un produit est consommée."
+  },
+  {
+   "q": "Quel secteur prélève le plus d'eau en France ?",
+   "r": "L'énergie. En 2023, le refroidissement des centrales représentait 45 % de l'eau douce prélevée, hors production hydroélectrique (<a href=\"https://www.statistiques.developpement-durable.gouv.fr/les-prelevements-deau-douce-par-usage-en-france-en-2023?rubrique=44&amp;dossier=1028185\" target=\"_blank\" rel=\"noopener\">SDES</a>)."
+  },
+  {
+   "q": "Quel secteur consomme le plus d'eau en France ?",
+   "r": "L'agriculture, avec 62 % de l'eau consommée en 2020 en France hexagonale et en Corse (<a href=\"https://www.strategie-plan.gouv.fr/files/files/Publications/Rapport/fs-2024-na_136_enjeux_et_usages_de_leau_avril.pdf\" target=\"_blank\" rel=\"noopener\">France Stratégie</a>)."
+  },
+  {
+   "q": "Une eau rendue est-elle sans effet ?",
+   "r": "Non. Elle peut revenir plus chaude, de moins bonne qualité, plus tard ou dans un autre milieu (<a href=\"https://www.strategie-plan.gouv.fr/files/files/Publications/Rapport/fs-2024-na_136_enjeux_et_usages_de_leau_avril.pdf\" target=\"_blank\" rel=\"noopener\">France Stratégie</a>)."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "France Stratégie, « Prélèvements et consommations d'eau : quels enjeux et usages ? », note d'analyse n° 136, avril 2024",
+   "url": "https://www.strategie-plan.gouv.fr/files/files/Publications/Rapport/fs-2024-na_136_enjeux_et_usages_de_leau_avril.pdf"
+  },
+  {
+   "nom": "SDES, « Les prélèvements d'eau douce par usage en France en 2023 »",
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/les-prelevements-deau-douce-par-usage-en-france-en-2023?rubrique=44&dossier=1028185"
+  },
+  {
+   "nom": "Eaufrance, « Les impacts du changement climatique sur l'eau »",
+   "url": "https://www.eaufrance.fr/les-impacts-du-changement-climatique-sur-leau"
+  }
+ ],
+ "voir_aussi": [
+  "/methodologie.html",
+  "/glossaire.html",
+  "/encore.html"
+ ],
+ "faits": [
+  {
+   "url": "https://www.strategie-plan.gouv.fr/files/files/Publications/Rapport/fs-2024-na_136_enjeux_et_usages_de_leau_avril.pdf",
+   "citation": "la consommation correspond à la part du prélèvement qui ne retourne pas directement à la ressource mobilisable"
+  },
+  {
+   "url": "https://www.strategie-plan.gouv.fr/files/files/Publications/Rapport/fs-2024-na_136_enjeux_et_usages_de_leau_avril.pdf",
+   "citation": "Énergie 47 % Eau domestique 14 % Agriculture (irrigation + élevage) 11 %",
+   "page": 8
+  },
+  {
+   "url": "https://www.strategie-plan.gouv.fr/files/files/Publications/Rapport/fs-2024-na_136_enjeux_et_usages_de_leau_avril.pdf",
+   "citation": "en 2020, l’agriculture a consommé 62 % de l’eau consommée en France hexagonale et en Corse"
+  },
+  {
+   "url": "https://www.strategie-plan.gouv.fr/files/files/Publications/Rapport/fs-2024-na_136_enjeux_et_usages_de_leau_avril.pdf",
+   "citation": "Énergie 14 % 4 %",
+   "page": 15
+  },
+  {
+   "url": "https://www.strategie-plan.gouv.fr/files/files/Publications/Rapport/fs-2024-na_136_enjeux_et_usages_de_leau_avril.pdf",
+   "citation": "Agriculture (irrigation + élevage) 62 % 80 %",
+   "page": 15
+  },
+  {
+   "url": "https://www.strategie-plan.gouv.fr/files/files/Publications/Rapport/fs-2024-na_136_enjeux_et_usages_de_leau_avril.pdf",
+   "citation": "Fabrication de denrées alimentaires et de boissons 27 %",
+   "page": 13
+  },
+  {
+   "url": "https://www.strategie-plan.gouv.fr/files/files/Publications/Rapport/fs-2024-na_136_enjeux_et_usages_de_leau_avril.pdf",
+   "citation": "l’industrie du papier-carton consomme 13 % de l’eau qu’elle prélève"
+  },
+  {
+   "url": "https://www.strategie-plan.gouv.fr/files/files/Publications/Rapport/fs-2024-na_136_enjeux_et_usages_de_leau_avril.pdf",
+   "citation": "Facteur de consommation moyenné sur cinq ans (2018-2022)",
+   "page": 13
+  },
+  {
+   "url": "https://www.strategie-plan.gouv.fr/files/files/Publications/Rapport/fs-2024-na_136_enjeux_et_usages_de_leau_avril.pdf",
+   "citation": "prélevant plus de 10 000 m3 d’eau par an (ou 7 000 m3 d’eau par an en zones de tension"
+  },
+  {
+   "url": "https://www.strategie-plan.gouv.fr/files/files/Publications/Rapport/fs-2024-na_136_enjeux_et_usages_de_leau_avril.pdf",
+   "citation": "a recours à des facteurs de consommation"
+  },
+  {
+   "url": "https://www.strategie-plan.gouv.fr/files/files/Publications/Rapport/fs-2024-na_136_enjeux_et_usages_de_leau_avril.pdf",
+   "citation": "notamment sur la qualité de l’eau et sa température"
+  },
+  {
+   "url": "https://www.strategie-plan.gouv.fr/files/files/Publications/Rapport/fs-2024-na_136_enjeux_et_usages_de_leau_avril.pdf",
+   "citation": "l’eau est parfois restituée dans un milieu différent du milieu d’origine"
+  },
+  {
+   "url": "https://www.strategie-plan.gouv.fr/files/files/Publications/Rapport/fs-2024-na_136_enjeux_et_usages_de_leau_avril.pdf",
+   "citation": "il y a un décalage dans le temps de la restitution"
+  },
+  {
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/les-prelevements-deau-douce-par-usage-en-france-en-2023?rubrique=44&dossier=1028185",
+   "citation": "45 % du volume est destiné au refroidissement des centrales électriques"
+  },
+  {
+   "url": "https://www.eaufrance.fr/les-impacts-du-changement-climatique-sur-leau",
+   "citation": "devient trop faible pour répondre aux besoins de la centrale"
+  }
+ ],
+ "calculs": [
+  {
+   "valeur": 96,
+   "formule": "100 - 4"
+  },
+  {
+   "valeur": 20,
+   "formule": "100 - 80"
+  }
+ ]
+}
