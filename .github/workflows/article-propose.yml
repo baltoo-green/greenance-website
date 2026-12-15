@@ -1,13 +1,12 @@
-# Signale qu'un article est proposé. N'a aucun droit et n'exécute rien de la proposition.
-# Le contrôle et la publication sont faits par publier-article.yml, lu depuis main.
+# Signale qu'un article a été poussé sur une branche claude/article-*. N'a aucun droit et n'exécute rien de la branche.
+# Le contrôle et la publication sont faits par publier-article.yml, lu depuis main. Chaque nouveau push relance le contrôle.
 name: Article proposé
 on:
-  pull_request:
-    types: [opened, synchronize, reopened]
+  push:
+    branches: ['claude/article-**']
 permissions: {}
 jobs:
   signaler:
-    if: startsWith(github.head_ref, 'claude/article-')
     runs-on: ubuntu-latest
     timeout-minutes: 2
     steps:
