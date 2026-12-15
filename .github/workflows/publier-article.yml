@@ -1,13 +1,16 @@
-# Publie seul un article si tous les contrôles passent. Sinon la proposition reste ouverte.
-# Le code exécuté est toujours celui de main : la proposition n'apporte qu'un fichier de texte (JSON).
+# Contrôle et publie seul un article poussé sur une branche claude/article-*. Sinon rien n'est publié.
+# Lancé après « Article proposé ». Le code exécuté est toujours celui de main : la branche n'apporte qu'un fichier
+# de texte (JSON) et ce que build.py en tire. Publier, c'est ajouter sur main un seul commit dont le contenu est
+# exactement celui du commit contrôlé ; aucune pull request n'est ouverte. Un refus est écrit dans le résumé
+# du run et en annotation, lisibles sans jeton par l'API publique de GitHub.
 name: Publier un article
+run-name: Contrôle de ${{ github.event.workflow_run.head_branch }} (${{ github.event.workflow_run.head_sha }})
 on:
   workflow_run:
     workflows: [Article proposé]
     types: [completed]
 permissions:
   contents: write
-  pull-requests: write
 concurrency: publier-article
 defaults:
   run:
@@ -15,13 +18,12 @@ defaults:
 jobs:
   publier:
     if: >-
-      github.event.workflow_run.event == 'pull_request' &&
+      github.event.workflow_run.event == 'push' &&
       github.event.workflow_run.head_repository.full_name == github.repository &&
       startsWith(github.event.workflow_run.head_branch, 'claude/article-')
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
-      GH_TOKEN: ${{ github.token }}
       BRANCHE: ${{ github.event.workflow_run.head_branch }}
       SHA: ${{ github.event.workflow_run.head_sha }}
     steps:
@@ -30,32 +32,68 @@ jobs:
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
       - name: Un seul article, aucun autre fichier touché
         run: |
+          refus() { printf '%s\n' "$@" >> "$RUNNER_TEMP/motif"; exit 1; }
+          [[ "$BRANCHE" =~ ^claude/article-[a-z0-9-]+$ ]] || refus "Nom de branche refusé : claude/article- suivi de minuscules, chiffres et tirets."
           git fetch -q origin "$SHA"
-          git diff --name-status "origin/main...$SHA" > /tmp/fichiers
-          cat /tmp/fichiers
-          nouveau=$(sed -nE 's#^A[[:space:]]+(redaction/contenus/[a-z0-9-]+\.json)$#\1#p' /tmp/fichiers)
-          [ "$(printf '%s\n' "$nouveau" | grep -c .)" = 1 ]
+          git merge-base --is-ancestor origin/main "$SHA" || refus "La branche ne part pas du dernier main : repartir de main à jour et pousser de nouveau."
+          git diff --name-status "origin/main...$SHA" > "$RUNNER_TEMP/fichiers"
+          cat "$RUNNER_TEMP/fichiers"
+          nouveau=$(sed -nE 's#^A[[:space:]]+(redaction/contenus/[a-z0-9-]+\.json)$#\1#p' "$RUNNER_TEMP/fichiers")
+          [ "$(printf '%s\n' "$nouveau" | grep -c .)" = 1 ] || refus "Il faut ajouter exactement un fichier redaction/contenus/<slug>.json."
           slug=$(basename "$nouveau" .json)
           permis="^A[[:space:]]+(redaction/contenus/$slug\.json|articles/$slug\.html)$|^M[[:space:]]+(sitemap\.xml|llms\.txt)$"
-          if grep -vE "$permis" /tmp/fichiers; then echo "Fichier interdit"; exit 1; fi
+          if grep -vE "$permis" "$RUNNER_TEMP/fichiers" > "$RUNNER_TEMP/interdits"; then
+            refus "Fichiers que la proposition n'a pas le droit de toucher :" "$(cat "$RUNNER_TEMP/interdits")"
+          fi
           echo "SLUG=$slug" >> "$GITHUB_ENV"
       - name: Refabriquer la page avec le code de main, puis contrôler
         run: |
+          refus() { printf '%s\n' "$@" >> "$RUNNER_TEMP/motif"; exit 1; }
           mkdir -p redaction/contenus
           git show "$SHA:redaction/contenus/$SLUG.json" > "redaction/contenus/$SLUG.json"
-          [ "$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["slug"])' "redaction/contenus/$SLUG.json")" = "$SLUG" ]
-          python3 redaction/build.py
-          python3 redaction/controle.py "$SLUG" | tee /tmp/controle
-          git add -A && git diff --cached --exit-code "$SHA" -- redaction/contenus articles sitemap.xml llms.txt
+          python3 -c 'import json,sys; sys.exit(json.load(open(sys.argv[1]))["slug"] != sys.argv[2])' "redaction/contenus/$SLUG.json" "$SLUG" \
+            || refus "Le champ slug du JSON doit valoir $SLUG, comme le nom du fichier."
+          python3 redaction/build.py || refus "build.py n'a pas pu fabriquer la page : JSON incomplet ou mal formé."
+          ok=1
+          python3 redaction/controle.py "$SLUG" > "$RUNNER_TEMP/controle" || ok=0
+          # Le texte du contrôle cite le JSON : aucune ligne ne doit pouvoir passer pour une commande du runner.
+          jeton="fin-$RANDOM$RANDOM"; echo "::stop-commands::$jeton"; cat "$RUNNER_TEMP/controle"; echo "::$jeton::"
+          [ "$ok" = 1 ] || cat "$RUNNER_TEMP/controle" >> "$RUNNER_TEMP/motif"
+          git add -A
+          if ! git diff --cached --quiet "$SHA" -- redaction/contenus articles sitemap.xml llms.txt; then
+            { echo "Les fichiers poussés ne sont pas ceux que fabrique build.py (page retouchée à la main, ou build.py pas relancé) :"
+              git diff --cached --stat "$SHA" -- redaction/contenus articles sitemap.xml llms.txt; } >> "$RUNNER_TEMP/motif"
+            ok=0
+          fi
+          [ "$ok" = 1 ]
       - name: Mettre en ligne
-        run: gh pr merge "$BRANCHE" --squash --match-head-commit "$SHA"
+        run: |
+          refus() { printf '%s\n' "$@" >> "$RUNNER_TEMP/motif"; exit 1; }
+          [ "$(git ls-remote origin "refs/heads/$BRANCHE" | cut -f1)" = "$SHA" ] \
+            || refus "La branche a reçu un nouveau push pendant le contrôle : le run suivant contrôle la nouvelle version."
+          export GIT_AUTHOR_NAME="github-actions[bot]" GIT_AUTHOR_EMAIL="41898282+github-actions[bot]@users.noreply.github.com"
+          export GIT_COMMITTER_NAME="$GIT_AUTHOR_NAME" GIT_COMMITTER_EMAIL="$GIT_AUTHOR_EMAIL"
+          titre=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["h1"])' "redaction/contenus/$SLUG.json")
+          commit=$(git commit-tree "$SHA^{tree}" -p origin/main -m "Article : $titre" -m "Contrôlé puis publié depuis $BRANCHE ($SHA).")
+          # Le commit publié doit contenir exactement main plus ce que le code de main vient de fabriquer.
+          git diff --cached --quiet "$commit" || refus "Le contenu à publier diffère de ce qui a été contrôlé : rien n'est publié."
+          git push -q origin "$commit:refs/heads/main" \
+            || refus "main a changé pendant le contrôle : repartir du nouveau main et pousser de nouveau."
       - name: Vérifier que la page est vraiment en ligne
         run: |
-          for i in $(seq 1 20); do curl -fsS "https://greenance.fr/articles/$SLUG.html" -o /dev/null && exit 0; sleep 15; done
-          echo "La page n'est pas en ligne après 5 minutes"; exit 1
-      - name: Expliquer un refus
+          for _ in $(seq 1 20); do curl -fsS "https://greenance.fr/articles/$SLUG.html" -o /dev/null && exit 0; sleep 15; done
+          echo "Article publié sur main, mais la page n'est pas en ligne après 5 minutes (déploiement Vercel ?)." >> "$RUNNER_TEMP/motif"; exit 1
+      - name: Expliquer le refus
         if: failure()
         run: |
-          { echo "Contrôle automatique : article non publié."; echo '```'; cat /tmp/controle 2>/dev/null || cat /tmp/fichiers 2>/dev/null || true; echo '```'
-            echo "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"; } > /tmp/message
-          gh pr comment "$BRANCHE" --body-file /tmp/message
+          motif="$RUNNER_TEMP/motif"
+          [ -s "$motif" ] || echo "Échec technique sans motif écrit : voir le journal du run." > "$motif"
+          { echo "### Contrôle automatique : échec"
+            echo
+            echo "Commit contrôlé : $SHA sur la branche $BRANCHE."
+            echo
+            sed 's/^/    /' "$motif"
+            echo
+            echo "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"; } >> "$GITHUB_STEP_SUMMARY"
+          texte=$(head -c 4000 "$motif"); texte=${texte//'%'/'%25'}; texte=${texte//$'\r'/'%0D'}; texte=${texte//$'\n'/'%0A'}
+          echo "::error title=Article non publié (${SHA:0:7})::$texte"
