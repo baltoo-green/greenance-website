@@ -1,0 +1,276 @@
+{
+ "sujet": "lot-1/2",
+ "slug": "stress-hydrique-definition-carte",
+ "date": "2026-12-17",
+ "expression": "stress hydrique",
+ "rubrique": "Eau",
+ "title": "Stress hydrique : définition, carte et lecture d'un site",
+ "h1": "Stress hydrique : définition, carte et lecture pour un site",
+ "description": "Le stress hydrique compare l'eau demandée à l'eau disponible dans un bassin. Définition, seuils, carte mondiale et lecture site par site, sources publiques.",
+ "reponse": "Le <strong>stress hydrique</strong> compare l'eau que les usagers demandent à l'eau renouvelable disponible. Plus le rapport est élevé, plus la concurrence est forte. Il se mesure par bassin : deux usines identiques peuvent donc être exposées très différemment.",
+ "schema": {
+  "type": "schema",
+  "titre": "La jauge : de la ressource abondante à la ressource disputée",
+  "svg": [
+   "<svg viewBox=\"0 0 620 230\" role=\"img\" aria-label=\"Jauge du stress hydrique en 5 niveaux : faible sous 10 %, faible à moyen de 10 à 20 %, moyen à élevé de 20 à 40 %, élevé de 40 à 80 %, extrêmement élevé au-delà de 80 %\" xmlns=\"http://www.w3.org/2000/svg\"><title>Jauge du stress hydrique en 5 niveaux : faible sous 10 %, faible à moyen de 10 à 20 %, moyen à élevé de 20 à 40 %, élevé de 40 à 80 %, extrêmement élevé au-delà de 80 %</title><text x=\"310\" y=\"24\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#4B5563\">Eau demandée par les usagers, en part de l’eau disponible</text><rect x=\"2\" y=\"78\" width=\"120\" height=\"46\" rx=\"8\" fill=\"#BFD9EC\"/><text x=\"62\" y=\"66\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1A1A1A\">moins de 10 %</text><text x=\"62\" y=\"148\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#4B5563\">Faible</text><rect x=\"126\" y=\"78\" width=\"120\" height=\"46\" rx=\"8\" fill=\"#8DB9DA\"/><text x=\"186\" y=\"66\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1A1A1A\">10 à 20 %</text><text x=\"186\" y=\"148\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#4B5563\">Faible à moyen</text><rect x=\"250\" y=\"78\" width=\"120\" height=\"46\" rx=\"8\" fill=\"#F0C987\"/><text x=\"310\" y=\"66\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1A1A1A\">20 à 40 %</text><text x=\"310\" y=\"148\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#4B5563\">Moyen à élevé</text><rect x=\"374\" y=\"78\" width=\"120\" height=\"46\" rx=\"8\" fill=\"#D98A2B\"/><text x=\"434\" y=\"66\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1A1A1A\">40 à 80 %</text><text x=\"434\" y=\"148\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#4B5563\">Élevé</text><rect x=\"498\" y=\"78\" width=\"120\" height=\"46\" rx=\"8\" fill=\"#B5482A\"/><text x=\"558\" y=\"66\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1A1A1A\">plus de 80 %</text><text x=\"558\" y=\"148\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#4B5563\">Extrême</text><rect x=\"2\" y=\"184\" width=\"592\" height=\"2\" fill=\"#6B7280\"/><path d=\"M594 177L594 193L612 185Z\" fill=\"#6B7280\"/><text x=\"310\" y=\"216\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#1A1A1A\">Plus de concurrence entre les usagers du même bassin</text></svg>"
+  ],
+  "legende": "Les 5 niveaux de la carte Aqueduct 4.0, calculés par sous-bassin sur les années 1979 à 2019. Source : <a href=\"https://files.wri.org/d8/s3fs-public/2023-08/aqueduct-40-technical-note.pdf\" target=\"_blank\" rel=\"noopener\">World Resources Institute, note technique Aqueduct 4.0, page 11</a>."
+ },
+ "blocs": [
+  {
+   "type": "h2",
+   "texte": "Trois mots à ne pas confondre"
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "",
+    "Stress hydrique",
+    "Sécheresse",
+    "Restriction d'eau"
+   ],
+   "lignes": [
+    [
+     "Ce que c'est",
+     "Un rapport entre la demande et la ressource",
+     "Un manque d'eau, naturel",
+     "Une décision du préfet"
+    ],
+    [
+     "Sa durée",
+     "Une situation de fond, calculée sur de longues années",
+     "Une période plus ou moins longue",
+     "Temporaire : le temps de l'arrêté"
+    ],
+    [
+     "Où le lire",
+     "Carte Aqueduct, par sous-bassin",
+     "Bulletin national de situation hydrologique",
+     "VigiEau, à l'adresse du site"
+    ]
+   ]
+  },
+  {
+   "type": "deux",
+   "gauche": [
+    {
+     "type": "exemple",
+     "titre": "Deux usines identiques, deux bassins",
+     "textes": [
+      "Deux usines jumelles pompent le même volume, avec les mêmes machines. La première est dans un bassin où l'eau abonde. La seconde partage une ressource déjà très demandée par l'irrigation et la ville voisine.",
+      "Au premier été sec, la seconde subit la concurrence, puis les restrictions. <strong>Même usine, même bilan, risque différent.</strong>"
+     ]
+    }
+   ],
+   "droite": [
+    {
+     "type": "schema",
+     "titre": "En Europe, la tension n'est pas une exception",
+     "svg": [
+      "<svg viewBox=\"0 0 620 150\" role=\"img\" aria-label=\"Union européenne, 2020-2024 : 29,1 % du territoire et 33,3 % de la population touchés par la pénurie d’eau au moins un trimestre par an\" xmlns=\"http://www.w3.org/2000/svg\"><title>Union européenne, 2020-2024 : 29,1 % du territoire et 33,3 % de la population touchés par la pénurie d’eau au moins un trimestre par an</title><text x=\"0\" y=\"39\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#1A1A1A\">Territoire</text><rect x=\"122\" y=\"20\" width=\"192.1\" height=\"28\" rx=\"6\" fill=\"#3B7FB5\"/><text x=\"324.1\" y=\"40\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1A1A1A\">29,1 %</text><text x=\"0\" y=\"109\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#1A1A1A\">Population</text><rect x=\"122\" y=\"90\" width=\"219.8\" height=\"28\" rx=\"6\" fill=\"#D98A2B\"/><text x=\"351.8\" y=\"110\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1A1A1A\">33,3 %</text></svg>"
+     ],
+     "legende": "Part de l'Union européenne touchée par la pénurie d'eau au moins un trimestre par an, moyenne 2020-2024. Seuil retenu : eau consommée supérieure à 20 % de la ressource renouvelable. Cette mesure compte l'eau consommée, pas l'eau demandée : elle ne se compare pas à la jauge. Source : <a href=\"https://www.eea.europa.eu/en/analysis/indicators/use-of-freshwater-resources-in-europe-1\" target=\"_blank\" rel=\"noopener\">Agence européenne pour l'environnement</a>."
+    }
+   ]
+  },
+  {
+   "type": "deux",
+   "gauche": [
+    {
+     "type": "h2",
+     "texte": "Et pour une usine ?"
+    },
+    {
+     "type": "p",
+     "texte": "La moyenne d'un pays ne dit rien d'un site. La <a href=\"https://www.wri.org/data/aqueduct-water-risk-atlas\" target=\"_blank\" rel=\"noopener\">carte Aqueduct</a> du World Resources Institute classe chaque sous-bassin du monde selon la jauge. Ses données sont ouvertes."
+    },
+    {
+     "type": "p",
+     "texte": "En France, <a href=\"https://www.eaufrance.fr/la-secheresse\" target=\"_blank\" rel=\"noopener\">VigiEau</a> indique les restrictions en cours à une adresse. Elles sont fréquentes : plus de <strong>30 %</strong> du territoire métropolitain en a connu chaque année entre 2017 et 2020 (<a href=\"https://www.statistiques.developpement-durable.gouv.fr/evolutions-de-la-ressource-en-eau-renouvelable-en-france-metropolitaine-de-1990-2018\" target=\"_blank\" rel=\"noopener\">SDES</a>)."
+    },
+    {
+     "type": "p",
+     "texte": "Une limite : la carte décrit le bassin. Elle ne dit rien du forage ni de l'autorisation de l'usine."
+    }
+   ],
+   "droite": [
+    {
+     "type": "h2",
+     "texte": "Ce qu'un prêteur en retient"
+    },
+    {
+     "type": "liste",
+     "items": [
+      "<strong>C'est un risque de lieu.</strong> Il se lit à l'adresse de chaque site, pas à celle du siège.",
+      "<strong>Il peut arrêter la production.</strong> Une pénurie d'eau peut causer des <a href=\"https://www.wri.org/insights/highest-water-stressed-countries\" target=\"_blank\" rel=\"noopener\">interruptions industrielles</a> et des coupures d'énergie.",
+      "<strong>Il se cumule.</strong> Plusieurs emprunteurs d'un même bassin dépendent de la même eau."
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Lire chaque site dans son bassin : c'est le principe de notre <a href=\"/methodologie.html\">méthodologie</a>."
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "C'est quoi le stress hydrique ?",
+   "r": "C'est le rapport entre l'eau demandée par les usagers et l'eau renouvelable disponible, en surface et dans les nappes (<a href=\"https://files.wri.org/d8/s3fs-public/2023-08/aqueduct-40-technical-note.pdf\" target=\"_blank\" rel=\"noopener\">World Resources Institute</a>)."
+  },
+  {
+   "q": "À partir de quel seuil parle-t-on de stress hydrique ?",
+   "r": "Il n'existe pas de seuil unique. La carte Aqueduct parle de stress élevé au-delà de 40 % et extrêmement élevé au-delà de 80 % (<a href=\"https://files.wri.org/d8/s3fs-public/2023-08/aqueduct-40-technical-note.pdf\" target=\"_blank\" rel=\"noopener\">World Resources Institute</a>). L'Agence européenne pour l'environnement compte l'eau consommée, et non l'eau demandée : elle retient 20 %, puis 40 % pour un stress sévère (<a href=\"https://www.eea.europa.eu/en/analysis/indicators/use-of-freshwater-resources-in-europe-1\" target=\"_blank\" rel=\"noopener\">EEA</a>)."
+  },
+  {
+   "q": "Quelle différence entre stress hydrique et sécheresse ?",
+   "r": "La sécheresse est un déficit en eau naturel, sur une période plus ou moins longue (<a href=\"https://www.eaufrance.fr/la-secheresse\" target=\"_blank\" rel=\"noopener\">Eaufrance</a>). Le stress hydrique dépend aussi de la demande : un bassin peut être sous tension sans sécheresse."
+  },
+  {
+   "q": "La ressource en eau baisse-t-elle en France ?",
+   "r": "Par endroits. Entre 1959 et 2018, le volume annuel d'eau renouvelable venu des précipitations a baissé dans 41 % des sous-bassins de France métropolitaine, presque tous dans le sud (<a href=\"https://www.statistiques.developpement-durable.gouv.fr/evolutions-de-la-ressource-en-eau-renouvelable-en-france-metropolitaine-de-1990-2018\" target=\"_blank\" rel=\"noopener\">SDES</a>)."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "World Resources Institute, « Aqueduct 4.0: Updated Decision-Relevant Global Water Risk Indicators », note technique, août 2023",
+   "url": "https://files.wri.org/d8/s3fs-public/2023-08/aqueduct-40-technical-note.pdf"
+  },
+  {
+   "nom": "World Resources Institute, « Aqueduct Water Risk Atlas »",
+   "url": "https://www.wri.org/data/aqueduct-water-risk-atlas"
+  },
+  {
+   "nom": "World Resources Institute, « 25 Countries, Housing One-Quarter of the Population, Face Extremely High Water Stress », août 2023",
+   "url": "https://www.wri.org/insights/highest-water-stressed-countries"
+  },
+  {
+   "nom": "Agence européenne pour l'environnement (EEA), « Water scarcity conditions in Europe », décembre 2026",
+   "url": "https://www.eea.europa.eu/en/analysis/indicators/use-of-freshwater-resources-in-europe-1"
+  },
+  {
+   "nom": "Eaufrance, « La sécheresse »",
+   "url": "https://www.eaufrance.fr/la-secheresse"
+  },
+  {
+   "nom": "SDES, « Évolutions de la ressource en eau renouvelable en France métropolitaine de 1990 à 2018 », juin 2022",
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/evolutions-de-la-ressource-en-eau-renouvelable-en-france-metropolitaine-de-1990-2018"
+  }
+ ],
+ "voir_aussi": [
+  "/methodologie.html",
+  "/glossaire.html",
+  "/encore.html"
+ ],
+ "faits": [
+  {
+   "url": "https://files.wri.org/d8/s3fs-public/2023-08/aqueduct-40-technical-note.pdf",
+   "citation": "Baseline water stress measures the ratio of total water demand to available renewable surface and groundwater supplies",
+   "page": 11
+  },
+  {
+   "url": "https://files.wri.org/d8/s3fs-public/2023-08/aqueduct-40-technical-note.pdf",
+   "citation": "Higher values indicate more competition among users",
+   "page": 11
+  },
+  {
+   "url": "https://files.wri.org/d8/s3fs-public/2023-08/aqueduct-40-technical-note.pdf",
+   "citation": "10% Low 0–1",
+   "page": 11
+  },
+  {
+   "url": "https://files.wri.org/d8/s3fs-public/2023-08/aqueduct-40-technical-note.pdf",
+   "citation": "10–20% Low-medium",
+   "page": 11
+  },
+  {
+   "url": "https://files.wri.org/d8/s3fs-public/2023-08/aqueduct-40-technical-note.pdf",
+   "citation": "20–40% Medium-high",
+   "page": 11
+  },
+  {
+   "url": "https://files.wri.org/d8/s3fs-public/2023-08/aqueduct-40-technical-note.pdf",
+   "citation": "40–80% High",
+   "page": 11
+  },
+  {
+   "url": "https://files.wri.org/d8/s3fs-public/2023-08/aqueduct-40-technical-note.pdf",
+   "citation": ">80% Extremely high",
+   "page": 11
+  },
+  {
+   "url": "https://files.wri.org/d8/s3fs-public/2023-08/aqueduct-40-technical-note.pdf",
+   "citation": "Hydrological sub-basin (HydroBASINS 6)",
+   "page": 11
+  },
+  {
+   "url": "https://files.wri.org/d8/s3fs-public/2023-08/aqueduct-40-technical-note.pdf",
+   "citation": "Temporal range 1979–2019",
+   "page": 11
+  },
+  {
+   "url": "https://www.wri.org/data/aqueduct-water-risk-atlas",
+   "citation": "helps companies, investors, governments, and other users understand where and how water risks and opportunities are emerging worldwide"
+  },
+  {
+   "url": "https://www.wri.org/data/aqueduct-water-risk-atlas",
+   "citation": "The data and methodology behind Aqueduct are documented and available for download"
+  },
+  {
+   "url": "https://www.wri.org/insights/highest-water-stressed-countries",
+   "citation": "Water shortages can lead to industrial interruptions, energy outages and agricultural production losses"
+  },
+  {
+   "url": "https://www.wri.org/insights/highest-water-stressed-countries",
+   "citation": "“high water stress” means it is withdrawing 40% of its supply"
+  },
+  {
+   "url": "https://www.eea.europa.eu/en/analysis/indicators/use-of-freshwater-resources-in-europe-1",
+   "citation": "Between 2020 and 2024, water scarcity conditions affected 29.1% of the EU land area and 33.3% of the EU population"
+  },
+  {
+   "url": "https://www.eea.europa.eu/en/analysis/indicators/use-of-freshwater-resources-in-europe-1",
+   "citation": "affected by water scarcity conditions in at least one quarter of the year (seasonal WEI+ above 20%)"
+  },
+  {
+   "url": "https://www.eea.europa.eu/en/analysis/indicators/use-of-freshwater-resources-in-europe-1",
+   "citation": "WEI+ values above 20% indicate that water resources are under stress"
+  },
+  {
+   "url": "https://www.eea.europa.eu/en/analysis/indicators/use-of-freshwater-resources-in-europe-1",
+   "citation": "Values above 40% signal water stress is severe"
+  },
+  {
+   "url": "https://www.eea.europa.eu/en/analysis/indicators/use-of-freshwater-resources-in-europe-1",
+   "citation": "The WEI+ provides a measure of total water consumption as a percentage of the renewable freshwater resources"
+  },
+  {
+   "url": "https://www.eaufrance.fr/la-secheresse",
+   "citation": "caractérisé par un déficit en eau sur une période plus ou moins longue"
+  },
+  {
+   "url": "https://www.eaufrance.fr/la-secheresse",
+   "citation": "Le site VigiEau permet de connaître les restrictions en cours à mon adresse"
+  },
+  {
+   "url": "https://www.eaufrance.fr/la-secheresse",
+   "citation": "Le bulletin national de situation hydrologique décrit la situation quantitative des milieux aquatiques"
+  },
+  {
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/evolutions-de-la-ressource-en-eau-renouvelable-en-france-metropolitaine-de-1990-2018",
+   "citation": "Plus de 30 % du territoire est touché chaque année par des restrictions d'usages de l'eau entre 2017 et 2020"
+  },
+  {
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/evolutions-de-la-ressource-en-eau-renouvelable-en-france-metropolitaine-de-1990-2018",
+   "citation": "des mesures de restrictions temporaires et graduelles sont déclenchées par les préfets"
+  },
+  {
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/evolutions-de-la-ressource-en-eau-renouvelable-en-france-metropolitaine-de-1990-2018",
+   "citation": "Entre 1959 et 2018"
+  },
+  {
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/evolutions-de-la-ressource-en-eau-renouvelable-en-france-metropolitaine-de-1990-2018",
+   "citation": "le volume annuel d’eau douce renouvelable qui provient des précipitations décroît dans 41 % des sous-bassins, presque tous situés dans le sud de la France"
+  }
+ ]
+}
