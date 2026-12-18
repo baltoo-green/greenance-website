@@ -1,0 +1,240 @@
+{
+ "sujet": "lot-1/3",
+ "slug": "retrait-gonflement-argiles-batiment",
+ "date": "2026-12-18",
+ "expression": "retrait gonflement des argiles",
+ "rubrique": "Sols",
+ "title": "Retrait-gonflement des argiles : effets sur un bâtiment",
+ "h1": "Retrait-gonflement des argiles : ce que ça change pour un bâtiment",
+ "description": "Un sol argileux se rétracte quand il sèche et gonfle quand il reprend de l'eau. Le bâtiment bouge et se fissure. Le schéma, la carte publique et les coûts.",
+ "reponse": "Un sol argileux se comporte comme une éponge. Il <strong>se rétracte</strong> quand il sèche et <strong>gonfle</strong> quand il reprend de l'eau. Sous un bâtiment, ces mouvements ne sont pas égaux partout : les fondations bougent et les murs se fissurent. Le phénomène n'est pas dangereux pour l'homme, mais il abîme le bâti.",
+ "schema": {
+  "type": "schema",
+  "titre": "Le même sol, deux saisons",
+  "svg": [
+   "<svg viewBox=\"0 0 360 350\" role=\"img\" aria-label=\"Été sec : le sol argileux sèche et se rétracte, une partie du bâtiment descend et le mur se fissure\" xmlns=\"http://www.w3.org/2000/svg\"><title>Été sec : le sol argileux sèche et se rétracte, une partie du bâtiment descend et le mur se fissure</title><text x=\"180\" y=\"22\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#1A1A1A\">Été sec</text><line x1=\"20\" y1=\"200\" x2=\"340\" y2=\"200\" stroke=\"#9CA3AF\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><rect x=\"0\" y=\"214\" width=\"360\" height=\"86\" fill=\"#D9B48C\"/><rect x=\"0\" y=\"300\" width=\"360\" height=\"50\" fill=\"#8A8F98\"/><text x=\"180\" y=\"331\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#FFFFFF\">Sol stable, en profondeur</text><path d=\"M67 214L77 214L72 260Z\" fill=\"#7A5A3A\"/><path d=\"M91 214L101 214L96 260Z\" fill=\"#7A5A3A\"/><path d=\"M263 214L273 214L268 260Z\" fill=\"#7A5A3A\"/><path d=\"M287 214L297 214L292 260Z\" fill=\"#7A5A3A\"/><rect x=\"112\" y=\"118\" width=\"68\" height=\"86\" fill=\"#F4F8F5\" stroke=\"#4B5563\" stroke-width=\"2\"/><rect x=\"180\" y=\"128\" width=\"68\" height=\"86\" fill=\"#F4F8F5\" stroke=\"#4B5563\" stroke-width=\"2\"/><path d=\"M104 118L180 84L180 118Z\" fill=\"#CFDDD3\" stroke=\"#4B5563\" stroke-width=\"2\"/><path d=\"M180 128L180 94L256 128Z\" fill=\"#CFDDD3\" stroke=\"#4B5563\" stroke-width=\"2\"/><rect x=\"112\" y=\"204\" width=\"14\" height=\"24\" fill=\"#4B5563\"/><rect x=\"234\" y=\"214\" width=\"14\" height=\"24\" fill=\"#4B5563\"/><polyline points=\"180,96 174,120 186,144 175,168 184,190 180,204\" fill=\"none\" stroke=\"#B4472E\" stroke-width=\"3\"/><text x=\"100\" y=\"150\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#B4472E\">fissure</text><rect x=\"28\" y=\"238\" width=\"4\" height=\"34\" fill=\"#D98A2B\"/><path d=\"M21 272L39 272L30 286Z\" fill=\"#D98A2B\"/><rect x=\"178\" y=\"238\" width=\"4\" height=\"34\" fill=\"#D98A2B\"/><path d=\"M171 272L189 272L180 286Z\" fill=\"#D98A2B\"/><rect x=\"328\" y=\"238\" width=\"4\" height=\"34\" fill=\"#D98A2B\"/><path d=\"M321 272L339 272L330 286Z\" fill=\"#D98A2B\"/><text x=\"105\" y=\"268\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#1A1A1A\">L’argile sèche</text><text x=\"255\" y=\"268\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#1A1A1A\">et se rétracte</text></svg>",
+   "<svg viewBox=\"0 0 360 350\" role=\"img\" aria-label=\"Saison humide : le sol argileux reprend de l’eau et gonfle, il repousse les fondations vers le haut\" xmlns=\"http://www.w3.org/2000/svg\"><title>Saison humide : le sol argileux reprend de l’eau et gonfle, il repousse les fondations vers le haut</title><text x=\"180\" y=\"22\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#1A1A1A\">Saison humide</text><line x1=\"20\" y1=\"200\" x2=\"340\" y2=\"200\" stroke=\"#9CA3AF\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><rect x=\"0\" y=\"192\" width=\"360\" height=\"108\" fill=\"#B98E63\"/><rect x=\"0\" y=\"300\" width=\"360\" height=\"50\" fill=\"#8A8F98\"/><text x=\"180\" y=\"331\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#FFFFFF\">Sol stable, en profondeur</text><line x1=\"52\" y1=\"52\" x2=\"44\" y2=\"84\" stroke=\"#3B7FB5\" stroke-width=\"3\"/><line x1=\"66\" y1=\"96\" x2=\"58\" y2=\"128\" stroke=\"#3B7FB5\" stroke-width=\"3\"/><line x1=\"96\" y1=\"52\" x2=\"88\" y2=\"84\" stroke=\"#3B7FB5\" stroke-width=\"3\"/><line x1=\"110\" y1=\"96\" x2=\"102\" y2=\"128\" stroke=\"#3B7FB5\" stroke-width=\"3\"/><line x1=\"264\" y1=\"52\" x2=\"256\" y2=\"84\" stroke=\"#3B7FB5\" stroke-width=\"3\"/><line x1=\"278\" y1=\"96\" x2=\"270\" y2=\"128\" stroke=\"#3B7FB5\" stroke-width=\"3\"/><line x1=\"308\" y1=\"52\" x2=\"300\" y2=\"84\" stroke=\"#3B7FB5\" stroke-width=\"3\"/><line x1=\"322\" y1=\"96\" x2=\"314\" y2=\"128\" stroke=\"#3B7FB5\" stroke-width=\"3\"/><rect x=\"112\" y=\"104\" width=\"136\" height=\"88\" fill=\"#F4F8F5\" stroke=\"#4B5563\" stroke-width=\"2\"/><path d=\"M104 104L180 70L256 104Z\" fill=\"#CFDDD3\" stroke=\"#4B5563\" stroke-width=\"2\"/><rect x=\"112\" y=\"192\" width=\"14\" height=\"24\" fill=\"#4B5563\"/><rect x=\"234\" y=\"192\" width=\"14\" height=\"24\" fill=\"#4B5563\"/><rect x=\"28\" y=\"252\" width=\"4\" height=\"34\" fill=\"#3B7FB5\"/><path d=\"M21 252L39 252L30 238Z\" fill=\"#3B7FB5\"/><rect x=\"178\" y=\"252\" width=\"4\" height=\"34\" fill=\"#3B7FB5\"/><path d=\"M171 252L189 252L180 238Z\" fill=\"#3B7FB5\"/><rect x=\"328\" y=\"252\" width=\"4\" height=\"34\" fill=\"#3B7FB5\"/><path d=\"M321 252L339 252L330 238Z\" fill=\"#3B7FB5\"/><text x=\"105\" y=\"268\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#1A1A1A\">L’argile reprend</text><text x=\"255\" y=\"268\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#1A1A1A\">de l’eau et gonfle</text></svg>"
+  ],
+  "legende": "Coupe simplifiée. Le trait pointillé marque le niveau de départ du sol. D'après <a href=\"https://www.georisques.gouv.fr/minformer-sur-un-risque/retrait-gonflement-des-argiles\" target=\"_blank\" rel=\"noopener\">Géorisques</a>."
+ },
+ "blocs": [
+  {
+   "type": "h2",
+   "texte": "Le sol d'un côté, le bâtiment de l'autre"
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "",
+    "L'exposition",
+    "La vulnérabilité"
+   ],
+   "lignes": [
+    [
+     "Ce qu'on regarde",
+     "Le sol à l'adresse du bâtiment",
+     "Le bâtiment lui-même"
+    ],
+    [
+     "Ce qui pèse",
+     "Une argile sensible à l'eau, classée en exposition faible, moyenne ou forte",
+     "Une structure légère et des fondations peu profondes"
+    ],
+    [
+     "Où le lire",
+     "Sur la carte publique de Géorisques",
+     "Dans le dossier du bâtiment : année, fondations, étude de sol"
+    ]
+   ]
+  },
+  {
+   "type": "deux",
+   "gauche": [
+    {
+     "type": "exemple",
+     "titre": "L'exemple de l'entrepôt hypothéqué",
+     "textes": [
+      "Un entrepôt léger, posé sur un sol argileux, est hypothéqué pour un prêt. Après plusieurs étés secs, un mur se fissure et le dallage se disloque. C'est un cas imaginé.",
+      "L'activité continue. Mais <strong>le bien hypothéqué vaut moins</strong>, et il faut payer la réparation."
+     ]
+    }
+   ],
+   "droite": [
+    {
+     "type": "schema",
+     "titre": "Des sinistres de plus en plus coûteux",
+     "svg": [
+      "<svg viewBox=\"0 0 620 170\" role=\"img\" aria-label=\"Coût moyen des sinistres par an : 375 millions d’euros entre 1995 et 2015, environ 1,5 milliard d’euros entre 2018 et 2022\" xmlns=\"http://www.w3.org/2000/svg\"><title>Coût moyen des sinistres par an : 375 millions d’euros entre 1995 et 2015, environ 1,5 milliard d’euros entre 2018 et 2022</title><text x=\"0\" y=\"26\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#1A1A1A\">1995-2015</text><text x=\"0\" y=\"58\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"500\" fill=\"#4B5563\">par an</text><rect x=\"70\" y=\"40\" width=\"100\" height=\"26\" rx=\"6\" fill=\"#5A9E6F\"/><text x=\"180\" y=\"59\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1A1A1A\">375 M€</text><text x=\"0\" y=\"110\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#1A1A1A\">2018-2022</text><text x=\"0\" y=\"142\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"500\" fill=\"#4B5563\">par an</text><rect x=\"70\" y=\"124\" width=\"400\" height=\"26\" rx=\"6\" fill=\"#D98A2B\"/><text x=\"480\" y=\"143\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1A1A1A\">environ 1,5 Md€</text></svg>"
+     ],
+     "legende": "Coût moyen par an des sinistres liés au retrait-gonflement des argiles, France. Les deux périodes n'ont pas la même durée. Source : <a href=\"https://www.ecologie.gouv.fr/politiques-publiques/sols-argileux-secheresse-construction\" target=\"_blank\" rel=\"noopener\">ministère de la Transition écologique, d'après CCR</a>."
+    }
+   ]
+  },
+  {
+   "type": "deux",
+   "gauche": [
+    {
+     "type": "h2",
+     "texte": "Et pour un bâtiment d'entreprise ?"
+    },
+    {
+     "type": "p",
+     "texte": "Les chiffres publics comptent les maisons : plus de <strong>12 millions</strong> sont en zone d'exposition moyenne ou forte (<a href=\"https://www.georisques.gouv.fr/minformer-sur-un-risque/retrait-gonflement-des-argiles\" target=\"_blank\" rel=\"noopener\">Géorisques</a>). Elles sont les plus touchées, car leurs fondations sont peu profondes. Les règles de construction de la loi Elan visent l'habitation, pas l'entrepôt (<a href=\"https://www.ecologie.gouv.fr/politiques-publiques/sols-argileux-secheresse-construction\" target=\"_blank\" rel=\"noopener\">ministère</a>)."
+    },
+    {
+     "type": "p",
+     "texte": "La carte, elle, décrit le sol. Elle se consulte à l'adresse sur Géorisques. Depuis sa mise à jour de janvier 2026, les zones moyenne et forte couvrent <strong>55 %</strong> du territoire hexagonal, contre 48 % en 2020 (<a href=\"https://www.ecologie.gouv.fr/politiques-publiques/sols-argileux-secheresse-construction\" target=\"_blank\" rel=\"noopener\">ministère</a>)."
+    }
+   ],
+   "droite": [
+    {
+     "type": "h2",
+     "texte": "Ce que cela change pour un prêteur"
+    },
+    {
+     "type": "liste",
+     "items": [
+      "<strong>Le bien hypothéqué peut perdre de la valeur.</strong> Les dégâts touchent la structure et les fondations. Reprendre des fondations coûte plus cher que les adapter dès la construction.",
+      "<strong>Le risque est lent.</strong> Les fissures peuvent apparaître pendant la durée du prêt.",
+      "<strong>L'assurance ne joue pas toujours.</strong> Le phénomène peut être classé catastrophe naturelle (<a href=\"https://www.brgm.fr/fr/actualite/dossier-thematique/risques-amenagement-territoire-retrait-gonflement-argiles\" target=\"_blank\" rel=\"noopener\">BRGM</a>). Ce n'est pas automatique."
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Le risque se lit à l'adresse du bâtiment, pas à celle du siège : c'est le principe de notre <a href=\"/methodologie.html\">méthodologie</a>."
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Comment savoir si un terrain est en zone argileuse ?",
+   "r": "En cherchant l'adresse sur <a href=\"https://www.georisques.gouv.fr/minformer-sur-un-risque/retrait-gonflement-des-argiles\" target=\"_blank\" rel=\"noopener\">Géorisques</a>. La carte, dressée par le BRGM, classe le territoire hexagonal en exposition faible, moyenne ou forte."
+  },
+  {
+   "q": "Quels sont les signes du retrait-gonflement des argiles sur un bâtiment ?",
+   "r": "Des fissures en façade, des portes et des fenêtres qui se déforment, un dallage ou des cloisons qui se disloquent, un garage ou une terrasse qui se décolle, parfois une canalisation enterrée qui casse (<a href=\"https://www.ecologie.gouv.fr/politiques-publiques/sols-argileux-secheresse-construction\" target=\"_blank\" rel=\"noopener\">ministère</a>)."
+  },
+  {
+   "q": "Le retrait-gonflement des argiles est-il couvert par l'assurance ?",
+   "r": "Il peut être classé catastrophe naturelle et ouvrir droit à une indemnisation. Il est pris en charge par ce régime depuis 1989 (<a href=\"https://www.brgm.fr/fr/actualite/dossier-thematique/risques-amenagement-territoire-retrait-gonflement-argiles\" target=\"_blank\" rel=\"noopener\">BRGM</a>). Il représente 42 % des dommages assurés à ce titre, selon le <a href=\"https://www.ecologie.gouv.fr/politiques-publiques/sols-argileux-secheresse-construction\" target=\"_blank\" rel=\"noopener\">ministère</a> (page mise à jour en avril 2026, France)."
+  },
+  {
+   "q": "Une étude de sol est-elle obligatoire en zone argileuse ?",
+   "r": "Oui pour une maison, en zone d'exposition moyenne ou forte : le vendeur d'un terrain constructible fournit une étude géotechnique, et le constructeur adapte l'ouvrage. La règle vise les bâtiments d'habitation de 2 logements au plus (<a href=\"https://www.ecologie.gouv.fr/politiques-publiques/sols-argileux-secheresse-construction\" target=\"_blank\" rel=\"noopener\">ministère</a>)."
+  },
+  {
+   "q": "Pourquoi les maisons sont-elles les plus touchées ?",
+   "r": "Parce que leur structure est légère et leurs fondations généralement superficielles (<a href=\"https://www.statistiques.developpement-durable.gouv.fr/nouveau-zonage-dexposition-au-retrait-gonflement-des-argiles-plus-de-104-millions-de-maisons\" target=\"_blank\" rel=\"noopener\">SDES</a>)."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Géorisques, « Retrait-gonflement des argiles »",
+   "url": "https://www.georisques.gouv.fr/minformer-sur-un-risque/retrait-gonflement-des-argiles"
+  },
+  {
+   "nom": "Ministère de la Transition écologique, « Retrait-gonflement des argiles dans la construction », mis à jour le 9 avril 2026",
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/sols-argileux-secheresse-construction"
+  },
+  {
+   "nom": "BRGM, « Risques et aménagement du territoire : retrait-gonflement des argiles », dossier thématique, novembre 2020",
+   "url": "https://www.brgm.fr/fr/actualite/dossier-thematique/risques-amenagement-territoire-retrait-gonflement-argiles"
+  },
+  {
+   "nom": "SDES, « Nouveau zonage d'exposition au retrait-gonflement des argiles », juin 2021",
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/nouveau-zonage-dexposition-au-retrait-gonflement-des-argiles-plus-de-104-millions-de-maisons"
+  }
+ ],
+ "voir_aussi": [
+  "/methodologie.html",
+  "/glossaire.html",
+  "/encore.html"
+ ],
+ "faits": [
+  {
+   "url": "https://www.georisques.gouv.fr/minformer-sur-un-risque/retrait-gonflement-des-argiles",
+   "citation": "se comporte comme une éponge"
+  },
+  {
+   "url": "https://www.georisques.gouv.fr/minformer-sur-un-risque/retrait-gonflement-des-argiles",
+   "citation": "il va se rétracter lorsqu’il y a évaporation en période sèche"
+  },
+  {
+   "url": "https://www.georisques.gouv.fr/minformer-sur-un-risque/retrait-gonflement-des-argiles",
+   "citation": "il va gonfler en période pluvieuse ou humide lorsque l’apport en eau est important"
+  },
+  {
+   "url": "https://www.georisques.gouv.fr/minformer-sur-un-risque/retrait-gonflement-des-argiles",
+   "citation": "Ce tassement différentiel peut perturber l’équilibre des ouvrages et créer des désordres de plus ou moins grande ampleur sur les fondations comme en surface"
+  },
+  {
+   "url": "https://www.georisques.gouv.fr/minformer-sur-un-risque/retrait-gonflement-des-argiles",
+   "citation": "Plus de 12 millions de maisons individuelles se trouvent en zones d’exposition moyenne ou forte au phénomène de retrait-gonflement des argiles"
+  },
+  {
+   "url": "https://www.georisques.gouv.fr/minformer-sur-un-risque/retrait-gonflement-des-argiles",
+   "citation": "La carte d’exposition du territoire au phénomène de retrait-gonflement des argiles a été mise à jour en janvier 2026"
+  },
+  {
+   "url": "https://www.brgm.fr/fr/actualite/dossier-thematique/risques-amenagement-territoire-retrait-gonflement-argiles",
+   "citation": "Le retrait-gonflement des argiles est un risque géologique non-dangereux pour l’homme mais potentiellement très dommageable pour le bâti"
+  },
+  {
+   "url": "https://www.brgm.fr/fr/actualite/dossier-thematique/risques-amenagement-territoire-retrait-gonflement-argiles",
+   "citation": "il peut être classé comme catastrophe naturelle et ouvrir droit à des indemnisations"
+  },
+  {
+   "url": "https://www.brgm.fr/fr/actualite/dossier-thematique/risques-amenagement-territoire-retrait-gonflement-argiles",
+   "citation": "Pris en charge depuis 1989 par le régime d’indemnisation des catastrophes naturelles"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/sols-argileux-secheresse-construction",
+   "citation": "elles disposent le plus souvent de fondations superficielles, moins profondes que celles des bâtiments collectifs"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/sols-argileux-secheresse-construction",
+   "citation": "ils affectent la structure même des bâtiments et/ou leurs fondations"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/sols-argileux-secheresse-construction",
+   "citation": "Ces variations sont lentes"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/sols-argileux-secheresse-construction",
+   "citation": "42% des dommages assurés au titre du dispositif Cat Nat"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/sols-argileux-secheresse-construction",
+   "citation": "il est passé de 375 millions d'euros par an en moyenne sur la période 1995-2015 à environ 1,5 milliard d'euros par an sur la période 2018–2022"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/sols-argileux-secheresse-construction",
+   "citation": "La réalisation des fondations adaptées dès la construction sera également moins coûteuse qu'une reprise en sous-œuvre une fois le bâtiment construit"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/sols-argileux-secheresse-construction",
+   "citation": "hiérarchise selon l'importance de leur exposition : faible, moyenne ou forte"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/sols-argileux-secheresse-construction",
+   "citation": "elles représentent dorénavant 55 % du territoire hexagonal contre 48 % en 202"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/sols-argileux-secheresse-construction",
+   "citation": "immeubles à usage d'habitation (ou à usage professionnel et d'habitation) ne comportant pas plus de deux logements"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/sols-argileux-secheresse-construction",
+   "citation": "Il doit donc lui fournir une étude géotechnique préalable"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/sols-argileux-secheresse-construction",
+   "citation": "Une dislocation des dallages et des cloisons"
+  },
+  {
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/nouveau-zonage-dexposition-au-retrait-gonflement-des-argiles-plus-de-104-millions-de-maisons",
+   "citation": "principalement dans les maisons individuelles aux structures légères particulièrement vulnérables en raison de fondations généralement superficielles"
+  }
+ ]
+}

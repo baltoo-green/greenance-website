@@ -27,6 +27,7 @@ Built first for banks (credit analysts, risk management, ESG and compliance team
 - [ENCORE: the database behind sector-level nature risk scoring](https://greenance.fr/encore.html)
 
 ## Articles (French)
+- [Retrait-gonflement des argiles : ce que ça change pour un bâtiment](https://greenance.fr/articles/retrait-gonflement-argiles-batiment.html): Un sol argileux se rétracte quand il sèche et gonfle quand il reprend de l'eau. Le bâtiment bouge et se fissure. Le schéma, la carte publique et les coûts.
 - [Stress hydrique : définition, carte et lecture pour un site](https://greenance.fr/articles/stress-hydrique-definition-carte.html): Le stress hydrique compare l'eau demandée à l'eau disponible dans un bassin. Définition, seuils, carte mondiale et lecture site par site, sources publiques.
 - [Prélèvement ou consommation d'eau : quelle différence ?](https://greenance.fr/articles/prelevement-ou-consommation-eau.html): Prélever, c'est sortir l'eau du milieu. Consommer, c'est ne pas la rendre. La différence expliquée en un schéma, un exemple parlant et des chiffres publics.
 
