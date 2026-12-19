@@ -1,0 +1,267 @@
+{
+ "sujet": "lot-1/4",
+ "slug": "glissement-terrain-chute-blocs-effondrement",
+ "date": "2026-12-19",
+ "expression": "glissement de terrain",
+ "rubrique": "Sols",
+ "title": "Glissement de terrain, chute de blocs, effondrement",
+ "h1": "Glissement, chute de blocs, effondrement : les mouvements de terrain",
+ "description": "Un mouvement de terrain est un déplacement du sol ou du sous-sol. Glissement, chute de blocs, effondrement : 3 formes, un schéma et les chiffres publics.",
+ "reponse": "Un <strong>mouvement de terrain</strong> est un déplacement du sol ou du sous-sol. Il en existe 3 grandes formes : le sol <strong>glisse</strong> sur une pente, la roche <strong>tombe</strong> d'une falaise, ou le sol <strong>s'effondre</strong> au-dessus d'un vide. Certains sont lents et abîment les bâtiments. D'autres sont soudains et mettent aussi les personnes en danger.",
+ "schema": {
+  "type": "schema",
+  "titre": "Trois façons de bouger",
+  "svg": [
+   "<svg viewBox=\"0 0 630 330\" role=\"img\" aria-label=\"Trois mouvements de terrain en coupe : un glissement sur une pente, une chute de blocs depuis une falaise, un effondrement au-dessus d’une cavité\" xmlns=\"http://www.w3.org/2000/svg\"><title>Trois mouvements de terrain en coupe : un glissement sur une pente, une chute de blocs depuis une falaise, un effondrement au-dessus d’une cavité</title><text x=\"100\" y=\"24\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#1A1A1A\">Glissement</text><path d=\"M0 290L0 90L40 90L130 250L200 250L200 290Z\" fill=\"#8A8F98\"/><path d=\"M48 104Q70 190 128 246L150 250L140 222Q92 172 70 112Z\" fill=\"#D9B48C\" stroke=\"#B4472E\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><path d=\"M96 128L122 174\" stroke=\"#D98A2B\" stroke-width=\"4\" fill=\"none\"/><path d=\"M114 178L130 169L128 190Z\" fill=\"#D98A2B\"/><rect x=\"140\" y=\"216\" width=\"56\" height=\"34\" fill=\"#F4F8F5\" stroke=\"#4B5563\" stroke-width=\"2\"/><path d=\"M140 216L154 204L154 216L168 204L168 216L182 204L182 216Z\" fill=\"#CFDDD3\" stroke=\"#4B5563\" stroke-width=\"2\"/><rect x=\"184\" y=\"192\" width=\"8\" height=\"24\" fill=\"#4B5563\"/><text x=\"100\" y=\"314\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#4B5563\">Le sol glisse sur la pente</text><text x=\"315\" y=\"24\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#1A1A1A\">Chute de blocs</text><path d=\"M215 290L215 70L277 70L285 250L415 250L415 290Z\" fill=\"#8A8F98\"/><path d=\"M277 70L265 96L281 110\" stroke=\"#B4472E\" stroke-width=\"2\" fill=\"none\"/><rect x=\"291\" y=\"104\" width=\"20\" height=\"18\" rx=\"3\" fill=\"#8A8F98\" stroke=\"#4B5563\" stroke-width=\"1.5\" transform=\"rotate(18 301 113)\"/><rect x=\"299\" y=\"160\" width=\"15\" height=\"14\" rx=\"3\" fill=\"#8A8F98\" stroke=\"#4B5563\" stroke-width=\"1.5\" transform=\"rotate(-20 306 167)\"/><rect x=\"293\" y=\"234\" width=\"22\" height=\"16\" rx=\"3\" fill=\"#8A8F98\" stroke=\"#4B5563\" stroke-width=\"1.5\"/><path d=\"M325 118L325 196\" stroke=\"#D98A2B\" stroke-width=\"4\" fill=\"none\"/><path d=\"M316 196L334 196L325 212Z\" fill=\"#D98A2B\"/><rect x=\"349\" y=\"216\" width=\"56\" height=\"34\" fill=\"#F4F8F5\" stroke=\"#4B5563\" stroke-width=\"2\"/><path d=\"M349 216L363 204L363 216L377 204L377 216L391 204L391 216Z\" fill=\"#CFDDD3\" stroke=\"#4B5563\" stroke-width=\"2\"/><rect x=\"393\" y=\"192\" width=\"8\" height=\"24\" fill=\"#4B5563\"/><text x=\"315\" y=\"314\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#4B5563\">La roche se détache</text><text x=\"530\" y=\"24\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#1A1A1A\">Effondrement</text><rect x=\"430\" y=\"170\" width=\"200\" height=\"120\" fill=\"#D9B48C\"/><ellipse cx=\"508\" cy=\"244\" rx=\"56\" ry=\"24\" fill=\"#FFFFFF\" stroke=\"#4B5563\" stroke-width=\"1.5\"/><path d=\"M478 170L490 224L526 224L538 170Z\" fill=\"#FFFFFF\" stroke=\"#B4472E\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><path d=\"M508 130L508 182\" stroke=\"#D98A2B\" stroke-width=\"4\" fill=\"none\"/><path d=\"M499 182L517 182L508 198Z\" fill=\"#D98A2B\"/><rect x=\"554\" y=\"136\" width=\"56\" height=\"34\" fill=\"#F4F8F5\" stroke=\"#4B5563\" stroke-width=\"2\"/><path d=\"M554 136L568 124L568 136L582 124L582 136L596 124L596 136Z\" fill=\"#CFDDD3\" stroke=\"#4B5563\" stroke-width=\"2\"/><rect x=\"598\" y=\"112\" width=\"8\" height=\"24\" fill=\"#4B5563\"/><text x=\"508\" y=\"249\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#4B5563\">cavité</text><text x=\"530\" y=\"314\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#4B5563\">Le toit du vide cède</text></svg>"
+  ],
+  "legende": "Coupes simplifiées. D'après <a href=\"https://www.ecologie.gouv.fr/politiques-publiques/mouvements-terrain\" target=\"_blank\" rel=\"noopener\">le ministère de la Transition écologique</a>."
+ },
+ "blocs": [
+  {
+   "type": "h2",
+   "texte": "Trois mouvements, trois terrains"
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "",
+    "Glissement",
+    "Chute de blocs",
+    "Effondrement"
+   ],
+   "lignes": [
+    [
+     "Ce qui bouge",
+     "Une masse de terrain, le long d'une surface de rupture",
+     "Des blocs détachés d'une falaise ou d'un versant rocheux",
+     "Le toit d'une cavité souterraine"
+    ],
+    [
+     "Ce qui le déclenche",
+     "Un sol gorgé d'eau",
+     "La roche fracturée, l'érosion, de fortes pluies",
+     "Une grotte, une ancienne carrière ou une mine laissée sans entretien"
+    ],
+    [
+     "Le rythme",
+     "Souvent lent",
+     "Rapide",
+     "Non prévisible"
+    ]
+   ]
+  },
+  {
+   "type": "deux",
+   "gauche": [
+    {
+     "type": "exemple",
+     "titre": "L'exemple de l'usine en pied de versant",
+     "textes": [
+      "Une usine est bâtie au pied d'une pente. Après un hiver très pluvieux, le versant glisse lentement. Le mur arrière se fissure. C'est un cas imaginé.",
+      "Un déplacement de quelques centimètres suffit à fissurer un bâtiment. <strong>Le terrain bouge peu, les dégâts sont lourds.</strong>"
+     ]
+    }
+   ],
+   "droite": [
+    {
+     "type": "schema",
+     "titre": "Les mouvements les plus recensés",
+     "svg": [
+      "<svg viewBox=\"0 0 620 170\" role=\"img\" aria-label=\"Sur 65 200 mouvements de terrain recensés, 39 % sont des effondrements de cavités, 26 % des glissements et 23 % des chutes de blocs\" xmlns=\"http://www.w3.org/2000/svg\"><title>Sur 65 200 mouvements de terrain recensés, 39 % sont des effondrements de cavités, 26 % des glissements et 23 % des chutes de blocs</title><text x=\"0\" y=\"39\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#1A1A1A\">Effondrements de cavités</text><rect x=\"200\" y=\"20\" width=\"312\" height=\"26\" rx=\"6\" fill=\"#7A5A3A\"/><text x=\"522.0\" y=\"39\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1A1A1A\">39 %</text><text x=\"0\" y=\"91\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#1A1A1A\">Glissements de terrain</text><rect x=\"200\" y=\"72\" width=\"208\" height=\"26\" rx=\"6\" fill=\"#D98A2B\"/><text x=\"418.0\" y=\"91\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1A1A1A\">26 %</text><text x=\"0\" y=\"143\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#1A1A1A\">Chutes de blocs</text><rect x=\"200\" y=\"124\" width=\"184\" height=\"26\" rx=\"6\" fill=\"#8A8F98\"/><text x=\"394.0\" y=\"143\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1A1A1A\">23 %</text></svg>"
+     ],
+     "legende": "Part de chaque forme parmi les 65 200 mouvements de terrain recensés en France entre 1900 et 2021, hors retrait-gonflement des argiles. Les autres formes ne sont pas montrées. Source : <a href=\"https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-risques-naturels-2023/19-mouvements-de-terrain-hors-retrait.php\" target=\"_blank\" rel=\"noopener\">SDES, Chiffres clés des risques naturels 2023</a>."
+    }
+   ]
+  },
+  {
+   "type": "deux",
+   "gauche": [
+    {
+     "type": "h2",
+     "texte": "Et pour une usine ?"
+    },
+    {
+     "type": "p",
+     "texte": "Tout dépend du terrain sous le site et autour de lui. Le BRGM inventorie les mouvements connus depuis 1994 et les localise dans une base publique, la BDMvt (<a href=\"https://www.ecologie.gouv.fr/politiques-publiques/mouvements-terrain\" target=\"_blank\" rel=\"noopener\">ministère</a>). Elle se consulte sur Géorisques."
+    },
+    {
+     "type": "p",
+     "texte": "Environ <strong>20 %</strong> du territoire métropolitain a une sensibilité élevée ou très élevée aux glissements, surtout en montagne (<a href=\"https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-risques-naturels-2023/21-glissements-de-terrain.php\" target=\"_blank\" rel=\"noopener\">SDES, 2023</a>). Dans les zones exposées, un plan de prévention peut imposer des fondations adaptées, ou interdire de construire."
+    }
+   ],
+   "droite": [
+    {
+     "type": "h2",
+     "texte": "Ce que cela change pour un prêteur"
+    },
+    {
+     "type": "liste",
+     "items": [
+      "<strong>Le bâtiment peut être perdu.</strong> Les dommages sont souvent irréversibles. La démolition reste parfois la seule solution (<a href=\"https://www.ecologie.gouv.fr/politiques-publiques/mouvements-terrain\" target=\"_blank\" rel=\"noopener\">ministère</a>).",
+      "<strong>L'accès peut être coupé.</strong> Dans les Alpes, une chute de blocs peut fermer une route pendant plusieurs mois (<a href=\"https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-risques-naturels-2023/22-risque-rocheux-et-chutes-de.php\" target=\"_blank\" rel=\"noopener\">SDES</a>).",
+      "<strong>L'assurance joue sous condition.</strong> Il faut un arrêté de catastrophe naturelle pour la commune."
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Le risque se lit à l'adresse du site, pas à celle du siège : c'est le principe de notre <a href=\"/methodologie.html\">méthodologie</a>."
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Quelle différence entre un glissement de terrain et un éboulement ?",
+   "r": "Dans un glissement, une masse de terrain se déplace sur une pente, souvent lentement. Dans un éboulement, des roches se détachent d'une falaise et tombent : le mouvement est rapide (<a href=\"https://www.georisques.gouv.fr/minformer-sur-un-risque/mouvement-de-terrain\" target=\"_blank\" rel=\"noopener\">Géorisques</a>)."
+  },
+  {
+   "q": "Quel est le mouvement de terrain le plus fréquent en France ?",
+   "r": "L'effondrement de cavité : 39 % des mouvements recensés en France entre 1900 et 2021, hors retrait-gonflement des argiles. Viennent ensuite les glissements (26 %) et les chutes de blocs (23 %) (<a href=\"https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-risques-naturels-2023/19-mouvements-de-terrain-hors-retrait.php\" target=\"_blank\" rel=\"noopener\">SDES</a>)."
+  },
+  {
+   "q": "Un glissement de terrain est-il couvert par l'assurance ?",
+   "r": "Oui, par la couverture « catastrophes naturelles » des contrats d'assurance dommages aux biens. L'indemnisation peut être engagée si un arrêté de catastrophe naturelle est paru pour la commune (<a href=\"https://www.ecologie.gouv.fr/politiques-publiques/mouvements-terrain\" target=\"_blank\" rel=\"noopener\">ministère</a>)."
+  },
+  {
+   "q": "Le retrait-gonflement des argiles est-il un mouvement de terrain ?",
+   "r": "Oui. Mais il est compté à part dans les statistiques et dans le régime des catastrophes naturelles (<a href=\"https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-risques-naturels-2023/19-mouvements-de-terrain-hors-retrait.php\" target=\"_blank\" rel=\"noopener\">SDES</a>)."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Ministère de la Transition écologique, « Mouvements de terrain », publié le 4 mars 2026",
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/mouvements-terrain"
+  },
+  {
+   "nom": "Géorisques, « Mouvement de terrain »",
+   "url": "https://www.georisques.gouv.fr/minformer-sur-un-risque/mouvement-de-terrain"
+  },
+  {
+   "nom": "SDES, Chiffres clés des risques naturels, édition 2023, « Mouvements de terrain hors retrait-gonflement des argiles »",
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-risques-naturels-2023/19-mouvements-de-terrain-hors-retrait.php"
+  },
+  {
+   "nom": "SDES, Chiffres clés des risques naturels, édition 2023, « Glissements de terrain »",
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-risques-naturels-2023/21-glissements-de-terrain.php"
+  },
+  {
+   "nom": "SDES, Chiffres clés des risques naturels, édition 2023, « Risque rocheux et chutes de blocs »",
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-risques-naturels-2023/22-risque-rocheux-et-chutes-de.php"
+  }
+ ],
+ "voir_aussi": [
+  "/methodologie.html",
+  "/glossaire.html",
+  "/encore.html"
+ ],
+ "faits": [
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/mouvements-terrain",
+   "citation": "Les mouvements de terrain regroupent un ensemble de déplacements, plus ou moins brutaux, du sol ou du sous-sol"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/mouvements-terrain",
+   "citation": "Ils peuvent mobiliser des volumes considérables de terrain, qui se déplacent le long d’une surface de rupture"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/mouvements-terrain",
+   "citation": "Les glissements de terrain se produisent généralement en situation de forte saturation des sols en eau"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/mouvements-terrain",
+   "citation": "l’évolution des falaises et des versants rocheux engendre des chutes de pierres"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/mouvements-terrain",
+   "citation": "peut entraîner l’effondrement du toit de la cavité"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/mouvements-terrain",
+   "citation": "subissent une fissuration intense en cas de déplacement de quelques centimètres seulement"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/mouvements-terrain",
+   "citation": "les dommages aux biens sont considérables et souvent irréversibles"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/mouvements-terrain",
+   "citation": "la délocalisation et la démolition restent les seules solutions"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/mouvements-terrain",
+   "citation": "Depuis 1994, le Bureau de recherches géologiques et minières (BRGM) inventorie tous les mouvements de terrain"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/mouvements-terrain",
+   "citation": "recense et géolocalise de façon homogène"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/mouvements-terrain",
+   "citation": "le PPRN peut prescrire ou recommander des dispositions constructives, telles que l’adaptation des projets et de leurs fondations"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/mouvements-terrain",
+   "citation": "Dans certains cas, l’inconstructibilité est la seule solution"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/mouvements-terrain",
+   "citation": "sont couverts au titre de la garantie catastrophes naturelles des contrats d’assurance dommages aux biens"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/mouvements-terrain",
+   "citation": "si un arrêté interministériel de déclaration de l’état de catastrophe naturelle est paru au Journal officiel pour la commune concernée"
+  },
+  {
+   "url": "https://www.georisques.gouv.fr/minformer-sur-un-risque/mouvement-de-terrain",
+   "citation": "les mouvements lents , qui déforment progressivement le sol et finissent par endommager les constructions"
+  },
+  {
+   "url": "https://www.georisques.gouv.fr/minformer-sur-un-risque/mouvement-de-terrain",
+   "citation": "soudains et brutaux, qui peuvent mettre en danger"
+  },
+  {
+   "url": "https://www.georisques.gouv.fr/minformer-sur-un-risque/mouvement-de-terrain",
+   "citation": "sont des mouvements de terrain rapides causés par une fracturation du massif"
+  },
+  {
+   "url": "https://www.georisques.gouv.fr/minformer-sur-un-risque/mouvement-de-terrain",
+   "citation": "l’érosion, une forte pluviométrie ou la végétation"
+  },
+  {
+   "url": "https://www.georisques.gouv.fr/minformer-sur-un-risque/mouvement-de-terrain",
+   "citation": "déplacement lent d'une masse de terrain sur une pente"
+  },
+  {
+   "url": "https://www.georisques.gouv.fr/minformer-sur-un-risque/mouvement-de-terrain",
+   "citation": "L’effondrement d’une cavité n’étant pas prévisible"
+  },
+  {
+   "url": "https://www.georisques.gouv.fr/minformer-sur-un-risque/mouvement-de-terrain",
+   "citation": "en cas d’absence d’entretien"
+  },
+  {
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-risques-naturels-2023/19-mouvements-de-terrain-hors-retrait.php",
+   "citation": "plus de 65 200 mouvements de terrain (hors retrait-gonflement des argiles) ont été recensés en France"
+  },
+  {
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-risques-naturels-2023/19-mouvements-de-terrain-hors-retrait.php",
+   "citation": "Les effondrements de cavités prédominent (39 %), devant notamment les glissements de terrain (26 %) et les chutes de blocs (23 %)"
+  },
+  {
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-risques-naturels-2023/19-mouvements-de-terrain-hors-retrait.php",
+   "citation": "excepté le retrait-gonflement des argiles, sont regroupés sous l'appellation unique"
+  },
+  {
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-risques-naturels-2023/21-glissements-de-terrain.php",
+   "citation": "environ 20 % du territoire a une sensibilité élevée ou très élevée aux glissements de terrain"
+  },
+  {
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-risques-naturels-2023/21-glissements-de-terrain.php",
+   "citation": "Les zones de montagne (Alpes, Corse, Massif central, Pyrénées, Vosges) sont particulièrement sensibles"
+  },
+  {
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-risques-naturels-2023/22-risque-rocheux-et-chutes-de.php",
+   "citation": "jusqu'à la coupure complète du réseau durant plusieurs mois"
+  }
+ ]
+}
