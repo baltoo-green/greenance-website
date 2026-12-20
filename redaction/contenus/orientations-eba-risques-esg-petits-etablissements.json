@@ -1,0 +1,233 @@
+{
+ "sujet": "lot-1/5",
+ "slug": "orientations-eba-risques-esg-petits-etablissements",
+ "date": "2026-12-20",
+ "expression": "eba esg",
+ "rubrique": "Réglementation",
+ "title": "Orientations EBA sur les risques ESG : 11 janvier 2027",
+ "h1": "Orientations EBA sur les risques ESG : le 11 janvier 2027 pour les petits établissements",
+ "description": "Les orientations EBA sur les risques ESG s'appliquent aux petites banques au plus tard le 11 janvier 2027. Qui est concerné, ce qui est allégé, ce qui reste dû.",
+ "reponse": "L'Autorité bancaire européenne (EBA) demande aux banques de repérer, mesurer et suivre leurs risques <strong>environnementaux, sociaux et de gouvernance</strong> (ESG). Ses orientations s'appliquent aux établissements <strong>de petite taille et non complexes</strong> au plus tard à partir du <strong>11 janvier 2027</strong>. Leur version est allégée, mais la nature y figure, pas seulement le climat.",
+ "schema": {
+  "type": "schema",
+  "titre": "Deux dates selon la taille de la banque",
+  "svg": [
+   "<svg viewBox=\"0 0 620 250\" role=\"img\" aria-label=\"Frise : orientations publiées le 9 janvier 2025, appliquées le 11 janvier 2026 aux autres établissements et au plus tard le 11 janvier 2027 aux petits\" xmlns=\"http://www.w3.org/2000/svg\"><title>Frise : orientations publiées le 9 janvier 2025, appliquées le 11 janvier 2026 aux autres établissements et au plus tard le 11 janvier 2027 aux petits</title><rect x=\"60\" y=\"118\" width=\"500\" height=\"4\" rx=\"2\" fill=\"#CFDDD3\"/><circle cx=\"90\" cy=\"120\" r=\"9\" fill=\"#6B7280\"/><text x=\"60\" y=\"84\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#1A1A1A\">9 janvier 2025</text><text x=\"60\" y=\"164\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#1A1A1A\">Publication</text><text x=\"60\" y=\"186\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#1A1A1A\">par l’EBA</text><circle cx=\"310\" cy=\"120\" r=\"9\" fill=\"#3B7FB5\"/><text x=\"310\" y=\"84\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#3B7FB5\">11 janvier 2026</text><text x=\"310\" y=\"164\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#1A1A1A\">Les autres</text><text x=\"310\" y=\"186\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#1A1A1A\">établissements</text><circle cx=\"530\" cy=\"120\" r=\"13\" fill=\"#D98A2B\"/><text x=\"560\" y=\"84\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#D98A2B\">11 janvier 2027</text><text x=\"560\" y=\"164\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#1A1A1A\">Les petits établissements</text><text x=\"560\" y=\"186\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#1A1A1A\">au plus tard</text><rect x=\"330\" y=\"212\" width=\"230\" height=\"28\" rx=\"14\" fill=\"#FBF1E3\"/><text x=\"445\" y=\"231\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#D98A2B\">L’échéance qui arrive</text></svg>"
+  ],
+  "legende": "Orientations EBA/GL/2025/01. Sources : <a href=\"https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-its-final-guidelines-management-esg-risks\" target=\"_blank\" rel=\"noopener\">EBA, communiqué du 9 janvier 2025</a> et <a href=\"https://www.eba.europa.eu/sites/default/files/2025-04/fb22982a-d69d-42cc-9d62-1023497ad58a/Guidelines%20on%20the%20management%20of%20ESG%20risks%20%28EBA%20GL%202025%2001%29_FR_COR.pdf\" target=\"_blank\" rel=\"noopener\">texte français, paragraphe 10</a>."
+ },
+ "blocs": [
+  {
+   "type": "h2",
+   "texte": "Petit ou pas : ce qui change"
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "",
+    "Petit établissement non complexe",
+    "Autre établissement"
+   ],
+   "lignes": [
+    [
+     "Qui est-ce",
+     "Une banque qui remplit 9 critères, dont un total d'actifs inférieur à 5 milliards d'euros en moyenne (<a href=\"https://www.bankingsupervision.europa.eu/framework/lsi/methodologies/html/index.fr.html\" target=\"_blank\" rel=\"noopener\">BCE</a>)",
+     "Toute banque qui ne les remplit pas"
+    ],
+    [
+     "Date d'application",
+     "Au plus tard le 11 janvier 2027",
+     "Le 11 janvier 2026"
+    ],
+    [
+     "Niveau attendu",
+     "Des dispositifs plus simples, mais à la mesure de ses risques",
+     "Des dispositifs plus complets"
+    ]
+   ]
+  },
+  {
+   "type": "deux",
+   "gauche": [
+    {
+     "type": "exemple",
+     "titre": "L'exemple d'une banque locale",
+     "textes": [
+      "Une banque locale fictive finance surtout des PME de son département. Son bilan est sous le seuil : elle est « de petite taille et non complexe ».",
+      "À l'échéance, elle doit pouvoir dire quels risques ESG pèsent vraiment sur ses prêts. <strong>Elle peut faire plus simple qu'une grande banque, pas faire l'impasse.</strong>"
+     ]
+    }
+   ],
+   "droite": [
+    {
+     "type": "schema",
+     "titre": "Ce qui est allégé, ce qui ne l'est pas",
+     "svg": [
+      "<svg viewBox=\"0 0 620 290\" role=\"img\" aria-label=\"Évaluation des risques ESG : chaque année pour les autres établissements, 1 année sur 2 pour les petits ; au moins 1 scénario défavorable pour les petits ; horizon d’au moins 10 ans pour tous\" xmlns=\"http://www.w3.org/2000/svg\"><title>Évaluation des risques ESG : chaque année pour les autres établissements, 1 année sur 2 pour les petits ; au moins 1 scénario défavorable pour les petits ; horizon d’au moins 10 ans pour tous</title><text x=\"310\" y=\"24\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#3B7FB5\">Autres</text><text x=\"500\" y=\"24\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#D98A2B\">Petits</text><text x=\"0\" y=\"74\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#1A1A1A\">Évaluer les risques</text><text x=\"0\" y=\"94\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#1A1A1A\">ESG qui comptent</text><rect x=\"220\" y=\"44\" width=\"180\" height=\"68\" rx=\"12\" fill=\"#EAF2F8\"/><rect x=\"410\" y=\"44\" width=\"180\" height=\"68\" rx=\"12\" fill=\"#FBF1E3\"/><text x=\"310\" y=\"84\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#2C5F88\">chaque année</text><text x=\"500\" y=\"84\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#B56F1C\">1 année sur 2</text><text x=\"0\" y=\"158\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#1A1A1A\">Tester la vulnérabilité</text><text x=\"0\" y=\"178\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#1A1A1A\">aux risques physiques</text><rect x=\"220\" y=\"128\" width=\"180\" height=\"68\" rx=\"12\" fill=\"#EAF2F8\"/><rect x=\"410\" y=\"128\" width=\"180\" height=\"68\" rx=\"12\" fill=\"#FBF1E3\"/><text x=\"310\" y=\"168\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#2C5F88\">1 ou plus, selon la taille</text><text x=\"500\" y=\"168\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#B56F1C\">au moins 1 scénario</text><text x=\"0\" y=\"242\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#1A1A1A\">Regarder</text><text x=\"0\" y=\"262\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#1A1A1A\">à long terme</text><rect x=\"220\" y=\"212\" width=\"370\" height=\"68\" rx=\"12\" fill=\"#F4F8F5\" stroke=\"#CFDDD3\" stroke-width=\"1.5\"/><text x=\"405\" y=\"252\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#2F6B45\">au moins 10 ans, pour tous</text></svg>"
+     ],
+     "legende": "Attentes des orientations EBA/GL/2025/01. Source : <a href=\"https://www.eba.europa.eu/sites/default/files/2025-04/fb22982a-d69d-42cc-9d62-1023497ad58a/Guidelines%20on%20the%20management%20of%20ESG%20risks%20%28EBA%20GL%202025%2001%29_FR_COR.pdf\" target=\"_blank\" rel=\"noopener\">EBA, texte français, paragraphes 11, 13 et 15</a>."
+    }
+   ]
+  },
+  {
+   "type": "deux",
+   "gauche": [
+    {
+     "type": "h2",
+     "texte": "Et pour une usine ?"
+    },
+    {
+     "type": "p",
+     "texte": "Sa banque est invitée à regarder <strong>où se trouvent ses sites de production</strong> et ce qui les menace : température, vent, eau, mouvements du sol. Elle cherche des données client par client, bien par bien (<a href=\"https://www.eba.europa.eu/sites/default/files/2025-04/fb22982a-d69d-42cc-9d62-1023497ad58a/Guidelines%20on%20the%20management%20of%20ESG%20risks%20%28EBA%20GL%202025%2001%29_FR_COR.pdf\" target=\"_blank\" rel=\"noopener\">EBA, paragraphes 15 et 24</a>)."
+    },
+    {
+     "type": "p",
+     "texte": "La donnée à consulter d'abord est celle que l'entreprise publie elle-même : son rapport de durabilité, ou la norme volontaire prévue pour les PME non cotées. Une usine qui connaît l'adresse et l'exposition de chaque site répond plus vite."
+    }
+   ],
+   "droite": [
+    {
+     "type": "h2",
+     "texte": "Ce que cela change pour un prêteur"
+    },
+    {
+     "type": "liste",
+     "items": [
+      "<strong>Trier.</strong> Dire quels risques ESG comptent pour son portefeuille, et garder la trace de la méthode, même quand la conclusion est « pas significatif ».",
+      "<strong>Voir plus large que le climat.</strong> L'évaluation couvre au moins le climat, la dégradation des écosystèmes et la perte de biodiversité.",
+      "<strong>Localiser.</strong> Les sites des clients et les bâtiments pris en sûreté."
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Cette lecture se fait site par site : c'est le principe de notre <a href=\"/methodologie.html\">méthodologie</a>."
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Les orientations EBA sur les risques ESG s'appliquent-elles aux petites banques ?",
+   "r": "Oui. Elles s'appliquent aux établissements de petite taille et non complexes au plus tard à partir du 11 janvier 2027, et aux autres depuis le 11 janvier 2026 (<a href=\"https://www.eba.europa.eu/sites/default/files/2025-04/fb22982a-d69d-42cc-9d62-1023497ad58a/Guidelines%20on%20the%20management%20of%20ESG%20risks%20%28EBA%20GL%202025%2001%29_FR_COR.pdf\" target=\"_blank\" rel=\"noopener\">EBA</a>)."
+  },
+  {
+   "q": "Qu'est-ce qu'un établissement de petite taille et non complexe ?",
+   "r": "Une banque qui remplit les 9 critères du règlement européen CRR. Parmi eux : un total d'actifs inférieur à 5 milliards d'euros en moyenne sur plusieurs années, peu d'activités de marché et pas de modèle interne (<a href=\"https://www.bankingsupervision.europa.eu/framework/lsi/methodologies/html/index.fr.html\" target=\"_blank\" rel=\"noopener\">BCE</a>)."
+  },
+  {
+   "q": "Les orientations EBA parlent-elles de nature ou seulement de climat ?",
+   "r": "Des deux. L'évaluation des risques environnementaux doit couvrir au moins le climat, la dégradation des écosystèmes et la perte de biodiversité (<a href=\"https://www.eba.europa.eu/sites/default/files/2025-04/fb22982a-d69d-42cc-9d62-1023497ad58a/Guidelines%20on%20the%20management%20of%20ESG%20risks%20%28EBA%20GL%202025%2001%29_FR_COR.pdf\" target=\"_blank\" rel=\"noopener\">EBA, paragraphe 15</a>)."
+  },
+  {
+   "q": "Une petite banque doit-elle faire un plan de transition ?",
+   "r": "Oui, en version réduite. Les orientations listent les éléments que son plan doit au moins contenir, et admettent davantage d'objectifs qualitatifs (<a href=\"https://www.eba.europa.eu/sites/default/files/2025-04/fb22982a-d69d-42cc-9d62-1023497ad58a/Guidelines%20on%20the%20management%20of%20ESG%20risks%20%28EBA%20GL%202025%2001%29_FR_COR.pdf\" target=\"_blank\" rel=\"noopener\">EBA, paragraphes 106 et 110</a>)."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Autorité bancaire européenne (EBA), « Orientations en matière de gestion des risques ESG », EBA/GL/2025/01, version française",
+   "url": "https://www.eba.europa.eu/sites/default/files/2025-04/fb22982a-d69d-42cc-9d62-1023497ad58a/Guidelines%20on%20the%20management%20of%20ESG%20risks%20%28EBA%20GL%202025%2001%29_FR_COR.pdf"
+  },
+  {
+   "nom": "Autorité bancaire européenne (EBA), communiqué de presse du 9 janvier 2025 (en anglais)",
+   "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-its-final-guidelines-management-esg-risks"
+  },
+  {
+   "nom": "Banque centrale européenne, supervision bancaire, « Approche et méthodologies prudentielles » pour les établissements moins importants",
+   "url": "https://www.bankingsupervision.europa.eu/framework/lsi/methodologies/html/index.fr.html"
+  }
+ ],
+ "voir_aussi": [
+  "/methodologie.html",
+  "/reglementation-bce-2026.html",
+  "/glossaire.html"
+ ],
+ "faits": [
+  {
+   "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-its-final-guidelines-management-esg-risks",
+   "citation": "9 January 2025"
+  },
+  {
+   "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-its-final-guidelines-management-esg-risks",
+   "citation": "The Guidelines will apply from 11 January 2026 except for small and non-complex institutions for which the Guidelines will apply at the latest from 11 January 2027"
+  },
+  {
+   "url": "https://www.eba.europa.eu/sites/default/files/2025-04/fb22982a-d69d-42cc-9d62-1023497ad58a/Guidelines%20on%20the%20management%20of%20ESG%20risks%20%28EBA%20GL%202025%2001%29_FR_COR.pdf",
+   "citation": "s’appliquent aux établissements de petite taille et non complexes au plus tard à partir du 11 janvier 2027",
+   "page": 4
+  },
+  {
+   "url": "https://www.eba.europa.eu/sites/default/files/2025-04/fb22982a-d69d-42cc-9d62-1023497ad58a/Guidelines%20on%20the%20management%20of%20ESG%20risks%20%28EBA%20GL%202025%2001%29_FR_COR.pdf",
+   "citation": "Cette évaluation devrait être effectuée au moins une fois par an ou, pour les établissements de petite taille et non complexes, tous les deux ans",
+   "page": 5
+  },
+  {
+   "url": "https://www.eba.europa.eu/sites/default/files/2025-04/fb22982a-d69d-42cc-9d62-1023497ad58a/Guidelines%20on%20the%20management%20of%20ESG%20risks%20%28EBA%20GL%202025%2001%29_FR_COR.pdf",
+   "citation": "ainsi que sur un horizon à long terme d’au moins 10 ans",
+   "page": 5
+  },
+  {
+   "url": "https://www.eba.europa.eu/sites/default/files/2025-04/fb22982a-d69d-42cc-9d62-1023497ad58a/Guidelines%20on%20the%20management%20of%20ESG%20risks%20%28EBA%20GL%202025%2001%29_FR_COR.pdf",
+   "citation": "qui comprennent au moins des facteurs liés au climat, la dégradation des écosystèmes et la perte de biodiversité",
+   "page": 6
+  },
+  {
+   "url": "https://www.eba.europa.eu/sites/default/files/2025-04/fb22982a-d69d-42cc-9d62-1023497ad58a/Guidelines%20on%20the%20management%20of%20ESG%20risks%20%28EBA%20GL%202025%2001%29_FR_COR.pdf",
+   "citation": "les zones géographiques dans lesquelles sont situés les principaux actifs des contreparties (par exemple, les sites de production) et, en particulier pour les expositions immobilières, les sûretés réelles",
+   "page": 7
+  },
+  {
+   "url": "https://www.eba.europa.eu/sites/default/files/2025-04/fb22982a-d69d-42cc-9d62-1023497ad58a/Guidelines%20on%20the%20management%20of%20ESG%20risks%20%28EBA%20GL%202025%2001%29_FR_COR.pdf",
+   "citation": "que ceux de grande taille, associé à au moins un scénario défavorable",
+   "page": 7
+  },
+  {
+   "url": "https://www.eba.europa.eu/sites/default/files/2025-04/fb22982a-d69d-42cc-9d62-1023497ad58a/Guidelines%20on%20the%20management%20of%20ESG%20risks%20%28EBA%20GL%202025%2001%29_FR_COR.pdf",
+   "citation": "aléas liés à la température, au vent, à l’eau, aux masses solides",
+   "page": 7
+  },
+  {
+   "url": "https://www.eba.europa.eu/sites/default/files/2025-04/fb22982a-d69d-42cc-9d62-1023497ad58a/Guidelines%20on%20the%20management%20of%20ESG%20risks%20%28EBA%20GL%202025%2001%29_FR_COR.pdf",
+   "citation": "y compris les conclusions relatives à l’absence de caractère significatif",
+   "page": 7
+  },
+  {
+   "url": "https://www.eba.europa.eu/sites/default/files/2025-04/fb22982a-d69d-42cc-9d62-1023497ad58a/Guidelines%20on%20the%20management%20of%20ESG%20risks%20%28EBA%20GL%202025%2001%29_FR_COR.pdf",
+   "citation": "peuvent appliquer des dispositifs moins complets et sophistiqués, qui devraient toutefois être proportionnés aux résultats de leur évaluation du caractère significatif des risques ESG",
+   "page": 7
+  },
+  {
+   "url": "https://www.eba.europa.eu/sites/default/files/2025-04/fb22982a-d69d-42cc-9d62-1023497ad58a/Guidelines%20on%20the%20management%20of%20ESG%20risks%20%28EBA%20GL%202025%2001%29_FR_COR.pdf",
+   "citation": "en visant à recueillir des données au niveau des clients et des actifs"
+  },
+  {
+   "url": "https://www.eba.europa.eu/sites/default/files/2025-04/fb22982a-d69d-42cc-9d62-1023497ad58a/Guidelines%20on%20the%20management%20of%20ESG%20risks%20%28EBA%20GL%202025%2001%29_FR_COR.pdf",
+   "citation": "aux normes d’information volontaires pour les petites et moyennes entreprises (PME) non cotées"
+  },
+  {
+   "url": "https://www.eba.europa.eu/sites/default/files/2025-04/fb22982a-d69d-42cc-9d62-1023497ad58a/Guidelines%20on%20the%20management%20of%20ESG%20risks%20%28EBA%20GL%202025%2001%29_FR_COR.pdf",
+   "citation": "formuler des objectifs qualitatifs dans une plus grande mesure"
+  },
+  {
+   "url": "https://www.eba.europa.eu/sites/default/files/2025-04/fb22982a-d69d-42cc-9d62-1023497ad58a/Guidelines%20on%20the%20management%20of%20ESG%20risks%20%28EBA%20GL%202025%2001%29_FR_COR.pdf",
+   "citation": "devraient au moins inclure dans leurs plans les aspects couverts au paragraphe 109"
+  },
+  {
+   "url": "https://www.bankingsupervision.europa.eu/framework/lsi/methodologies/html/index.fr.html",
+   "citation": "un établissement doit satisfaire à neuf critères énumérés dans l’article correspondant du CRR"
+  },
+  {
+   "url": "https://www.bankingsupervision.europa.eu/framework/lsi/methodologies/html/index.fr.html",
+   "citation": "Le portefeuille de négociation de l’établissement est limité"
+  },
+  {
+   "url": "https://www.bankingsupervision.europa.eu/framework/lsi/methodologies/html/index.fr.html",
+   "citation": "L’établissement ne dispose pas de modèles internes"
+  },
+  {
+   "url": "https://www.bankingsupervision.europa.eu/framework/lsi/methodologies/html/index.fr.html",
+   "citation": "Le total de ses actifs était en moyenne inférieur à 5 milliards d’euros au cours des quatre dernières années"
+  }
+ ],
+ "calculs": []
+}
