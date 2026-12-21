@@ -1,0 +1,276 @@
+{
+ "sujet": "lot-1/6",
+ "slug": "restriction-eau-vigilance-alerte-crise",
+ "date": "2026-12-21",
+ "expression": "restriction d'eau",
+ "rubrique": "Eau",
+ "title": "Restriction d'eau : les 4 niveaux, de vigilance à crise",
+ "h1": "Restriction d'eau : vigilance, alerte, alerte renforcée, crise",
+ "description": "Vigilance, alerte, alerte renforcée, crise : ce que chaque niveau de restriction d'eau impose à un particulier, à un agriculteur, à une usine. Avec les sources.",
+ "reponse": "Quand l'eau manque, le préfet limite les usages par arrêté, sur un territoire et pour une durée limitée. Il existe <strong>4 niveaux</strong> : vigilance, alerte, alerte renforcée, crise. Le premier invite à économiser. Les deux suivants obligent à réduire. Le dernier réserve l'eau aux usages prioritaires.",
+ "schema": {
+  "type": "schema",
+  "titre": "Une échelle à 4 marches",
+  "svg": [
+   "<svg viewBox=\"0 0 620 300\" role=\"img\" aria-label=\"Échelle à 4 marches : vigilance, on économise ; alerte, on réduit ; alerte renforcée, on réduit plus ; crise, on arrête les usages non prioritaires\" xmlns=\"http://www.w3.org/2000/svg\"><title>Échelle à 4 marches : vigilance, on économise ; alerte, on réduit ; alerte renforcée, on réduit plus ; crise, on arrête les usages non prioritaires</title><rect x=\"10\" y=\"220\" width=\"144\" height=\"60\" rx=\"8\" fill=\"#8DB4D6\"/><text x=\"82\" y=\"190\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1A1A1A\">Vigilance</text><text x=\"82\" y=\"210\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"500\" fill=\"#4B5563\">Économiser</text><text x=\"82\" y=\"266\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#FFFFFF\">Niveau 1</text><rect x=\"162\" y=\"168\" width=\"144\" height=\"112\" rx=\"8\" fill=\"#E3B341\"/><text x=\"234\" y=\"138\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1A1A1A\">Alerte</text><text x=\"234\" y=\"158\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"500\" fill=\"#4B5563\">Réduire</text><text x=\"234\" y=\"266\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#FFFFFF\">Niveau 2</text><rect x=\"314\" y=\"116\" width=\"144\" height=\"164\" rx=\"8\" fill=\"#D98A2B\"/><text x=\"386\" y=\"86\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1A1A1A\">Alerte renforcée</text><text x=\"386\" y=\"106\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"500\" fill=\"#4B5563\">Réduire plus</text><text x=\"386\" y=\"266\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#FFFFFF\">Niveau 3</text><rect x=\"466\" y=\"64\" width=\"144\" height=\"216\" rx=\"8\" fill=\"#C0503A\"/><text x=\"538\" y=\"34\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1A1A1A\">Crise</text><text x=\"538\" y=\"54\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"500\" fill=\"#4B5563\">Usages prioritaires</text><text x=\"538\" y=\"266\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#FFFFFF\">Niveau 4</text></svg>"
+  ],
+  "legende": "Les 4 niveaux de gravité, France. Les mesures exactes sont fixées par chaque arrêté préfectoral. Source : <a href=\"https://www.ecologie.gouv.fr/politiques-publiques/origine-gestion-secheresse\" target=\"_blank\" rel=\"noopener\">ministère de la Transition écologique</a>."
+ },
+ "blocs": [
+  {
+   "type": "h2",
+   "texte": "Ce que dit chaque niveau"
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "",
+    "Vigilance",
+    "Alerte",
+    "Alerte renforcée",
+    "Crise"
+   ],
+   "lignes": [
+    [
+     "La situation",
+     "Un manque d'eau est possible",
+     "Tous les usages ne peuvent plus coexister",
+     "Tous les prélèvements ne peuvent plus être satisfaits",
+     "L'eau est réservée aux usages prioritaires"
+    ],
+    [
+     "Ce qui est demandé",
+     "Économiser, sans obligation",
+     "Réduire les prélèvements",
+     "Réduire davantage",
+     "Arrêter les usages non prioritaires"
+    ],
+    [
+     "Exemple : arroser un champ par aspersion",
+     "Autorisé",
+     "Interdit de 11 h à 18 h",
+     "Interdit de 9 h à 20 h",
+     "Interdit"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "texte": "Les usages prioritaires sont la santé, la sécurité civile, l'eau potable et la salubrité. Les horaires sont ceux que donne le <a href=\"https://www.ecologie.gouv.fr/politiques-publiques/origine-gestion-secheresse\" target=\"_blank\" rel=\"noopener\">ministère</a> en exemple : l'arrêté local peut être plus strict."
+  },
+  {
+   "type": "deux",
+   "gauche": [
+    {
+     "type": "exemple",
+     "titre": "L'exemple de la laverie industrielle",
+     "textes": [
+      "Une laverie industrielle pompe dans la nappe. C'est une installation classée soumise à enregistrement, et elle dépasse le seuil de volume fixé par l'arrêté national. En juillet, sa zone passe en alerte renforcée.",
+      "Elle doit baisser son prélèvement et envoyer ses volumes chaque semaine à l'inspection. <strong>Moins d'eau, c'est moins de linge lavé.</strong> Si elle ne lavait que le linge d'un hôpital, elle serait dispensée de cette baisse."
+     ]
+    }
+   ],
+   "droite": [
+    {
+     "type": "schema",
+     "titre": "La baisse imposée aux usines classées",
+     "svg": [
+      "<svg viewBox=\"0 0 400 230\" role=\"img\" aria-label=\"Baisse du prélèvement d’eau imposée à une usine classée : aucune en vigilance, 5 % en alerte, 10 % en alerte renforcée, 25 % en crise\" xmlns=\"http://www.w3.org/2000/svg\"><title>Baisse du prélèvement d’eau imposée à une usine classée : aucune en vigilance, 5 % en alerte, 10 % en alerte renforcée, 25 % en crise</title><text x=\"0\" y=\"33\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#1A1A1A\">Vigilance</text><text x=\"150\" y=\"33\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"500\" fill=\"#4B5563\">Pas de baisse : sensibilisation</text><text x=\"0\" y=\"87\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#1A1A1A\">Alerte</text><rect x=\"150\" y=\"68\" width=\"35\" height=\"28\" rx=\"6\" fill=\"#E3B341\"/><text x=\"195\" y=\"88\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1A1A1A\">− 5 %</text><text x=\"0\" y=\"141\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#1A1A1A\">Alerte renforcée</text><rect x=\"150\" y=\"122\" width=\"70\" height=\"28\" rx=\"6\" fill=\"#D98A2B\"/><text x=\"230\" y=\"142\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1A1A1A\">− 10 %</text><text x=\"0\" y=\"195\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#1A1A1A\">Crise</text><rect x=\"150\" y=\"176\" width=\"175\" height=\"28\" rx=\"6\" fill=\"#C0503A\"/><text x=\"335\" y=\"196\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1A1A1A\">− 25 %</text></svg>"
+     ],
+     "legende": "Baisse du prélèvement d'eau par rapport au volume journalier de référence, France. Arrêté du 30 juin 2023, modifié le 3 juillet 2024. Source : <a href=\"https://aida.ineris.fr/reglementation/arrete-300623-relatif-mesures-restriction-periode-secheresse-portant-prelevement\" target=\"_blank\" rel=\"noopener\">Ineris, AIDA</a>."
+    }
+   ]
+  },
+  {
+   "type": "deux",
+   "gauche": [
+    {
+     "type": "h2",
+     "texte": "Et pour une usine ?"
+    },
+    {
+     "type": "p",
+     "texte": "La règle vise les installations classées soumises à autorisation ou à enregistrement, qui prélèvent plus de 10 000 mètres cubes par an (<a href=\"https://aida.ineris.fr/reglementation/arrete-300623-relatif-mesures-restriction-periode-secheresse-portant-prelevement\" target=\"_blank\" rel=\"noopener\">arrêté du 30 juin 2023</a>). Sont dispensés, entre autres, l'eau potable, l'électricité, l'agroalimentaire qui travaille des produits frais périssables, et les sites qui ont déjà réduit leur prélèvement d'au moins <strong>20 %</strong> depuis 2018."
+    },
+    {
+     "type": "p",
+     "texte": "La donnée à consulter : le site public VigiEau donne les restrictions en cours à une adresse et les arrêtés préfectoraux (<a href=\"https://www.eaufrance.fr/prevenir-et-gerer-les-situations-de-crise\" target=\"_blank\" rel=\"noopener\">eaufrance</a>)."
+    }
+   ],
+   "droite": [
+    {
+     "type": "h2",
+     "texte": "Ce que cela change pour un prêteur"
+    },
+    {
+     "type": "liste",
+     "items": [
+      "<strong>Le niveau se lit à l'adresse de l'usine, pas du siège.</strong> Les seuils sont fixés par bassin, et la restriction s'applique à tout ce territoire.",
+      "<strong>Une baisse d'eau peut devenir une baisse de production.</strong> Tout dépend de ce que le site fabrique et de l'eau qu'il recycle.",
+      "<strong>Trois questions à poser.</strong> Le site est-il dispensé ? A-t-il déjà réduit son prélèvement ? Que prévoit son arrêté préfectoral en cas de sécheresse ?"
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Cette lecture se fait site par site : c'est le principe de notre <a href=\"/methodologie.html\">méthodologie</a>."
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Quels sont les 4 niveaux de restriction d'eau ?",
+   "r": "Vigilance, alerte, alerte renforcée et crise. La vigilance sensibilise sans restreindre. L'alerte et l'alerte renforcée obligent à réduire les prélèvements. La crise réserve l'eau aux usages prioritaires (<a href=\"https://www.ecologie.gouv.fr/politiques-publiques/origine-gestion-secheresse\" target=\"_blank\" rel=\"noopener\">ministère de la Transition écologique</a>)."
+  },
+  {
+   "q": "Qui décide d'une restriction d'eau ?",
+   "r": "Le préfet de département, par arrêté. L'arrêté vaut pour une durée limitée et un périmètre déterminé. Les seuils qui le déclenchent sont définis localement (<a href=\"https://www.ecologie.gouv.fr/politiques-publiques/origine-gestion-secheresse\" target=\"_blank\" rel=\"noopener\">ministère de la Transition écologique</a>)."
+  },
+  {
+   "q": "Comment connaître les restrictions d'eau à mon adresse ?",
+   "r": "Sur le site public VigiEau. Il donne les restrictions en cours à une adresse et les arrêtés préfectoraux qui les instaurent (<a href=\"https://www.eaufrance.fr/prevenir-et-gerer-les-situations-de-crise\" target=\"_blank\" rel=\"noopener\">eaufrance</a>)."
+  },
+  {
+   "q": "Quelle amende en cas de non-respect d'une restriction d'eau ?",
+   "r": "Jusqu'à 1 500 euros pour un particulier et 7 500 euros pour une entreprise. L'amende peut se cumuler à chaque infraction constatée (<a href=\"https://www.ecologie.gouv.fr/sites/default/files/documents/Guide_secheresse.pdf\" target=\"_blank\" rel=\"noopener\">guide du ministère, juin 2022</a>)."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Ministère de la Transition écologique, « Origine et gestion de la sécheresse », mis à jour le 5 juin 2024",
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/origine-gestion-secheresse"
+  },
+  {
+   "nom": "Ineris, AIDA, arrêté du 30 juin 2023 relatif aux mesures de restriction, en période de sécheresse, portant sur le prélèvement d'eau et la consommation d'eau des installations classées",
+   "url": "https://aida.ineris.fr/reglementation/arrete-300623-relatif-mesures-restriction-periode-secheresse-portant-prelevement"
+  },
+  {
+   "nom": "Eaufrance, « Prévenir et gérer les situations de crise »",
+   "url": "https://www.eaufrance.fr/prevenir-et-gerer-les-situations-de-crise"
+  },
+  {
+   "nom": "Ministère de la Transition écologique, « Guide de mise en œuvre des mesures de restriction des usages de l'eau en période de sécheresse », juin 2022",
+   "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/Guide_secheresse.pdf"
+  }
+ ],
+ "voir_aussi": [
+  "/methodologie.html",
+  "/glossaire.html",
+  "/encore.html"
+ ],
+ "faits": [
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/origine-gestion-secheresse",
+   "citation": "Il existe 4 niveaux de limitation, selon la sévérité de l’épisode de sécheresse : vigilance, alerte, alerte renforcée et crise."
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/origine-gestion-secheresse",
+   "citation": "Incitation des particuliers et des professionnels à économiser l’eau (niveau de sensibilisation, pas de restriction)."
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/origine-gestion-secheresse",
+   "citation": "Les niveaux d’alerte et d’alerte renforcée exigent de réduire tous les prélèvements"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/origine-gestion-secheresse",
+   "citation": "Le niveau de crise déclenche des interdictions, pour préserver les usages prioritaires : santé, sécurité civile, eau potable, salubrité."
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/origine-gestion-secheresse",
+   "citation": "l'irrigation par aspersion des cultures est interdit entre 11h et 18h"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/origine-gestion-secheresse",
+   "citation": "l'irrigation par aspersion des cultures est interdit entre 9h et 20h"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/origine-gestion-secheresse",
+   "citation": "Les arrêtés sécheresse ne peuvent être prescrits que pour une durée limitée, sur un périmètre déterminé."
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/origine-gestion-secheresse",
+   "citation": "Les seuils entraînant des mesures de restriction d’eau sont définis au niveau local par les préfets."
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/Guide_secheresse.pdf",
+   "citation": "ce niveau signifie que la coexistence de tous les usages et le bon fonctionnement des milieux n’est plus assurée",
+   "page": 31
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/Guide_secheresse.pdf",
+   "citation": "Tous les prélèvements ne peuvent plus être simultanément satisfaits",
+   "page": 31
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/Guide_secheresse.pdf",
+   "citation": "Les amendes, jusqu’à 1 500 euros pour les personnes physiques",
+   "page": 25
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/Guide_secheresse.pdf",
+   "citation": "ce montant peut être porté au quintuple s’agissant des personnes morales, soit 7 500 euros",
+   "page": 25
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/Guide_secheresse.pdf",
+   "citation": "peuvent s’appliquer de manière cumulative à chaque fois qu’une infraction aux mesures de restriction est constatée",
+   "page": 25
+  },
+  {
+   "url": "https://aida.ineris.fr/reglementation/arrete-300623-relatif-mesures-restriction-periode-secheresse-portant-prelevement",
+   "citation": "dont le prélèvement d'eau total annuel est supérieur à 10 000 mètres cubes et qui sont soumises soit à autorisation soit à enregistrement"
+  },
+  {
+   "url": "https://aida.ineris.fr/reglementation/arrete-300623-relatif-mesures-restriction-periode-secheresse-portant-prelevement",
+   "citation": "vigilance : sensibilisation accrue du personnel aux règles de bon usage et d'économie d'eau"
+  },
+  {
+   "url": "https://aida.ineris.fr/reglementation/arrete-300623-relatif-mesures-restriction-periode-secheresse-portant-prelevement",
+   "citation": "alerte : réduction du prélèvement d'eau de 5 %"
+  },
+  {
+   "url": "https://aida.ineris.fr/reglementation/arrete-300623-relatif-mesures-restriction-periode-secheresse-portant-prelevement",
+   "citation": "alerte renforcée : réduction du prélèvement d'eau de 10 %"
+  },
+  {
+   "url": "https://aida.ineris.fr/reglementation/arrete-300623-relatif-mesures-restriction-periode-secheresse-portant-prelevement",
+   "citation": "crise : réduction du prélèvement d'eau de 25 %"
+  },
+  {
+   "url": "https://aida.ineris.fr/reglementation/arrete-300623-relatif-mesures-restriction-periode-secheresse-portant-prelevement",
+   "citation": "Le volume de référence auquel les réductions prévues au I sont appliquées est le prélèvement d'eau moyen journalier."
+  },
+  {
+   "url": "https://aida.ineris.fr/reglementation/arrete-300623-relatif-mesures-restriction-periode-secheresse-portant-prelevement",
+   "citation": "l'exploitant transmet, chaque semaine calendaire, au plus tard le mercredi, à l'inspection des installations classées, les volumes d'eau journaliers prélevés et consommés"
+  },
+  {
+   "url": "https://aida.ineris.fr/reglementation/arrete-300623-relatif-mesures-restriction-periode-secheresse-portant-prelevement",
+   "citation": "nettoyage des textiles utilisés au sein d'établissements de santé"
+  },
+  {
+   "url": "https://aida.ineris.fr/reglementation/arrete-300623-relatif-mesures-restriction-periode-secheresse-portant-prelevement",
+   "citation": "Les exploitants des établissements ayant réduit leur prélèvement d'eau d'au moins 20 % depuis le 1er janvier 2018"
+  },
+  {
+   "url": "https://aida.ineris.fr/reglementation/arrete-300623-relatif-mesures-restriction-periode-secheresse-portant-prelevement",
+   "citation": "production, distribution et cogénération d'électricité"
+  },
+  {
+   "url": "https://aida.ineris.fr/reglementation/arrete-300623-relatif-mesures-restriction-periode-secheresse-portant-prelevement",
+   "citation": "matières premières périssables à l'état frais"
+  },
+  {
+   "url": "https://aida.ineris.fr/reglementation/arrete-300623-relatif-mesures-restriction-periode-secheresse-portant-prelevement",
+   "citation": "Texte modifié par : Arrêté du 3 juillet 2024"
+  },
+  {
+   "url": "https://www.eaufrance.fr/prevenir-et-gerer-les-situations-de-crise",
+   "citation": "Le site VigiEau permet de connaître les restrictions en cours à mon adresse et d’accéder aux arrêtés préfectoraux instaurant ces restrictions sur l’ensemble du territoire."
+  },
+  {
+   "url": "https://www.eaufrance.fr/prevenir-et-gerer-les-situations-de-crise",
+   "citation": "Ces seuils sont déterminés pour une région hydrographique cohérente, correspondant au bassin versant d’une rivière ou d’une nappe souterraine. Les restrictions s’appliquent alors sur l’ensemble de ce territoire."
+  }
+ ]
+}
