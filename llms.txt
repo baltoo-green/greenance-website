@@ -27,6 +27,7 @@ Built first for banks (credit analysts, risk management, ESG and compliance team
 - [ENCORE: the database behind sector-level nature risk scoring](https://greenance.fr/encore.html)
 
 ## Articles (French)
+- [Restriction d'eau : vigilance, alerte, alerte renforcée, crise](https://greenance.fr/articles/restriction-eau-vigilance-alerte-crise.html): Vigilance, alerte, alerte renforcée, crise : ce que chaque niveau de restriction d'eau impose à un particulier, à un agriculteur, à une usine. Avec les sources.
 - [Orientations EBA sur les risques ESG : le 11 janvier 2027 pour les petits établissements](https://greenance.fr/articles/orientations-eba-risques-esg-petits-etablissements.html): Les orientations EBA sur les risques ESG s'appliquent aux petites banques au plus tard le 11 janvier 2027. Qui est concerné, ce qui est allégé, ce qui reste dû.
 - [Glissement, chute de blocs, effondrement : les mouvements de terrain](https://greenance.fr/articles/glissement-terrain-chute-blocs-effondrement.html): Un mouvement de terrain est un déplacement du sol ou du sous-sol. Glissement, chute de blocs, effondrement : 3 formes, un schéma et les chiffres publics.
 - [Retrait-gonflement des argiles : ce que ça change pour un bâtiment](https://greenance.fr/articles/retrait-gonflement-argiles-batiment.html): Un sol argileux se rétracte quand il sèche et gonfle quand il reprend de l'eau. Le bâtiment bouge et se fissure. Le schéma, la carte publique et les coûts.
