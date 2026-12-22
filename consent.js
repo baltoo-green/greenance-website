@@ -180,8 +180,15 @@
     var st = document.createElement('style');
     st.id = 'gc-style';
     st.textContent = [
-      '#gc-banner{position:fixed;left:16px;right:16px;bottom:16px;z-index:2147483000;display:flex;justify-content:center;pointer-events:none;}',
+      '#gc-banner{position:fixed;left:16px;right:16px;bottom:16px;z-index:2147483000;display:flex;justify-content:flex-end;pointer-events:none;}',
       '#gc-banner .gc-card{pointer-events:auto;width:100%;max-width:720px;max-height:calc(100vh - 32px);overflow-y:auto;background:#fff;color:#1A1A1A;border:1px solid #E5E7EB;border-radius:22px;box-shadow:0 18px 48px rgba(0,0,0,0.16);padding:22px 24px;font-family:Inter,system-ui,-apple-system,sans-serif;font-size:14.5px;line-height:1.55;}',
+      // First view: a compact corner card, so the page's own buttons stay visible.
+      // "Personnaliser" widens it to list the categories.
+      '#gc-banner .gc-card.gc-compact{max-width:400px;padding:18px 20px;font-size:13.5px;line-height:1.5;}',
+      '#gc-banner .gc-compact h2{font-size:16px;margin-bottom:6px;}',
+      '#gc-banner .gc-compact p{margin-bottom:12px;}',
+      '#gc-banner .gc-compact .gc-btn{min-width:0;flex:1 1 40%;padding:11px 12px;font-size:14px;}',
+      '#gc-banner .gc-compact .gc-link{flex:1 1 100%;padding:4px 8px;}',
       '#gc-banner .gc-opt-text{min-width:0;flex:1;}',
       '#gc-banner .gc-details{margin-top:6px;}',
       '#gc-banner .gc-details summary{cursor:pointer;font-size:13px;font-weight:600;color:#41805A;list-style-position:inside;}',
@@ -209,7 +216,7 @@
       '#gc-banner .gc-switch{flex:none;display:flex;align-items:center;gap:8px;font-size:13px;color:#4B5563;cursor:pointer;}',
       '#gc-banner .gc-switch input{width:18px;height:18px;accent-color:#5A9E6F;cursor:pointer;}',
       '#gc-banner .gc-btn:focus-visible,#gc-banner .gc-switch input:focus-visible{outline:2px solid #1A1A1A;outline-offset:2px;}',
-      '@media(max-width:560px){#gc-banner{left:10px;right:10px;bottom:10px;}#gc-banner .gc-card{padding:18px;}#gc-banner .gc-btn{flex:1 1 100%;}#gc-banner .gc-link{flex:1 1 100%;}}',
+      '@media(max-width:560px){#gc-banner{left:10px;right:10px;bottom:10px;}#gc-banner .gc-card{padding:18px;}#gc-banner .gc-card.gc-compact{padding:14px 16px;font-size:12.5px;}#gc-banner .gc-card:not(.gc-compact) .gc-btn{flex:1 1 100%;}#gc-banner .gc-link{flex:1 1 100%;}}',
       // Calendly gate (centered dialog over a dim backdrop)
       '#gc-gate{position:fixed;inset:0;z-index:2147483001;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(18,21,18,0.45);}',
       '#gc-gate .gc-card{position:relative;width:100%;max-width:480px;background:#fff;color:#1A1A1A;border-radius:22px;box-shadow:0 24px 60px rgba(0,0,0,0.25);padding:26px 26px 24px;font-family:Inter,system-ui,-apple-system,sans-serif;font-size:14.5px;line-height:1.55;}',
@@ -244,7 +251,7 @@
     var l = lang();
     var t = TEXT[l];
     var cur = read() || { analytics: false, calendly: false };
-    var html = '<div class="gc-card" role="dialog" aria-modal="false" aria-labelledby="gc-title">' +
+    var html = '<div class="gc-card' + (customizing ? '' : ' gc-compact') + '" role="dialog" aria-modal="false" aria-labelledby="gc-title">' +
       '<h2 id="gc-title">' + t.title + '</h2>' +
       '<p>' + t.body + ' <a href="politique-confidentialite.html#' + (l === 'en' ? 'cookies-en' : 'cookies') + '">' + t.more + '</a></p>';
     if (customizing) {

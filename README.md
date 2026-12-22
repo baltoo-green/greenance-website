@@ -62,7 +62,11 @@ belongs to the site and must be re-applied on top of it:
 - footer: privacy policy link, "Mentions légales", "Gérer les cookies"
 - each page's initial language via `window.__gnLang(this.props.defaultLang)`;
   JS `pageTitle` (FR) identical to the `<head>` title
-- homepage Calendly placeholder with the consent button
+- homepage: no longer matches the design export (sales-oriented redesign,
+  December 2026). Edit `index.html` directly and do not overwrite it with an
+  export. Every text exists twice in `T` (fr, en); the French one is also in the
+  markup. The hero report is a fictional company with three sites (`SITES`);
+  the "Demander l'analyse" form only opens the visitor's mail app
 - articles: LinkedIn bylines, clickable sources (`sources` uses innerHTML),
   "Voir aussi" links
 - FAQ: static Q&A cards in `#accordion` (crawlable without JS), FAQPage
