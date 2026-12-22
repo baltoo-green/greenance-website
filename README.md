@@ -68,8 +68,11 @@ belongs to the site and must be re-applied on top of it:
   markup. `assets/serre-poncon-*.webp`
   are Sentinel-2 crops (scenes S2B_31TGK_20210723 and S2A_31TGK_20220812, same
   frame, same colour treatment): keep the "Données Copernicus Sentinel modifiées"
-  credit under them. The sample report is a fictional company with three sites (`SITES`);
-  the "Demander l'analyse" form only opens the visitor's mail app
+  credit under them. The page is one
+  continuous flow, without bands or cards: the lake stays pinned while the 2022
+  image fades in on scroll, then a line (`#river`, above 1000px wide) runs through
+  the `[data-a]` points down to the booking. The sample report is a fictional
+  company with three sites (`SITES`)
 - articles: LinkedIn bylines, clickable sources (`sources` uses innerHTML),
   "Voir aussi" links
 - FAQ: static Q&A cards in `#accordion` (crawlable without JS), FAQPage

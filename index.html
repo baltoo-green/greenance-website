@@ -96,7 +96,7 @@ body{margin:0;font-family:'Inter',system-ui,sans-serif;font-size:17px;line-heigh
 h1,h2{font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;letter-spacing:-0.03em;margin:0;text-wrap:balance;}
 h1{font-size:clamp(34px,4vw,56px);line-height:1.08;}
 h1 .g{color:#5A9E6F;}
-h2{font-size:clamp(28px,3vw,42px);line-height:1.12;}
+h2{font-size:clamp(30px,3.9vw,54px);line-height:1.08;}
 h3{font:700 19px/1.35 'Plus Jakarta Sans',sans-serif;letter-spacing:-0.01em;margin:0;}
 p{margin:0;text-wrap:pretty;}
 ul,dl,dd,figure{list-style:none;margin:0;padding:0;}
@@ -119,123 +119,80 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 .btn.line:hover{background:#5A9E6F;color:#fff;}
 .more{display:inline-block;color:#41805A;font:700 16px/1.5 'Plus Jakarta Sans',sans-serif;text-decoration:underline;text-decoration-color:#5A9E6F;text-decoration-thickness:2px;text-underline-offset:5px;padding:8px 0;}
 .more:hover{color:#5A9E6F;}
-.lead{font-size:19px;}
-figcaption{font-size:14px;line-height:1.5;color:#59645D;}
 
-.hero-text{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px clamp(40px,7vw,104px);align-items:end;padding:clamp(40px,4.6vw,68px) 28px clamp(32px,3.6vw,52px);max-width:1296px;}
-.hero-text p{font-size:18px;color:#3C4841;}
+#top{position:relative;}
+#river{position:absolute;left:0;top:0;width:100%;pointer-events:none;overflow:visible;}
+#river path{stroke:#5A9E6F;stroke-width:2.5;stroke-linecap:round;}
+#riverdot{position:absolute;left:-7px;top:-7px;width:14px;height:14px;border-radius:50%;background:#3DDC84;opacity:0;pointer-events:none;}
+.lake{height:calc(180vh - 76px);min-height:1100px;}
+.pin{position:sticky;top:76px;height:calc(100vh - 76px);min-height:620px;display:flex;flex-direction:column;}
+.open{position:relative;z-index:2;width:100%;max-width:1296px;margin:0 auto;padding:clamp(30px,6vh,64px) 28px 0;}
+.open h1{max-width:19em;font-size:clamp(34px,4.7vw,66px);line-height:1.05;}
+.open p{font-size:clamp(17px,1.4vw,20px);color:#3C4841;max-width:40em;margin-top:18px;}
 .ctas{display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px;margin-top:24px;}
-.lake>div{display:grid;grid-template-columns:1fr 1fr;gap:3px;}
-.lake>div>div{position:relative;}
-.lake img{width:100%;height:clamp(300px,33vw,560px);object-fit:cover;object-position:72% 12%;}
-.lake span{position:absolute;left:28px;bottom:24px;background:#fff;border-radius:100px;padding:10px 20px 10px 16px;font:700 16px/1.2 'Plus Jakarta Sans',sans-serif;display:flex;align-items:center;gap:10px;}
-.lake span::before,.scope li::before{content:"";flex:none;width:10px;height:10px;border-radius:50%;background:#3DDC84;}
-.lake>div>div+div span::before{background:#E8933A;}
-.lake figcaption{max-width:1296px;margin:0 auto;padding:14px 28px 0;}
-
-.sec{padding:clamp(64px,8vw,120px) 28px;}
-.stone{background:#E4F0E7;}
-.sec p{color:#3C4841;}
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px clamp(40px,7vw,104px);align-items:start;}
-.scope{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px clamp(40px,7vw,104px);margin-top:clamp(44px,5vw,72px);}
-.scope h3{font-size:20px;padding-bottom:16px;border-bottom:2px solid #121512;}
-.scope div:not(.us) li::before{background:#C3CCC4;}
-.scope .us h3{color:#41805A;border-color:#41805A;}
-.scope li{display:flex;align-items:baseline;gap:14px;padding:15px 0;border-bottom:1px solid #D5DAD4;}
-.rep-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:36px clamp(40px,6vw,88px);align-items:start;}
-.rep-grid p{margin:20px 0 14px;}
-.report{background:#fff;border-radius:24px;padding:clamp(20px,3.4vw,44px);box-shadow:0 1px 2px rgba(22,33,27,.12),0 18px 40px -24px rgba(22,33,27,.35);--c:#E8933A;}
-.report p{margin:0;}
-.report[data-level=low],.tab.low{--c:#5A9E6F;}
-.report[data-level=high],.tab.high{--c:#B23A26;}
-.tab.mid{--c:#E8933A;}
-.rep-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;}
-.rep-head strong{font-weight:600;}
-.ex{font-size:14px;color:#59645D;}
-.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:16px 0 30px;border-bottom:1px solid #C9D0C9;}
-.tab{text-align:left;background:none;border:0;border-bottom:3px solid transparent;margin-bottom:-1px;padding:10px 12px 12px 0;cursor:pointer;font:500 15px/1.35 'Inter',sans-serif;color:#4A564F;display:flex;flex-direction:column;justify-content:space-between;gap:4px;}
-.tab:hover{color:#121512;}
-.tab[aria-pressed=true]{color:#121512;font-weight:600;border-color:#41805A;}
-.tsig{display:flex;align-items:center;gap:7px;font-size:13px;font-weight:400;}
-.tsig i{width:8px;height:8px;border-radius:50%;background:var(--c);flex:none;}
-.rep-top{display:flex;justify-content:space-between;align-items:baseline;gap:20px;}
-.rep-top h3{font:800 25px/1.25 'Plus Jakarta Sans',sans-serif;}
-.report .rep-top p{font-size:15px;color:#59645D;margin-top:4px;}
-.badge{flex:none;background:#121512;color:#F2A75A;border-radius:12px;padding:10px 16px;font:800 18px/1.2 'Plus Jakarta Sans',sans-serif;}
-.report[data-level=low] .badge{color:#3DDC84;}
-.report[data-level=high] .badge{color:#FF8B75;}
-.rows{margin-top:26px;display:grid;gap:13px;}
-.row{display:grid;grid-template-columns:108px minmax(0,1fr) 28px;gap:14px;align-items:center;font-size:16px;color:#4A564F;}
+.view{position:relative;flex:1;min-height:0;margin-top:-4px;-webkit-mask-image:linear-gradient(transparent,#000 34%,#000 82%,transparent);mask-image:linear-gradient(transparent,#000 34%,#000 82%,transparent);}
+.view img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 18%;}
+#dry{opacity:0;}
+.when{position:absolute;left:max(28px,calc((100% - 1240px)/2));bottom:23%;z-index:1;color:#fff;font-size:15px;line-height:1.5;text-shadow:0 1px 10px rgba(0,0,0,.6);}
+.when strong{display:grid;font:800 clamp(24px,2.6vw,36px)/1.15 'Plus Jakarta Sans',sans-serif;letter-spacing:-0.03em;}
+.when strong span{grid-area:1/1;transition:opacity .35s ease;}
+#d22{opacity:0;}
+.flow{max-width:1296px;margin:0 auto;padding:clamp(40px,6vw,90px) 28px clamp(90px,11vw,170px);}
+.say{position:relative;max-width:660px;}
+.say.right{margin-left:auto;}
+.say+.say{margin-top:clamp(110px,14vw,210px);}
+.say p,.close p{font-size:clamp(18px,1.55vw,21px);line-height:1.65;color:#3C4841;margin-top:24px;}
+.flow a:not(.btn){color:#2F6B45;text-decoration-color:#5A9E6F;text-decoration-thickness:2px;text-underline-offset:5px;}
+.flow a:not(.btn):hover{color:#5A9E6F;}
+.say p.links{display:flex;flex-direction:column;align-items:flex-start;gap:10px;font-weight:600;}
+[data-a]{position:absolute;top:0;left:0;width:0;height:0;}
+[data-a].end{top:auto;bottom:0;}
+[data-a].last{top:-34px;}
+.sample{--c:#E8933A;max-width:700px;}
+.sample[data-level=low]{--c:#5A9E6F;}
+.sample[data-level=high]{--c:#C9412C;}
+.say p.u0{margin-top:0;}
+.say p.names{margin-top:10px;display:flex;flex-direction:column;align-items:flex-start;gap:2px;}
+.name{background:none;border:0;padding:5px 0;text-align:left;cursor:pointer;font:800 clamp(27px,3.3vw,46px)/1.14 'Plus Jakarta Sans',sans-serif;letter-spacing:-0.03em;color:#7C8F82;transition:color .25s ease;}
+.name:hover{color:#5A9E6F;}
+.name[aria-pressed=true]{color:#121512;}
+.say p.level{font:800 24px/1.3 'Plus Jakarta Sans',sans-serif;color:var(--c);filter:brightness(.82);margin-top:30px;transition:color .3s ease;}
+.rows{margin-top:16px;display:grid;gap:12px;}
+.row{display:grid;grid-template-columns:120px minmax(0,1fr) 32px;gap:14px;align-items:center;color:#59645D;}
 .row b{text-align:right;font-weight:500;font-variant-numeric:tabular-nums;}
-.row.top,.row.top b{color:#121512;font-weight:600;}
-.track{height:8px;border-radius:8px;background:#E9EFE9;overflow:hidden;}
-.fill{height:100%;border-radius:8px;background:#9AA79F;transition:width .4s ease;}
+.row.top,.row.top b{color:#121512;font-weight:700;}
+.track{height:4px;}
+.fill{height:100%;border-radius:4px;background:#A3B3A8;transition:width .7s cubic-bezier(.2,.7,.3,1),background .3s ease;}
 .row.top .fill{background:var(--c);}
-.report .scale{font-size:14px;color:#59645D;margin-top:12px;}
-.report dl{margin-top:26px;}
-.report dl>div{display:grid;grid-template-columns:172px minmax(0,1fr);gap:20px;padding:14px 0;border-top:1px solid #E0E5DF;}
-.report dl>div:last-child{padding-bottom:0;}
-.report dt{font-size:15px;color:#59645D;}
-.report dd{font-size:16px;line-height:1.55;}
-.plat{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:40px clamp(40px,5vw,72px);margin-top:clamp(44px,5vw,72px);align-items:start;}
-.plat img{width:100%;height:auto;border:1px solid #D5DAD4;border-radius:20px;}
-.plat figcaption{margin-top:12px;}
-.plat dl>div{padding:18px 0;border-top:1px solid #C9D0C9;}
-.plat dl>div:first-child{border-top:0;padding-top:0;}
-.plat dt{font:800 25px/1.25 'Plus Jakarta Sans',sans-serif;color:#41805A;}
-.plat dd{color:#3C4841;margin-top:4px;line-height:1.5;}
-.dark{background:#121512;color:#fff;}
-.dark p,.dark dd{color:#D7DCD8;}
-.dark p{margin:22px 0 14px;font-size:18px;}
-.dark .more{color:#fff;text-decoration-color:#3DDC84;}
-.dark .more:hover{color:#3DDC84;}
-.dates{margin:22px 0 14px;}
-.dates>div{padding:16px 0;border-top:1px solid rgba(255,255,255,.25);}
-.dates dt{font:800 21px/1.4 'Plus Jakarta Sans',sans-serif;color:#3DDC84;letter-spacing:-0.01em;}
-.qa{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:28px clamp(40px,6vw,88px);align-items:start;}
-.qa h2{margin-bottom:12px;}
-.qa details{border-bottom:1px solid #C9D0C9;}
-.qa details:first-child{border-top:1px solid #C9D0C9;}
-.qa summary{cursor:pointer;list-style:none;position:relative;padding:20px 48px 20px 0;font-weight:600;font-size:18px;line-height:1.4;}
-.qa summary::-webkit-details-marker{display:none;}
-.qa summary::after{content:"+";position:absolute;right:4px;top:18px;font-size:24px;line-height:1.2;font-weight:400;color:#41805A;}
-.qa details[open] summary::after{content:"–";}
-.qa details p{padding:0 48px 22px 0;}
-.res{margin-top:clamp(48px,6vw,80px);}
-.res h3{font-size:19px;padding-top:11px;}
-.res a{display:block;padding:12px 0;color:#41805A;text-decoration-thickness:1px;text-underline-offset:5px;}
-#demo .lead{margin:22px 0 36px;}
-.contact{display:flex;flex-direction:column;border-top:1px solid #C9D0C9;padding-top:18px;max-width:420px;color:#59645D;font-size:15px;}
-.contact a{font:800 23px/1.5 'Plus Jakarta Sans',sans-serif;color:#121512;text-decoration-thickness:1px;text-underline-offset:6px;}
-.cal{background:#fff;border-radius:24px;padding:clamp(26px,3.4vw,44px);display:flex;flex-direction:column;align-items:flex-start;gap:14px;}
-.cal h3{font:800 25px/1.25 'Plus Jakarta Sans',sans-serif;}
-.cal p{font-size:14px;line-height:1.55;color:#59645D;}
-#calendly-slot{display:none;min-width:300px;height:680px;background:#fff;border-radius:24px;overflow:hidden;}
-#mail-form{margin-top:36px;}
-#mail-form label{display:block;font-size:15px;font-weight:600;margin:16px 0 8px;}
-#mail-form>div{display:flex;gap:10px;}
-#mail-form input{flex:1;min-width:0;min-height:52px;padding:0 20px;border:1px solid #87938B;border-radius:100px;font:16px 'Inter',sans-serif;color:#121512;background:#fff;}
-#mail-form>p{font-size:15px;margin-top:6px;}
-#mail-form a{color:#41805A;overflow-wrap:anywhere;}
+.sample div>p:not(.level):not(.small){margin-top:16px;}
+.when{max-width:26em;}
+.when::before{content:"";position:absolute;z-index:-1;inset:-50px -90px -50px -60px;background:radial-gradient(closest-side,rgba(10,24,16,.62),transparent);}
+.say p b{color:#121512;font-weight:600;}
+.say p.small,.close p.small{font-size:15px;line-height:1.55;color:#59645D;margin-top:18px;}
+#plateforme{position:relative;z-index:1;max-width:1030px;margin:clamp(90px,11vw,160px) auto 0;text-align:center;}
+#plateforme img{width:100%;height:auto;-webkit-mask-image:radial-gradient(closest-side,#000 74%,transparent);mask-image:linear-gradient(transparent,#000 12%,#000 86%,transparent),linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);-webkit-mask-image:linear-gradient(transparent,#000 12%,#000 86%,transparent),linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-composite:intersect;-webkit-mask-composite:source-in;}
+#plateforme figcaption{position:relative;background:#F6F8F4;padding:4px 0;font-size:16px;color:#59645D;}
+.close{position:relative;max-width:760px;margin:clamp(120px,14vw,200px) auto 0;text-align:center;scroll-margin-top:50px;}
+.close h2{font-size:clamp(34px,5vw,68px);}
+.close .ctas{justify-content:center;margin-top:32px;}
+.close p.small{max-width:36em;margin-left:auto;margin-right:auto;}
+#calendly-slot{display:none;min-width:300px;height:700px;margin-top:32px;text-align:left;}
 @media(max-width:1120px){.nav-desktop{display:none !important;}.nav-right,.nav-burger{display:flex;}}
 @media(min-width:1121px){.nav-burger{display:none;}}
-@media(max-width:900px){.hero-text,.two,.scope,.rep-grid,.plat,.qa{grid-template-columns:minmax(0,1fr);}.dark .two{gap:64px;}}
+/* No free margin beside the text: the line would run through it. */
+@media(max-width:1000px){#river,#riverdot{display:none;}.say.right{margin-left:0;}.say{max-width:640px;}}
 @media(max-width:560px){
 body{font-size:16px;}
-.sec{padding-left:20px;padding-right:20px;}
-.hero-text{padding:32px 20px 28px;gap:16px;}
-.hero-text p,.lead,.dark p{font-size:17px;}
-.lake>div{grid-template-columns:1fr;}
-.lake img{height:min(52vw,230px);}
-.lake span{left:16px;bottom:14px;font-size:14px;padding:8px 15px 8px 12px;}
-.lake figcaption{padding:12px 20px 0;}
-.tab{font-size:14px;padding-right:8px;}
-.rep-top{gap:12px;}.rep-top h3{font-size:20px !important;}.badge{font-size:15px;padding:8px 12px;}
-.report dl>div{grid-template-columns:minmax(0,1fr);gap:2px;}
-.row{grid-template-columns:94px minmax(0,1fr) 26px;gap:10px;}
-.qa details p{padding-right:0;}
-#mail-form>div{flex-direction:column;}
-#mail-form input{flex:none;}
+.open{padding:26px 20px 0;}
+.open p{margin-top:14px;font-size:16.5px;line-height:1.55;}
+.ctas{margin-top:18px;}
+.pin{min-height:600px;}
+.view{margin-top:-14px;}
+.view img{object-position:66% 18%;}
+.when{left:20px;bottom:21%;font-size:14px;}
+.flow{padding-left:20px;padding-right:20px;}
+.row{grid-template-columns:98px minmax(0,1fr) 28px;}
+#plateforme{margin-left:-12px;margin-right:-12px;}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;}*{transition:none !important;}}
 </style>
@@ -277,110 +234,76 @@ body{font-size:16px;}
     </div>
   </header>
 
-  <!-- HERO -->
-  <section class="hero">
-    <div class="wrap hero-text">
-      <h1 data-i18n-html="heroTitle">Confiez-nous l’analyse du <span class="g">risque nature</span> de vos emprunteurs</h1>
-      <div><p data-i18n="heroSub">Eau, sols, biodiversité, aléas physiques : nous examinons chaque site d’une entreprise et vous remettons un rapport sourcé, que vous pouvez défendre en comité de crédit.</p><div class="ctas"><a href="#demo" class="btn"><span data-i18n="demoCta">Réserver une démo</span></a><a href="#rapport" class="more"><span data-i18n="heroCta2">Voir un exemple de rapport</span></a></div></div>
-    </div>
-    <figure class="lake">
-      <div><div><img src="assets/serre-poncon-2021.webp" srcset="assets/serre-poncon-2021-825.webp 825w, assets/serre-poncon-2021.webp 1650w" sizes="(min-width: 700px) 50vw, 100vw" width="1650" height="1080" alt="Le lac de Serre-Ponçon vu par satellite le 23 juillet 2021, plein"><span data-i18n="im1">23 juillet 2021</span></div><div><img src="assets/serre-poncon-2022.webp" srcset="assets/serre-poncon-2022-825.webp 825w, assets/serre-poncon-2022.webp 1650w" sizes="(min-width: 700px) 50vw, 100vw" width="1650" height="1080" alt="Le même lac le 12 août 2022, bords et extrémité à sec"><span data-i18n="im2">12 août 2022</span></div></div>
-      <figcaption data-i18n="imCap">Lac de Serre-Ponçon, Hautes-Alpes. Le même lieu, à un an d’écart. Données Copernicus Sentinel modifiées, 2021 et 2022.</figcaption>
-    </figure>
-  </section>
+  <svg id="river" aria-hidden="true"><path fill="none"></path></svg><i id="riverdot" aria-hidden="true"></i>
 
-  <!-- ENGAGEMENT -->
-  <section id="pourquoi" class="sec">
-    <div class="wrap">
-      <div class="two"><h2 data-i18n="exTitle">Une usine ne se déplace pas quand l’eau se retire</h2><p data-i18n="exBody" class="lead">Votre emprunteur dépend de ce qui entoure ses sites. Son bilan ne le montre pas, son secteur ne le dit qu’en partie. C’est cette analyse que nous prenons en charge, pour que vos équipes puissent décider en connaissance de cause.</p></div>
-      <div class="scope">
-        <div class="us"><h3 data-i18n="usT">Ce que nous prenons en charge</h3><ul><li data-i18n="us1">Retrouver et localiser les sites de l’entreprise</li><li data-i18n="us2">Réunir 30 sources de données publiques sur chaque site</li><li data-i18n="us3">Calculer un score par une méthode documentée</li><li data-i18n="us4">Rédiger l’analyse et signaler les données manquantes</li></ul></div>
-        <div><h3 data-i18n="youT">Ce qui reste entre vos mains</h3><ul><li data-i18n="you1">L’échange avec l’emprunteur</li><li data-i18n="you2">La traduction en risque de crédit</li><li data-i18n="you3">La décision, toujours</li></ul></div>
+  <!-- Le lac : l'image reste en place pendant que l'eau se retire -->
+  <section class="lake" id="lake">
+    <div class="pin">
+      <div class="open">
+        <h1 data-i18n-html="heroTitle">Confiez-nous l’analyse du <span class="g">risque nature</span> de vos emprunteurs</h1>
+        <p data-i18n="heroSub">Eau, sols, biodiversité, aléas physiques : nous examinons chaque site d’une entreprise et vous remettons un rapport sourcé, que vous pouvez défendre en comité de crédit.</p>
+        <div class="ctas"><a href="#demo" class="btn"><span data-i18n="demoCta">Réserver une démo</span></a><a href="#rapport" class="more"><span data-i18n="heroCta2">Voir un exemple de rapport</span></a></div>
+      </div>
+      <div class="view">
+        <img src="assets/serre-poncon-2021.webp" srcset="assets/serre-poncon-2021-825.webp 825w, assets/serre-poncon-2021.webp 1650w" sizes="100vw" width="1650" height="1080" alt="Le lac de Serre-Ponçon vu par satellite le 23 juillet 2021, plein">
+        <img id="dry" src="assets/serre-poncon-2022.webp" srcset="assets/serre-poncon-2022-825.webp 825w, assets/serre-poncon-2022.webp 1650w" sizes="100vw" width="1650" height="1080" alt="Le même lac le 12 août 2022, bords et extrémité à sec">
+        <p class="when"><strong><span id="d21" data-i18n="im1">23 juillet 2021</span><span id="d22" data-i18n="im2">12 août 2022</span></strong><span data-i18n="imCap">Lac de Serre-Ponçon, Hautes-Alpes. Données Copernicus Sentinel modifiées, 2021 et 2022.</span></p>
       </div>
     </div>
   </section>
 
-  <!-- RAPPORT -->
-  <section id="rapport" class="sec stone">
-    <div class="wrap rep-grid">
-      <div class="stick"><h2 data-i18n="repTitle">Ce que vous recevez pour chaque site</h2><p data-i18n="repBody">Un niveau de risque et le pilier qui l’explique, une lecture en langage clair, la question à poser et un plan à discuter.</p><a class="more" href="solution.html"><span data-i18n="howLink">Voir la solution en détail</span></a></div>
-      <div class="report" data-level="mid">
-        <div class="rep-head"><strong data-i18n="repCo">Norvel, métallurgie</strong><span data-i18n="repEx" class="ex">Exemple fictif</span></div>
-        <div class="tabs" role="group" aria-label="Sites"><button type="button" class="tab mid" data-site="1" aria-pressed="true"><span data-i18n="r1name" class="tname">Aciérie de Lévrac</span><span class="tsig"><i></i><span data-i18n="sMid">À surveiller</span></span></button><button type="button" class="tab low" data-site="2" aria-pressed="false"><span data-i18n="r2name" class="tname">Entrepôt de Mornelle</span><span class="tsig"><i></i><span data-i18n="sLow">Faible</span></span></button><button type="button" class="tab high" data-site="3" aria-pressed="false"><span data-i18n="r3name" class="tname">Laminoir de Castelvert</span><span class="tsig"><i></i><span data-i18n="sHigh">Critique</span></span></button></div>
-        <div class="rep-body" aria-live="polite">
-          <div class="rep-top"><div><h3 data-i18n="r1name" data-f="name">Aciérie de Lévrac</h3><p data-i18n="r1drive" data-f="drive">Fixé par le pilier le plus critique : l’eau</p></div><span class="badge" data-i18n="sMid" id="badge">À surveiller</span></div>
-          <div class="rows"><div class="row top" data-pillar="water"><span data-i18n="water">Eau</span><div class="track"><div class="fill" style="width:64%"></div></div><b>64</b></div><div class="row" data-pillar="soil"><span data-i18n="soil">Sol</span><div class="track"><div class="fill" style="width:38%"></div></div><b>38</b></div><div class="row" data-pillar="bio"><span data-i18n="bio">Biodiversité</span><div class="track"><div class="fill" style="width:47%"></div></div><b>47</b></div></div>
-          <p data-i18n="repScale" class="scale">Score de vulnérabilité, de 0 (faible) à 100 (critique)</p>
-          <dl>
-            <div><dt data-i18n="repRead">Lecture</dt><dd data-i18n="r1read" data-f="read">Le site dépend fortement de l’eau, dans un bassin où les restrictions estivales sont récurrentes.</dd></div>
-            <div><dt data-i18n="repAsk">Question à poser</dt><dd data-i18n="r1ask" data-f="ask">Le site dispose-t-il d’une source d’eau alternative ?</dd></div>
-            <div><dt data-i18n="repPlan">Plan d’accompagnement</dt><dd data-i18n="r1plan" data-f="plan">Plan de continuité en cas de restriction.</dd></div>
-          </dl>
-        </div>
-      </div>
-    </div>
-  </section>
+  <div class="flow">
+    <section class="say" id="pourquoi">
+      <i data-a="105"></i>
+      <h2 data-i18n="s1">Une usine ne se déplace pas quand l’eau se retire.</h2>
+      <p data-i18n="s2">Ce qui entoure les sites de vos emprunteurs pèse sur leur activité, puis sur leur capacité à rembourser. Leur bilan ne le montre pas. Leur secteur ne le dit qu’en partie.</p>
+      <p><span data-i18n="s3">À Pontivy, en juin 2026, sept usines ont été privées d’eau en pleine canicule pour préserver celle des habitants et de l’hôpital. Environ 1 500 salariés se sont retrouvés au chômage technique.</span> <a href="https://www.processalimentaire.com/vie-des-iaa/restrictions-d-eau-plusieurs-sites-industriels-a-l-arret-dans-le-bassin-de-pontivy" target="_blank" rel="noopener"><span data-i18n="s3l">Lire l’article de Process Alimentaire</span></a></p>
+      <i data-a="118" class="end"></i>
+    </section>
 
-  <!-- METHODE -->
-  <section id="plateforme" class="sec">
-    <div class="wrap">
-      <div class="two"><h2 data-i18n="trTitle">Une méthode que vous pouvez contrôler</h2><div><p data-i18n="trBody" class="lead">Un score n’a de valeur que s’il peut être défendu. Le nôtre est déterministe et reproductible. L’IA sert à localiser les sites et à rédiger, jamais à calculer.</p><a class="more" href="methodologie.html"><span data-i18n="qMeth">Lire la méthodologie</span></a></div></div>
-      <div class="plat">
-        <figure><img src="assets/greenance-platform-shot.webp" srcset="assets/greenance-platform-shot-600.webp 600w, assets/greenance-platform-shot.webp 1030w" sizes="(min-width: 960px) 780px, calc(100vw - 40px)" width="1030" height="578" loading="lazy" alt="Capture d'écran de la plateforme Greenance"><figcaption data-i18n="howShot">La plateforme Greenance, vue d’un portefeuille complet.</figcaption></figure>
-        <dl><div><dt data-i18n="p1n">Plus de 70</dt><dd data-i18n="p1">professionnels bancaires consultés pour construire la méthode</dd></div><div><dt data-i18n="p2n">30</dt><dd data-i18n="p2">sources publiques, chaque score relié à la sienne</dd></div><div><dt data-i18n="p3n">France</dt><dd data-i18n="p3">où sont hébergées la plateforme et vos analyses</dd></div><div><dt data-i18n="p4n">TNFD, ENCORE</dt><dd data-i18n="p4">les cadres publics sur lesquels nous nous appuyons</dd></div></dl>
-      </div>
-    </div>
-  </section>
+    <section class="say right">
+      <i data-a="-14"></i>
+      <h2 data-i18n="t1">Cette analyse, nous la prenons en charge.</h2>
+      <p data-i18n="t2">À partir d’un simple nom d’entreprise, nous retrouvons ses sites, réunissons 30 sources de données publiques autour de chacun, calculons un score et rédigeons l’analyse.</p>
+      <p data-i18n="t3">Vous gardez l’essentiel : l’échange avec l’emprunteur, la lecture en risque de crédit et la décision.</p>
+      <i data-a="-22" class="end"></i>
+    </section>
 
-  <!-- SUR LE TERRAIN + SUPERVISEUR -->
-  <section id="press-section" class="sec dark">
-    <div class="wrap two">
-      <div><h2 data-i18n="fTitle">Pontivy, juin 2026 : sept usines privées d’eau</h2><p data-i18n="fBody">En pleine canicule, l’alimentation des usines du bassin a été coupée pour préserver l’eau potable des habitants et de l’hôpital. Environ 1 500 salariés ont été placés en chômage technique.</p><a class="more" href="https://www.processalimentaire.com/vie-des-iaa/restrictions-d-eau-plusieurs-sites-industriels-a-l-arret-dans-le-bassin-de-pontivy" target="_blank" rel="noopener"><span data-i18n="fLink">Lire l’article de Process Alimentaire</span></a></div>
-      <div><h2 data-i18n="regTitle">Le superviseur demande désormais une évaluation documentée</h2>
-        <dl class="dates"><div><dt data-i18n="d1">11 janvier 2026</dt><dd data-i18n="d1b">Date d’application des orientations EBA pour les établissements autres que petits et non complexes.</dd></div><div><dt data-i18n="d2">11 janvier 2027</dt><dd data-i18n="d2b">Date limite d’application pour les établissements de petite taille et non complexes.</dd></div><div><dt data-i18n="d3">28 banques</dt><dd data-i18n="d3b">avaient déjà reçu des décisions contraignantes de la BCE sur leurs risques climat et nature, selon le discours de Frank Elderson du 12 février 2025.</dd></div></dl>
-        <a class="more" href="reglementation-bce-2026.html"><span data-i18n="regLink">Lire ce que demandent la BCE et l’EBA</span></a></div>
-    </div>
-  </section>
-
-  <!-- QUESTIONS + RESSOURCES -->
-  <section id="questions" class="sec">
-    <div class="wrap qa">
-      <div><h2 data-i18n="qTitle">Ce que votre comité va demander</h2><a class="more" href="faq.html"><span data-i18n="qMore">Toutes les questions</span></a></div>
-      <div><details><summary data-i18n="q1">L’IA calcule-t-elle le score ?</summary><p data-i18n="a1">Non. L’IA localise les sites et rédige l’analyse. Le score est calculé par une méthode déterministe, documentée et reproductible.</p></details><details><summary data-i18n="q2">Que se passe-t-il quand une donnée manque ?</summary><p data-i18n="a2">Aucune valeur n’est inventée. La donnée manquante est signalée et l’indice de confiance du rapport baisse en conséquence.</p></details><details><summary data-i18n="q3">Est-ce une notation de crédit ?</summary><p data-i18n="a3">Non. C’est un signal et un score de vulnérabilité, en amont de la décision. Ni notation, ni probabilité de défaut : la traduction en risque de crédit reste à la main de vos équipes.</p></details><details><summary data-i18n="q4">Nous avons déjà un outil climat. Pourquoi Greenance ?</summary><p data-i18n="a4">Les outils climat mesurent l’exposition d’un actif aux aléas. Greenance évalue aussi ces aléas, et y ajoute la dépendance du site aux ressources dont son activité a besoin pour fonctionner.</p></details><details><summary data-i18n="q5">Combien cela coûte-t-il ?</summary><p data-i18n="a5">Le tarif dépend de votre établissement et du périmètre couvert. Nous vous le présentons lors de la démo.</p></details></div>
-    </div>
-    <div class="wrap qa res">
-      <h3 data-i18n="resTitle">Pour préparer votre dossier interne</h3>
-      <div><a href="barometre-2026-risques-nature-analyse-credit.html"><span data-i18n="rs1">Baromètre 2026 : la nature dans l’analyse crédit, 81 professionnels interrogés</span></a><a href="reglementation-bce-2026.html"><span data-i18n="rs2">Réglementation BCE 2026 : risque nature et supervision bancaire</span></a><a href="tnfd-leap.html"><span data-i18n="rs3">TNFD et LEAP : le cadre de référence du risque nature</span></a></div>
-    </div>
-  </section>
-
-  <!-- DEMO -->
-  <section id="demo" class="sec stone">
-    <div class="wrap two top">
-      <div>
-        <h2 data-i18n="demoTitle">Parlons d’un de vos dossiers</h2>
-        <p data-i18n="demoSub" class="lead">Choisissez une entreprise et un site. En 20 minutes, nous parcourons son rapport avec vous et répondons à vos questions, tarif compris.</p>
-        <div class="contact"><span data-i18n="whoT">Votre interlocuteur</span><a href="https://www.linkedin.com/in/balthazar-courtois-2b5583193/" target="_blank" rel="noopener">Balthazar Courtois</a><span data-i18n="whoB">CEO et cofondateur de Greenance</span></div>
+    <section class="say sample" id="rapport" data-level="mid">
+      <i data-a="112"></i>
+      <p data-i18n="u0" class="u0">Prenons Norvel, une entreprise fictive. Trois sites, trois réponses :</p>
+      <p class="names"><button type="button" class="name" data-site="1" aria-pressed="true" data-i18n="r1name">Aciérie de Lévrac</button> <button type="button" class="name" data-site="2" aria-pressed="false" data-i18n="r2name">Entrepôt de Mornelle</button> <button type="button" class="name" data-site="3" aria-pressed="false" data-i18n="r3name">Laminoir de Castelvert</button></p>
+      <div aria-live="polite">
+        <p data-i18n="sMid" class="level" id="badge">À surveiller</p>
+        <div class="rows"><div class="row top" data-pillar="water"><span data-i18n="water">Eau</span><div class="track"><div class="fill" style="width:64%"></div></div><b>64</b></div><div class="row" data-pillar="soil"><span data-i18n="soil">Sol</span><div class="track"><div class="fill" style="width:38%"></div></div><b>38</b></div><div class="row" data-pillar="bio"><span data-i18n="bio">Biodiversité</span><div class="track"><div class="fill" style="width:47%"></div></div><b>47</b></div></div>
+        <p><span data-i18n="r1read" data-f="read">Le site dépend fortement de l’eau, dans un bassin où les restrictions estivales sont récurrentes.</span></p><p><b data-i18n="uAsk">À demander à l’emprunteur :</b> <span data-i18n="r1ask" data-f="ask">Le site dispose-t-il d’une source d’eau alternative ?</span></p><p><b data-i18n="uPlan">À envisager :</b> <span data-i18n="r1plan" data-f="plan">Plan de continuité en cas de restriction.</span></p>
+        <p data-i18n="uNote" class="small">Score de vulnérabilité de 0 à 100. Le pilier le plus critique fixe le niveau.</p>
       </div>
-      <div>
-        <div id="calendly-wrap">
-          <div id="calendly-ph" class="cal">
-            <h3 data-i18n="calTitle">Choisissez votre créneau</h3>
-            <button type="button" class="btn" data-consent-calendly><span data-i18n="calBtn">Afficher le calendrier</span></button>
-            <a class="more" href="https://calendly.com/balthazar-courtois-greenance/30min" target="_blank" rel="noopener" data-i18n="calLink">Ou réserver directement sur calendly.com</a>
-            <p data-i18n="calBody">Le calendrier est fourni par Calendly, qui dépose ses propres cookies. Il ne s’affiche qu’avec votre accord.</p>
-          </div>
-          <div id="calendly-slot"></div>
-        </div>
-        <form id="mail-form">
-          <h3 data-i18n="mTitle">Vous préférez écrire ?</h3><p data-i18n="mBody">Indiquez une entreprise : votre messagerie s’ouvre avec la demande déjà rédigée.</p>
-          <label for="mail-site" data-i18n="mLabel">Entreprise et site à analyser</label>
-          <div><input id="mail-site" name="site" type="text" required maxlength="160" autocomplete="off"><button type="submit" class="btn line"><span data-i18n="mBtn">Demander l’analyse</span></button></div>
-          <p><span data-i18n="mAlt">Ou écrivez-nous à</span> <a href="mailto:balthazar.courtois@greenance.fr?subject=Analyse%20d%27un%20site">balthazar.courtois@greenance.fr</a></p>
-        </form>
+      <i data-a="112" class="end"></i>
+    </section>
+
+    <section class="say right" id="methode">
+      <i data-a="-16"></i>
+      <h2 data-i18n="v1">Un score que vous pouvez défendre.</h2>
+      <p data-i18n="v2">La méthode est documentée et reproductible, construite avec plus de 70 professionnels bancaires consultés et appuyée sur la TNFD et ENCORE. L’IA localise les sites et rédige, elle ne calcule jamais. Quand une donnée manque, nous le disons.</p>
+      <p data-i18n="v3">C’est ce que le superviseur attend. Les orientations de l’EBA sur les risques ESG couvrent la nature et s’appliquent à tous les établissements, au plus tard le 11 janvier 2027 pour les plus petits.</p>
+      <p class="links"><a href="methodologie.html"><span data-i18n="vl1">Lire la méthodologie</span></a><a href="reglementation-bce-2026.html"><span data-i18n="vl2">Comprendre les attentes de la BCE et de l’EBA</span></a><a href="faq.html"><span data-i18n="vl3">Voir les réponses à vos questions</span></a></p>
+      <i data-a="-16" class="end"></i>
+    </section>
+
+    <figure id="plateforme"><img src="assets/greenance-platform-shot.webp" srcset="assets/greenance-platform-shot-600.webp 600w, assets/greenance-platform-shot.webp 1030w" sizes="(min-width: 1100px) 1030px, 100vw" width="1030" height="578" loading="lazy" alt="Capture d'écran de la plateforme Greenance"><figcaption data-i18n="howShot">Un portefeuille entier dans la plateforme. Vos analyses sont hébergées en France.</figcaption></figure>
+
+    <section class="close" id="demo">
+      <i data-a="50" class="last"></i>
+      <h2 data-i18n="demoTitle">Parlons d’un de vos dossiers.</h2>
+      <p data-i18n="demoSub">Choisissez une entreprise et un site. En 20 minutes, Balthazar Courtois, cofondateur, parcourt le rapport avec vous et répond à vos questions, tarif compris.</p>
+      <div id="calendly-ph">
+        <div class="ctas"><button type="button" class="btn" data-consent-calendly><span data-i18n="calBtn">Choisir un créneau</span></button><a class="more" href="mailto:balthazar.courtois@greenance.fr?subject=Analyse%20d%27un%20site"><span data-i18n="mailL">Recevoir l’analyse par e-mail</span></a></div>
+        <p class="small"><span data-i18n="calBody">Le calendrier s’affiche ici. Il est fourni par Calendly, qui dépose ses propres cookies : en cliquant, vous les acceptez.</span> <a href="https://calendly.com/balthazar-courtois-greenance/30min" target="_blank" rel="noopener" data-i18n="calLink">Réserver sur calendly.com</a></p>
       </div>
-    </div>
-  </section>
+      <div id="calendly-slot"></div>
+    </section>
+  </div>
 
   <!-- FOOTER -->
   <footer style="position:relative;z-index:2;background:#121512;color:#fff;padding:clamp(56px,7vw,88px) 28px 40px;">
@@ -441,20 +364,13 @@ class Component extends DCLogic {
       footRights:"© 2026 Greenance SAS. Tous droits réservés.",
       resAll:"Tous les articles",
       heroCta2:"Voir un exemple de rapport",
-      repCo:"Norvel, métallurgie",
       repEx:"Exemple fictif",
-      repPick:"Trois sites, une seule entreprise : choisissez-en un",
       sLow:"Faible",
       sMid:"À surveiller",
       sHigh:"Critique",
       water:"Eau",
       soil:"Sol",
       bio:"Biodiversité",
-      repSignal:"Signal",
-      repScale:"Score de vulnérabilité, de 0 (faible) à 100 (critique)",
-      repRead:"Lecture",
-      repAsk:"Question à poser",
-      repPlan:"Plan d’accompagnement",
       r1name:"Aciérie de Lévrac",
       r1drive:"Fixé par le pilier le plus critique : l’eau",
       r1read:"Le site dépend fortement de l’eau, dans un bassin où les restrictions estivales sont récurrentes.",
@@ -470,79 +386,35 @@ class Component extends DCLogic {
       r3read:"Le refroidissement repose sur une nappe déjà très sollicitée, sans solution de secours déclarée.",
       r3ask:"Combien de jours le site peut-il produire sans prélever ?",
       r3plan:"Financement d’un circuit de refroidissement fermé.",
-      regLink:"Lire ce que demandent la BCE et l’EBA",
-      d1:"11 janvier 2026",
-      d1b:"Date d’application des orientations EBA pour les établissements autres que petits et non complexes.",
-      d2:"11 janvier 2027",
-      d2b:"Date limite d’application pour les établissements de petite taille et non complexes.",
-      d3:"28 banques",
-      d3b:"avaient déjà reçu des décisions contraignantes de la BCE sur leurs risques climat et nature, selon le discours de Frank Elderson du 12 février 2025.",
-      fTitle:"Pontivy, juin 2026 : sept usines privées d’eau",
-      fBody:"En pleine canicule, l’alimentation des usines du bassin a été coupée pour préserver l’eau potable des habitants et de l’hôpital. Environ 1 500 salariés ont été placés en chômage technique.",
-      fLink:"Lire l’article de Process Alimentaire",
-      howLink:"Voir la solution en détail",
-      qTitle:"Ce que votre comité va demander",
-      qMore:"Toutes les questions",
-      qMeth:"Lire la méthodologie",
-      q1:"L’IA calcule-t-elle le score ?",
-      a1:"Non. L’IA localise les sites et rédige l’analyse. Le score est calculé par une méthode déterministe, documentée et reproductible.",
-      q2:"Que se passe-t-il quand une donnée manque ?",
-      a2:"Aucune valeur n’est inventée. La donnée manquante est signalée et l’indice de confiance du rapport baisse en conséquence.",
-      q3:"Est-ce une notation de crédit ?",
-      a3:"Non. C’est un signal et un score de vulnérabilité, en amont de la décision. Ni notation, ni probabilité de défaut : la traduction en risque de crédit reste à la main de vos équipes.",
-      q4:"Nous avons déjà un outil climat. Pourquoi Greenance ?",
-      a4:"Les outils climat mesurent l’exposition d’un actif aux aléas. Greenance évalue aussi ces aléas, et y ajoute la dépendance du site aux ressources dont son activité a besoin pour fonctionner.",
-      q5:"Combien cela coûte-t-il ?",
-      a5:"Le tarif dépend de votre établissement et du périmètre couvert. Nous vous le présentons lors de la démo.",
-      resTitle:"Pour préparer votre dossier interne",
-      rs1:"Baromètre 2026 : la nature dans l’analyse crédit, 81 professionnels interrogés",
-      rs2:"Réglementation BCE 2026 : risque nature et supervision bancaire",
-      rs3:"TNFD et LEAP : le cadre de référence du risque nature",
-      demoSub:"Choisissez une entreprise et un site. En 20 minutes, nous parcourons son rapport avec vous et répondons à vos questions, tarif compris.",
-      calTitle:"Choisissez votre créneau",
-      calBody:"Le calendrier est fourni par Calendly, qui dépose ses propres cookies. Il ne s’affiche qu’avec votre accord.",
-      calBtn:"Afficher le calendrier",
-      calLink:"Ou réserver directement sur calendly.com",
-      mTitle:"Vous préférez écrire ?",
-      mBody:"Indiquez une entreprise : votre messagerie s’ouvre avec la demande déjà rédigée.",
-      mLabel:"Entreprise et site à analyser",
-      mBtn:"Demander l’analyse",
-      mAlt:"Ou écrivez-nous à",
-      mSubject:"Analyse d’un site",
-      mMail:"Bonjour,\n\nJe souhaite recevoir l’analyse du site suivant : {x}\n\nMon établissement et ma fonction : ",
+      calBody:"Le calendrier s’affiche ici. Il est fourni par Calendly, qui dépose ses propres cookies : en cliquant, vous les acceptez.",
+      calBtn:"Choisir un créneau",
+      calLink:"Réserver sur calendly.com",
       heroTitle:"Confiez-nous l’analyse du <span class=\"g\">risque nature</span> de vos emprunteurs",
       heroSub:"Eau, sols, biodiversité, aléas physiques : nous examinons chaque site d’une entreprise et vous remettons un rapport sourcé, que vous pouvez défendre en comité de crédit.",
       im1:"23 juillet 2021",
       im2:"12 août 2022",
-      imCap:"Lac de Serre-Ponçon, Hautes-Alpes. Le même lieu, à un an d’écart. Données Copernicus Sentinel modifiées, 2021 et 2022.",
-      exTitle:"Une usine ne se déplace pas quand l’eau se retire",
-      exBody:"Votre emprunteur dépend de ce qui entoure ses sites. Son bilan ne le montre pas, son secteur ne le dit qu’en partie. C’est cette analyse que nous prenons en charge, pour que vos équipes puissent décider en connaissance de cause.",
-      usT:"Ce que nous prenons en charge",
-      us1:"Retrouver et localiser les sites de l’entreprise",
-      us2:"Réunir 30 sources de données publiques sur chaque site",
-      us3:"Calculer un score par une méthode documentée",
-      us4:"Rédiger l’analyse et signaler les données manquantes",
-      youT:"Ce qui reste entre vos mains",
-      you1:"L’échange avec l’emprunteur",
-      you2:"La traduction en risque de crédit",
-      you3:"La décision, toujours",
-      repTitle:"Ce que vous recevez pour chaque site",
-      repBody:"Un niveau de risque et le pilier qui l’explique, une lecture en langage clair, la question à poser et un plan à discuter.",
-      trTitle:"Une méthode que vous pouvez contrôler",
-      trBody:"Un score n’a de valeur que s’il peut être défendu. Le nôtre est déterministe et reproductible. L’IA sert à localiser les sites et à rédiger, jamais à calculer.",
-      p1n:"Plus de 70",
-      p1:"professionnels bancaires consultés pour construire la méthode",
-      p2n:"30",
-      p2:"sources publiques, chaque score relié à la sienne",
-      p3n:"France",
-      p3:"où sont hébergées la plateforme et vos analyses",
-      p4n:"TNFD, ENCORE",
-      p4:"les cadres publics sur lesquels nous nous appuyons",
-      howShot:"La plateforme Greenance, vue d’un portefeuille complet.",
-      regTitle:"Le superviseur demande désormais une évaluation documentée",
-      demoTitle:"Parlons d’un de vos dossiers",
-      whoT:"Votre interlocuteur",
-      whoB:"CEO et cofondateur de Greenance",
+      howShot:"Un portefeuille entier dans la plateforme. Vos analyses sont hébergées en France.",
+      imCap:"Lac de Serre-Ponçon, Hautes-Alpes. Données Copernicus Sentinel modifiées, 2021 et 2022.",
+      s1:"Une usine ne se déplace pas quand l’eau se retire.",
+      s2:"Ce qui entoure les sites de vos emprunteurs pèse sur leur activité, puis sur leur capacité à rembourser. Leur bilan ne le montre pas. Leur secteur ne le dit qu’en partie.",
+      s3:"À Pontivy, en juin 2026, sept usines ont été privées d’eau en pleine canicule pour préserver celle des habitants et de l’hôpital. Environ 1 500 salariés se sont retrouvés au chômage technique.",
+      s3l:"Lire l’article de Process Alimentaire",
+      t1:"Cette analyse, nous la prenons en charge.",
+      t2:"À partir d’un simple nom d’entreprise, nous retrouvons ses sites, réunissons 30 sources de données publiques autour de chacun, calculons un score et rédigeons l’analyse.",
+      t3:"Vous gardez l’essentiel : l’échange avec l’emprunteur, la lecture en risque de crédit et la décision.",
+      u0:"Prenons Norvel, une entreprise fictive. Trois sites, trois réponses :",
+      uAsk:"À demander à l’emprunteur :",
+      uPlan:"À envisager :",
+      uNote:"Score de vulnérabilité de 0 à 100. Le pilier le plus critique fixe le niveau.",
+      v1:"Un score que vous pouvez défendre.",
+      v2:"La méthode est documentée et reproductible, construite avec plus de 70 professionnels bancaires consultés et appuyée sur la TNFD et ENCORE. L’IA localise les sites et rédige, elle ne calcule jamais. Quand une donnée manque, nous le disons.",
+      v3:"C’est ce que le superviseur attend. Les orientations de l’EBA sur les risques ESG couvrent la nature et s’appliquent à tous les établissements, au plus tard le 11 janvier 2027 pour les plus petits.",
+      vl1:"Lire la méthodologie",
+      vl2:"Comprendre les attentes de la BCE et de l’EBA",
+      vl3:"Voir les réponses à vos questions",
+      demoTitle:"Parlons d’un de vos dossiers.",
+      demoSub:"Choisissez une entreprise et un site. En 20 minutes, Balthazar Courtois, cofondateur, parcourt le rapport avec vous et répond à vos questions, tarif compris.",
+      mailL:"Recevoir l’analyse par e-mail",
       pageTitle:"Greenance | Risque Nature pour le Crédit Bancaire"
     },
     en: {
@@ -565,20 +437,13 @@ class Component extends DCLogic {
       footRights:"© 2026 Greenance SAS. All rights reserved.",
       resAll:"All articles",
       heroCta2:"See a sample report",
-      repCo:"Norvel, metals",
       repEx:"Fictional example",
-      repPick:"Three sites, one company: pick one",
       sLow:"Low",
       sMid:"To monitor",
       sHigh:"Critical",
       water:"Water",
       soil:"Soil",
       bio:"Biodiversity",
-      repSignal:"Signal",
-      repScale:"Vulnerability score, from 0 (low) to 100 (critical)",
-      repRead:"Reading",
-      repAsk:"Question to ask",
-      repPlan:"Support plan",
       r1name:"Lévrac steelworks",
       r1drive:"Set by the most critical pillar: water",
       r1read:"The site depends heavily on water, in a basin where summer restrictions are recurrent.",
@@ -594,79 +459,35 @@ class Component extends DCLogic {
       r3read:"Cooling relies on an aquifer already under heavy demand, with no declared backup.",
       r3ask:"How many days can the site run without withdrawing water?",
       r3plan:"Financing of a closed cooling circuit.",
-      regLink:"Read what the ECB and EBA require",
-      d1:"11 January 2026",
-      d1b:"Application date of the EBA guidelines for institutions other than small and non-complex ones.",
-      d2:"11 January 2027",
-      d2b:"Latest application date for small and non-complex institutions.",
-      d3:"28 banks",
-      d3b:"had already received binding ECB decisions on their climate and nature risks, according to Frank Elderson’s speech of 12 February 2025.",
-      fTitle:"Pontivy, June 2026: seven plants cut off from water",
-      fBody:"In the middle of a heatwave, supply to the basin’s plants was cut off to preserve drinking water for residents and the hospital. Around 1,500 employees were placed on temporary layoff.",
-      fLink:"Read the Process Alimentaire article (in French)",
-      howLink:"See the solution in detail",
-      qTitle:"What your committee will ask",
-      qMore:"All questions",
-      qMeth:"Read the methodology",
-      q1:"Does AI calculate the score?",
-      a1:"No. AI locates the sites and writes the analysis. The score is calculated by a deterministic, documented and reproducible method.",
-      q2:"What happens when data is missing?",
-      a2:"No value is invented. The gap is flagged and the report’s confidence index drops accordingly.",
-      q3:"Is it a credit rating?",
-      a3:"No. It is a signal and a vulnerability score, ahead of the decision. Neither a rating nor a probability of default: translating it into credit risk stays with your teams.",
-      q4:"We already have a climate tool. Why Greenance?",
-      a4:"Climate tools measure an asset’s exposure to hazards. Greenance also assesses those hazards, and adds the site’s dependence on the resources its activity needs to run.",
-      q5:"How much does it cost?",
-      a5:"Pricing depends on your institution and the scope covered. We present it during the demo.",
-      resTitle:"To build your internal case",
-      rs1:"2026 Barometer: nature in credit analysis, 81 professionals surveyed",
-      rs2:"ECB 2026 regulation: nature risk and banking supervision",
-      rs3:"TNFD and LEAP: the reference framework for nature risk",
-      demoSub:"Choose a company and a site. In 20 minutes, we go through its report with you and answer your questions, pricing included.",
-      calTitle:"Choose your slot",
-      calBody:"The calendar is provided by Calendly, which sets its own cookies. It only appears with your consent.",
-      calBtn:"Show the calendar",
-      calLink:"Or book directly on calendly.com",
-      mTitle:"Prefer to write?",
-      mBody:"Name a company: your email app opens with the request already written.",
-      mLabel:"Company and site to analyse",
-      mBtn:"Request the analysis",
-      mAlt:"Or write to us at",
-      mSubject:"Site analysis",
-      mMail:"Hello,\n\nI would like to receive the analysis of the following site: {x}\n\nMy institution and role: ",
+      calBody:"The calendar appears here. It is provided by Calendly, which sets its own cookies: by clicking, you accept them.",
+      calBtn:"Choose a slot",
+      calLink:"Book on calendly.com",
       heroTitle:"Entrust us with your borrowers’ <span class=\"g\">nature risk</span> analysis",
       heroSub:"Water, soil, biodiversity, physical hazards: we examine each of a company’s sites and hand you a sourced report you can defend in credit committee.",
       im1:"23 July 2021",
       im2:"12 August 2022",
-      imCap:"Lake Serre-Ponçon, French Alps. The same place, one year apart. Modified Copernicus Sentinel data, 2021 and 2022.",
-      exTitle:"A plant cannot move when the water recedes",
-      exBody:"Your borrower depends on what surrounds its sites. Its balance sheet does not show it, its sector tells only part of the story. We take on that analysis, so your teams can decide with full knowledge.",
-      usT:"What we take on",
-      us1:"Finding and locating the company’s sites",
-      us2:"Gathering 30 public data sources on each site",
-      us3:"Calculating a score with a documented method",
-      us4:"Writing the analysis and flagging missing data",
-      youT:"What stays in your hands",
-      you1:"The discussion with the borrower",
-      you2:"The translation into credit risk",
-      you3:"The decision, always",
-      repTitle:"What you receive for each site",
-      repBody:"A risk level and the pillar behind it, a plain-language reading, the question to ask and a plan to discuss.",
-      trTitle:"A method you can check",
-      trBody:"A score is only worth something if it can be defended. Ours is deterministic and reproducible. AI is used to locate sites and to write, never to calculate.",
-      p1n:"Over 70",
-      p1:"banking professionals consulted to build the method",
-      p2n:"30",
-      p2:"public sources, each score linked to its own",
-      p3n:"France",
-      p3:"where the platform and your analyses are hosted",
-      p4n:"TNFD, ENCORE",
-      p4:"the public frameworks we build on",
-      howShot:"The Greenance platform, showing a full portfolio.",
-      regTitle:"The supervisor now requires a documented assessment",
-      demoTitle:"Let’s talk about one of your files",
-      whoT:"Your contact",
-      whoB:"CEO and co-founder of Greenance",
+      howShot:"An entire portfolio in the platform. Your analyses are hosted in France.",
+      imCap:"Lake Serre-Ponçon, French Alps. Modified Copernicus Sentinel data, 2021 and 2022.",
+      s1:"A plant cannot move when the water recedes.",
+      s2:"What surrounds your borrowers’ sites weighs on their business, then on their ability to repay. Their balance sheet does not show it. Their sector tells only part of the story.",
+      s3:"In Pontivy, in June 2026, seven plants lost their water supply in the middle of a heatwave, to preserve it for residents and the hospital. Around 1,500 employees were placed on temporary layoff.",
+      s3l:"Read the Process Alimentaire article (in French)",
+      t1:"We take on that analysis for you.",
+      t2:"From a company name alone, we find its sites, gather 30 public data sources around each one, calculate a score and write the analysis.",
+      t3:"You keep what matters most: the discussion with the borrower, the credit risk reading and the decision.",
+      u0:"Take Norvel, a fictional company. Three sites, three answers:",
+      uAsk:"To ask the borrower:",
+      uPlan:"To consider:",
+      uNote:"Vulnerability score from 0 to 100. The most critical pillar sets the level.",
+      v1:"A score you can defend.",
+      v2:"The method is documented and reproducible, built with more than 70 banking professionals consulted and based on TNFD and ENCORE. AI locates sites and writes, it never calculates. When data is missing, we say so.",
+      v3:"This is what the supervisor expects. The EBA guidelines on ESG risks cover nature and apply to all institutions, by 11 January 2027 at the latest for the smallest.",
+      vl1:"Read the methodology",
+      vl2:"Understand what the ECB and EBA expect",
+      vl3:"See answers to your questions",
+      demoTitle:"Let’s talk about one of your files.",
+      demoSub:"Choose a company and a site. In 20 minutes, Balthazar Courtois, co-founder, goes through the report with you and answers your questions, pricing included.",
+      mailL:"Get the analysis by email",
       pageTitle:"Greenance | Nature Risk for Bank Lending"
     }
   };
@@ -724,7 +545,7 @@ class Component extends DCLogic {
       2: { level: 'low', signal: 'sLow', scores: { water: 14, soil: 18, bio: 22 } },
       3: { level: 'high', signal: 'sHigh', scores: { water: 86, soil: 41, bio: 52 } }
     };
-    const report = document.querySelector('.report');
+    const report = document.querySelector('.sample');
     const put = (el, key) => { el.setAttribute('data-i18n', key); el.textContent = T[this.lang][key]; };
     const show = (n) => {
       const s = SITES[n]; if (!s || !report) return;
@@ -742,17 +563,47 @@ class Component extends DCLogic {
     };
     if (report) report.querySelectorAll('[data-site]').forEach(b => b.addEventListener('click', () => show(b.getAttribute('data-site'))));
 
-    const firstQ = document.querySelector('#questions details'); if (firstQ) firstQ.open = true;
-
-    /* Request by email: nothing is sent from the site, the visitor's own mail app opens. */
-    const form = document.getElementById('mail-form');
-    if (form) form.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const d = T[this.lang], site = document.getElementById('mail-site').value.trim();
-      if (!site) return;
-      if (window.posthog && window.posthog.capture) window.posthog.capture('demande_analyse_email');
-      window.location.href = 'mailto:balthazar.courtois@greenance.fr?subject=' + encodeURIComponent(d.mSubject) + '&body=' + encodeURIComponent(d.mMail.split('{x}').join(site));
-    });
+    /* Scroll: the water recedes while the lake is pinned, and a line runs from it down to the
+       booking. Each [data-a] marks a point of the line, in % of its section's width. */
+    const lake = document.getElementById('lake'), dry = document.getElementById('dry');
+    const d21 = document.getElementById('d21'), d22 = document.getElementById('d22');
+    const root = document.getElementById('top'), svg = document.getElementById('river'), dot = document.getElementById('riverdot');
+    const line = svg.querySelector('path');
+    let len = 0, y0 = 0, y1 = 0;
+    const build = () => {
+      const top = root.getBoundingClientRect().top, lk = lake.getBoundingClientRect();
+      const pts = [[lk.width * 0.74, lk.bottom - top - 40]];
+      document.querySelectorAll('[data-a]').forEach(el => {
+        const s = el.parentElement.getBoundingClientRect();
+        pts.push([s.left + s.width * el.getAttribute('data-a') / 100, el.getBoundingClientRect().top - top]);
+      });
+      svg.style.height = root.scrollHeight + 'px';
+      line.setAttribute('d', pts.map((p, i) => {
+        if (!i) return 'M' + p.join(' ');
+        const q = pts[i - 1], m = (p[1] - q[1]) * 0.5;
+        return 'C' + [q[0], q[1] + m, p[0], p[1] - m, p[0], p[1]].map(Math.round).join(' ');
+      }).join(''));
+      len = line.getTotalLength(); y0 = pts[0][1]; y1 = pts[pts.length - 1][1];
+    };
+    const frame = () => {
+      const r = lake.getBoundingClientRect(), h = window.innerHeight;
+      const p = Math.max(0, Math.min(1, ((76 - r.top) / Math.max(1, r.height - h + 76) - 0.08) / 0.72));
+      dry.style.opacity = p; d21.style.opacity = p < 0.5 ? 1 : 0; d22.style.opacity = p < 0.5 ? 0 : 1;
+      const y = Math.max(y0, Math.min(y1, h * 0.62 - root.getBoundingClientRect().top));
+      svg.style.clipPath = 'inset(0 0 calc(100% - ' + y + 'px) 0)';
+      let a = 0, b = len;
+      for (let i = 0; i < 14; i++) { const m = (a + b) / 2; if (line.getPointAtLength(m).y < y) a = m; else b = m; }
+      const pt = line.getPointAtLength(b);
+      dot.style.transform = 'translate(' + pt.x + 'px,' + pt.y + 'px)';
+      dot.style.opacity = y > y0 ? 1 : 0;
+    };
+    let wait = false;
+    this.onScroll = () => { if (wait) return; wait = true; requestAnimationFrame(() => { wait = false; frame(); }); };
+    window.addEventListener('scroll', this.onScroll, { passive: true });
+    /* Any change of height (fonts, language, sample site, calendar) moves the points. */
+    this.sizes = new ResizeObserver(() => { build(); this.onScroll(); });
+    this.sizes.observe(root);
+    build(); frame();
 
     const url = this.props.calendlyUrl || 'https://calendly.com/balthazar-courtois-greenance/30min';
     const slot = document.getElementById('calendly-slot'), ph = document.getElementById('calendly-ph');
@@ -765,6 +616,8 @@ class Component extends DCLogic {
     }
   }
 
+
+  componentWillUnmount() { window.removeEventListener('scroll', this.onScroll); this.sizes && this.sizes.disconnect(); }
 
   renderVals() { return {}; }
 }
