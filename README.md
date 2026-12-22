@@ -65,7 +65,10 @@ belongs to the site and must be re-applied on top of it:
 - homepage: no longer matches the design export (sales-oriented redesign,
   December 2026). Edit `index.html` directly and do not overwrite it with an
   export. Every text exists twice in `T` (fr, en); the French one is also in the
-  markup. The hero report is a fictional company with three sites (`SITES`);
+  markup. Headings use Merriweather 400 (self-hosted). `assets/serre-poncon-*.webp`
+  are Sentinel-2 crops (scenes S2B_31TGK_20210723 and S2A_31TGK_20220812, same
+  frame, same colour treatment): keep the "Données Copernicus Sentinel modifiées"
+  credit under them. The sample report is a fictional company with three sites (`SITES`);
   the "Demander l'analyse" form only opens the visitor's mail app
 - articles: LinkedIn bylines, clickable sources (`sources` uses innerHTML),
   "Voir aussi" links
