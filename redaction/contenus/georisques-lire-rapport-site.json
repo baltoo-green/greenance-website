@@ -1,0 +1,251 @@
+{
+ "sujet": "lot-1/8",
+ "slug": "georisques-lire-rapport-site",
+ "date": "2026-12-22",
+ "expression": "géorisques",
+ "rubrique": "Risques",
+ "title": "Géorisques : lire le rapport d'un site en 5 minutes",
+ "h1": "Géorisques : lire le rapport d'un site en 5 minutes",
+ "description": "Existant, inconnu, concerné : ce que veulent dire les mots du rapport Géorisques, ce qu'il ne montre pas, et comment le lire pour une usine. Sources publiques.",
+ "reponse": "Le rapport Géorisques liste les risques naturels et technologiques d'une adresse. Pour chacun, il donne 2 réponses : <strong>à l'adresse</strong> et <strong>sur la commune</strong>. Lisez d'abord l'adresse. Et retenez un piège : <strong>« inconnu » ne veut pas dire « sans risque »</strong>.",
+ "schema": {
+  "type": "schema",
+  "titre": "Un rapport, deux colonnes",
+  "svg": [
+   "<svg viewBox=\"0 0 620 320\" role=\"img\" aria-label=\"Rapport fictif : inondation existante à l’adresse et sur la commune ; mouvements de terrain inconnus à l’adresse, existants sur la commune ; pollution des sols concernée aux deux échelles\" xmlns=\"http://www.w3.org/2000/svg\"><title>Rapport fictif : inondation existante à l’adresse et sur la commune ; mouvements de terrain inconnus à l’adresse, existants sur la commune ; pollution des sols concernée aux deux échelles</title><text x=\"345\" y=\"26\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1A1A1A\">À mon adresse</text><text x=\"525\" y=\"26\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1A1A1A\">Sur ma commune</text><rect x=\"262\" y=\"38\" width=\"166\" height=\"250\" rx=\"16\" fill=\"#F4F8F5\" stroke=\"#5A9E6F\" stroke-width=\"2\"/><text x=\"0\" y=\"72\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1A1A1A\">Inondation</text><text x=\"0\" y=\"94\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"500\" fill=\"#4B5563\">Le site est dans la zone</text><rect x=\"270\" y=\"58\" width=\"150\" height=\"34\" rx=\"17\" fill=\"#C0503A\"/><text x=\"345\" y=\"80\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#FFFFFF\">Existant</text><rect x=\"450\" y=\"58\" width=\"150\" height=\"34\" rx=\"17\" fill=\"#C0503A\"/><text x=\"525\" y=\"80\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#FFFFFF\">Existant</text><rect x=\"0\" y=\"112\" width=\"610\" height=\"1\" fill=\"#DDE6DF\"/><text x=\"0\" y=\"152\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1A1A1A\">Mouvements de terrain</text><text x=\"0\" y=\"174\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"500\" fill=\"#4B5563\">À vérifier ailleurs</text><rect x=\"270\" y=\"138\" width=\"150\" height=\"34\" rx=\"17\" fill=\"#D98A2B\"/><text x=\"345\" y=\"160\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#FFFFFF\">Inconnu</text><rect x=\"450\" y=\"138\" width=\"150\" height=\"34\" rx=\"17\" fill=\"#C0503A\"/><text x=\"525\" y=\"160\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#FFFFFF\">Existant</text><rect x=\"0\" y=\"192\" width=\"610\" height=\"1\" fill=\"#DDE6DF\"/><text x=\"0\" y=\"232\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1A1A1A\">Pollution des sols</text><text x=\"0\" y=\"254\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"500\" fill=\"#4B5563\">Un site est recensé</text><rect x=\"270\" y=\"218\" width=\"150\" height=\"34\" rx=\"17\" fill=\"#C0503A\"/><text x=\"345\" y=\"240\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#FFFFFF\">Concerné</text><rect x=\"450\" y=\"218\" width=\"150\" height=\"34\" rx=\"17\" fill=\"#C0503A\"/><text x=\"525\" y=\"240\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#FFFFFF\">Concerné</text><text x=\"345\" y=\"310\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#2F6B45\">À lire en premier</text></svg>"
+  ],
+  "legende": "Extrait simplifié d'un rapport fictif. Sens des mots : <a href=\"https://www.georisques.gouv.fr/que-signifient-les-niveaux-de-risques-indiques-dans-le-descriptif-de-risques\" target=\"_blank\" rel=\"noopener\">Géorisques, 19 décembre 2024</a>."
+ },
+ "blocs": [
+  {
+   "type": "h2",
+   "texte": "Trois réponses à ne pas confondre"
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "À l'adresse",
+    "Ce que cela veut dire",
+    "Ce qu'on fait"
+   ],
+   "lignes": [
+    [
+     "Existant ou concerné",
+     "Un risque est recensé à cette adresse",
+     "On ouvre le détail"
+    ],
+    [
+     "Inconnu",
+     "Le risque existe dans la commune. Aucune carte réglementaire ne permet de conclure pour l'adresse",
+     "On cherche l'information ailleurs"
+    ],
+    [
+     "Pas de risque connu",
+     "Une carte existe et l'adresse est en dehors, ou le risque est absent de la commune",
+     "On passe au suivant"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "texte": "Pour le séisme, le radon et les argiles, le rapport donne plutôt un niveau : faible, modéré ou important. Chaque échelle est propre à son risque (<a href=\"https://www.georisques.gouv.fr/que-signifient-les-niveaux-de-risques-indiques-dans-le-descriptif-de-risques\" target=\"_blank\" rel=\"noopener\">Géorisques</a>)."
+  },
+  {
+   "type": "deux",
+   "gauche": [
+    {
+     "type": "exemple",
+     "titre": "L'exemple de l'usine au bord de la rivière",
+     "textes": [
+      "Une usine demande un prêt. C'est un cas imaginé, celui du schéma ci-dessus. L'analyste commence par la colonne de l'adresse.",
+      "L'inondation est « existante » : il ouvre le détail. Les mouvements de terrain sont « inconnus » : un arrêté de catastrophe naturelle a pu toucher la commune, sans dire où. <strong>Il pose la question à l'entreprise, au lieu de passer à la ligne suivante.</strong>"
+     ]
+    }
+   ],
+   "droite": [
+    {
+     "type": "schema",
+     "titre": "L'état des risques : trois repères",
+     "svg": [
+      "<svg viewBox=\"0 0 620 244\" role=\"img\" aria-label=\"État des risques : rayon de 500 m pour un site pollué, sismicité signalée dès le niveau 2 sur 5, document de moins de 6 mois\" xmlns=\"http://www.w3.org/2000/svg\"><title>État des risques : rayon de 500 m pour un site pollué, sismicité signalée dès le niveau 2 sur 5, document de moins de 6 mois</title><rect x=\"0\" y=\"4\" width=\"190\" height=\"66\" rx=\"14\" fill=\"#E9F3EC\"/><text x=\"95\" y=\"46\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"26\" font-weight=\"800\" fill=\"#2F6B45\">500 m</text><text x=\"214\" y=\"32\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#1A1A1A\">Rayon de recherche</text><text x=\"214\" y=\"56\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"500\" fill=\"#4B5563\">d’un site pollué autour du bien</text><rect x=\"0\" y=\"86\" width=\"190\" height=\"66\" rx=\"14\" fill=\"#E9F3EC\"/><text x=\"95\" y=\"128\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"26\" font-weight=\"800\" fill=\"#2F6B45\">2 sur 5</text><text x=\"214\" y=\"114\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#1A1A1A\">Niveau de sismicité</text><text x=\"214\" y=\"138\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"500\" fill=\"#4B5563\">à partir duquel le séisme est signalé</text><rect x=\"0\" y=\"168\" width=\"190\" height=\"66\" rx=\"14\" fill=\"#E9F3EC\"/><text x=\"95\" y=\"210\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"26\" font-weight=\"800\" fill=\"#2F6B45\">6 mois</text><text x=\"214\" y=\"196\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#1A1A1A\">Âge maximal du document</text><text x=\"214\" y=\"220\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"500\" fill=\"#4B5563\">au moment de le remettre</text></svg>"
+     ],
+     "legende": "Document à remettre lors d'une vente ou d'une location, France. Rayon et sismicité : <a href=\"https://www.georisques.gouv.fr/pourquoi-le-rapport-de-risques-georisques-indique-un-risque-existant-mais-ce-dernier-nest-pas\" target=\"_blank\" rel=\"noopener\">Géorisques, 20 décembre 2024</a>. Durée : <a href=\"https://www.service-public.gouv.fr/particuliers/vosdroits/F12239\" target=\"_blank\" rel=\"noopener\">Service Public, 16 décembre 2026</a>."
+    }
+   ]
+  },
+  {
+   "type": "deux",
+   "gauche": [
+    {
+     "type": "h2",
+     "texte": "Et pour une usine ?"
+    },
+    {
+     "type": "p",
+     "texte": "La recherche se fait par adresse ou par <a href=\"https://www.georisques.gouv.fr/comment-editer-un-descriptif-de-risques-partir-dune-parcelle-cadastrale\" target=\"_blank\" rel=\"noopener\">parcelle cadastrale</a>. La parcelle aide quand l’adresse est imprécise."
+    },
+    {
+     "type": "p",
+     "texte": "Attention aux usines voisines. Le rapport ne liste que les sites Seveso et ceux qui relèvent des rubriques « substances et mélanges dangereux ». Pour les autres, il faut le formulaire de recherche des installations classées, aussi sur Géorisques (<a href=\"https://www.georisques.gouv.fr/pourquoi-le-rapport-de-risques-ne-liste-pas-toutes-les-installations-classees-proximite-de-mon\" target=\"_blank\" rel=\"noopener\">Géorisques</a>)."
+    }
+   ],
+   "droite": [
+    {
+     "type": "h2",
+     "texte": "Ce que cela change pour un prêteur"
+    },
+    {
+     "type": "liste",
+     "items": [
+      "<strong>Le rapport est un point de départ.</strong> Il est donné à titre indicatif et ne remplace pas l'état des risques (<a href=\"https://www.finistere.gouv.fr/actions-de-letat/risques-naturels-et-technologiques/risques-naturels-et-technologiques/linformation-preventive-et-protection-des-populations/les-risques-sur-ma-commune/georisques\" target=\"_blank\" rel=\"noopener\">préfecture du Finistère</a>).",
+      "<strong>Un plan de prévention se lit en entier.</strong> La carte précise, le règlement et les travaux imposés sont sur le site de la préfecture.",
+      "<strong>Le rapport se date.</strong> Les niveaux changent quand les cartes et les inventaires sont mis à jour."
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "On cherche l'adresse de l'usine, pas celle du siège : c'est le principe de notre <a href=\"/methodologie.html\">méthodologie</a>."
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Que veut dire « risque inconnu » sur Géorisques ?",
+   "r": "Un document atteste que le risque existe dans la commune, par exemple un arrêté de catastrophe naturelle. Mais aucun zonage ne permet de dire si l'adresse est touchée (<a href=\"https://www.georisques.gouv.fr/que-signifient-les-niveaux-de-risques-indiques-dans-le-descriptif-de-risques\" target=\"_blank\" rel=\"noopener\">Géorisques</a>)."
+  },
+  {
+   "q": "Le rapport Géorisques remplace-t-il l'état des risques ?",
+   "r": "Non. Il aide à le remplir. L'état des risques se prépare avec un autre outil public, Errial, puis le propriétaire vérifie et complète le document (<a href=\"https://www.finistere.gouv.fr/actions-de-letat/risques-naturels-et-technologiques/risques-naturels-et-technologiques/linformation-preventive-et-protection-des-populations/les-risques-sur-ma-commune/georisques\" target=\"_blank\" rel=\"noopener\">préfecture du Finistère</a>)."
+  },
+  {
+   "q": "Pourquoi Géorisques et Errial ne donnent-ils pas les mêmes risques ?",
+   "r": "Errial ne liste que les risques réglementés. Le rapport Géorisques s'appuie aussi sur des données non réglementaires (<a href=\"https://www.georisques.gouv.fr/pourquoi-le-rapport-de-risques-georisques-indique-un-risque-existant-mais-ce-dernier-nest-pas\" target=\"_blank\" rel=\"noopener\">Géorisques</a>)."
+  },
+  {
+   "q": "Combien de temps un état des risques est-il valable ?",
+   "r": "Il doit dater de moins de 6 mois. Il faut aussi l'actualiser si ses informations ne sont plus exactes à la signature (<a href=\"https://www.service-public.gouv.fr/particuliers/vosdroits/F12239\" target=\"_blank\" rel=\"noopener\">Service Public</a>)."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Géorisques, « Que signifient les niveaux de risques indiqués dans le descriptif de risques ? », 19 décembre 2024",
+   "url": "https://www.georisques.gouv.fr/que-signifient-les-niveaux-de-risques-indiques-dans-le-descriptif-de-risques"
+  },
+  {
+   "nom": "Géorisques, « Pourquoi le rapport de risques ne liste pas toutes les installations classées à proximité de mon adresse ? », 20 décembre 2024",
+   "url": "https://www.georisques.gouv.fr/pourquoi-le-rapport-de-risques-ne-liste-pas-toutes-les-installations-classees-proximite-de-mon"
+  },
+  {
+   "nom": "Géorisques, « Pourquoi le rapport de risques Géorisques indique un risque « Existant » mais ce dernier n'est pas mentionné dans le rapport ERRIAL ? », 20 décembre 2024",
+   "url": "https://www.georisques.gouv.fr/pourquoi-le-rapport-de-risques-georisques-indique-un-risque-existant-mais-ce-dernier-nest-pas"
+  },
+  {
+   "nom": "Géorisques, « Comment éditer un descriptif de risques à partir d'une parcelle cadastrale ? »",
+   "url": "https://www.georisques.gouv.fr/comment-editer-un-descriptif-de-risques-partir-dune-parcelle-cadastrale"
+  },
+  {
+   "nom": "Service Public, « Diagnostic immobilier : état des risques », vérifié le 16 décembre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12239"
+  },
+  {
+   "nom": "Préfecture du Finistère, « Géorisques », mis à jour le 17 novembre 2026",
+   "url": "https://www.finistere.gouv.fr/actions-de-letat/risques-naturels-et-technologiques/risques-naturels-et-technologiques/linformation-preventive-et-protection-des-populations/les-risques-sur-ma-commune/georisques"
+  }
+ ],
+ "voir_aussi": [
+  "/methodologie.html",
+  "/glossaire.html",
+  "/encore.html"
+ ],
+ "faits": [
+  {
+   "url": "https://www.georisques.gouv.fr/que-signifient-les-niveaux-de-risques-indiques-dans-le-descriptif-de-risques",
+   "citation": "attestent de l'existence d'un risque dans la commune"
+  },
+  {
+   "url": "https://www.georisques.gouv.fr/que-signifient-les-niveaux-de-risques-indiques-dans-le-descriptif-de-risques",
+   "citation": "En l'absence de zonage, Géorisques ne peut pas déterminer la valeur du risque à l'adresse recherchée."
+  },
+  {
+   "url": "https://www.georisques.gouv.fr/que-signifient-les-niveaux-de-risques-indiques-dans-le-descriptif-de-risques",
+   "citation": "À l'échelle de la commune, il indique Existant pour les risques naturels ou Concerné pour les risques technologiques."
+  },
+  {
+   "url": "https://www.georisques.gouv.fr/que-signifient-les-niveaux-de-risques-indiques-dans-le-descriptif-de-risques",
+   "citation": "mais n'incluant pas l'adresse recherchée ; ou absence avérée du risque dans toute la commune"
+  },
+  {
+   "url": "https://www.georisques.gouv.fr/que-signifient-les-niveaux-de-risques-indiques-dans-le-descriptif-de-risques",
+   "citation": "attestant de l'existence du risque naturel dans la commune et incluant l'adresse recherchée"
+  },
+  {
+   "url": "https://www.georisques.gouv.fr/que-signifient-les-niveaux-de-risques-indiques-dans-le-descriptif-de-risques",
+   "citation": "Recensement d'un risque technologique ponctuel"
+  },
+  {
+   "url": "https://www.georisques.gouv.fr/que-signifient-les-niveaux-de-risques-indiques-dans-le-descriptif-de-risques",
+   "citation": "sont spécifiques au risque considéré (séisme, radon, retrait gonflement des argiles)"
+  },
+  {
+   "url": "https://www.georisques.gouv.fr/que-signifient-les-niveaux-de-risques-indiques-dans-le-descriptif-de-risques",
+   "citation": "Ces niveaux de risque peuvent varier dans le temps selon l'évolution de l'état de la connaissance"
+  },
+  {
+   "url": "https://www.georisques.gouv.fr/pourquoi-le-rapport-de-risques-ne-liste-pas-toutes-les-installations-classees-proximite-de-mon",
+   "citation": "de type SEVESO et celles soumises aux rubriques 4.X.X.X de la nomenclature des ICPE"
+  },
+  {
+   "url": "https://www.georisques.gouv.fr/pourquoi-le-rapport-de-risques-ne-liste-pas-toutes-les-installations-classees-proximite-de-mon",
+   "citation": "veuillez utiliser le formulaire de recherche des installations classées"
+  },
+  {
+   "url": "https://www.georisques.gouv.fr/pourquoi-le-rapport-de-risques-georisques-indique-un-risque-existant-mais-ce-dernier-nest-pas",
+   "citation": "déclenché si présence d'au moins un site (potentiellement) pollué dans un rayon de 500 mètres"
+  },
+  {
+   "url": "https://www.georisques.gouv.fr/pourquoi-le-rapport-de-risques-georisques-indique-un-risque-existant-mais-ce-dernier-nest-pas",
+   "citation": "déclenché à partir d'un risque de 2/5"
+  },
+  {
+   "url": "https://www.georisques.gouv.fr/pourquoi-le-rapport-de-risques-georisques-indique-un-risque-existant-mais-ce-dernier-nest-pas",
+   "citation": "ne liste que les risques réglementés"
+  },
+  {
+   "url": "https://www.georisques.gouv.fr/pourquoi-le-rapport-de-risques-georisques-indique-un-risque-existant-mais-ce-dernier-nest-pas",
+   "citation": "sur des sources de données dîtes « non réglementaires »"
+  },
+  {
+   "url": "https://www.georisques.gouv.fr/comment-editer-un-descriptif-de-risques-partir-dune-parcelle-cadastrale",
+   "citation": "Saisir le numéro de parcelle et sélectionner la parcelle"
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12239",
+   "citation": "doit être réalisé depuis moins de 6 mois"
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12239",
+   "citation": "Il doit être actualisé si les informations qu'il contient ne sont plus exactes à la date de signature"
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12239",
+   "citation": "Ce document doit être réalisé en cas de location ou de vente d’un bien immobilier"
+  },
+  {
+   "url": "https://www.finistere.gouv.fr/actions-de-letat/risques-naturels-et-technologiques/risques-naturels-et-technologiques/linformation-preventive-et-protection-des-populations/les-risques-sur-ma-commune/georisques",
+   "citation": "Ce descriptif est délivré à titre indicatif et constitue une aide pour remplir l'état des risques"
+  },
+  {
+   "url": "https://www.finistere.gouv.fr/actions-de-letat/risques-naturels-et-technologiques/risques-naturels-et-technologiques/linformation-preventive-et-protection-des-populations/les-risques-sur-ma-commune/georisques",
+   "citation": "ne constitue pas un \"état des risques et des pollutions\" conforme au code de l'environnement"
+  },
+  {
+   "url": "https://www.finistere.gouv.fr/actions-de-letat/risques-naturels-et-technologiques/risques-naturels-et-technologiques/linformation-preventive-et-protection-des-populations/les-risques-sur-ma-commune/georisques",
+   "citation": "Vous y trouverez le zonage réglementaire précis, le règlement associé et les prescriptions de travaux"
+  },
+  {
+   "url": "https://www.finistere.gouv.fr/actions-de-letat/risques-naturels-et-technologiques/risques-naturels-et-technologiques/linformation-preventive-et-protection-des-populations/les-risques-sur-ma-commune/georisques",
+   "citation": "Il appartient ensuite au propriétaire ou bailleur de bien vérifier l'exactitude de ces informations"
+  }
+ ]
+}
