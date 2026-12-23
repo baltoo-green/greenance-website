@@ -78,7 +78,7 @@
     },
     {
      "type": "p",
-     "texte": "<strong>Pour pomper.</strong> La loi sur l'eau compare la capacité de pompage au débit mensuel sec qui revient 1 année sur 5. À partir de 5 % de ce débit, ou de 1 000 m³ par heure, il faut une autorisation (<a href=\"https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/mars_2024_nomenclature_tableau_detaille_complete.pdf\" target=\"_blank\" rel=\"noopener\">DRIEAT, mars 2024</a>)."
+     "texte": "<strong>Pour pomper.</strong> La loi sur l'eau compare la capacité de pompage au débit mensuel sec qui revient 1 année sur 5. Une capacité de 5 % de ce débit suffit pour devoir demander une autorisation (<a href=\"https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/mars_2024_nomenclature_tableau_detaille_complete.pdf\" target=\"_blank\" rel=\"noopener\">DRIEAT, mars 2024</a>)."
     },
     {
      "type": "p",
@@ -222,7 +222,7 @@
   },
   {
    "url": "https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/mars_2024_nomenclature_tableau_detaille_complete.pdf",
-   "citation": "D’une capacité totale maximale supérieure ou égale à 1 000 m³/heure ou à 5 % du débit du cours d’eau",
+   "citation": "ou à 5 % du débit du cours d’eau",
    "page": 2
   },
   {
