@@ -207,8 +207,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 .when::before{content:"";position:absolute;z-index:-1;inset:-50px -90px -50px -60px;background:radial-gradient(closest-side,rgba(10,24,16,.62),transparent);}
 .say p b{color:#121512;font-weight:600;}
 .say p.small,.close p.small{font-size:15px;line-height:1.55;color:#59645D;margin-top:18px;}
-#plateforme{position:relative;z-index:1;max-width:1030px;margin:clamp(90px,11vw,160px) auto 0;text-align:center;}
-#plateforme img{width:100%;height:auto;-webkit-mask-image:radial-gradient(closest-side,#000 74%,transparent);mask-image:linear-gradient(transparent,#000 12%,#000 86%,transparent),linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);-webkit-mask-image:linear-gradient(transparent,#000 12%,#000 86%,transparent),linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-composite:intersect;-webkit-mask-composite:source-in;}
+#plateforme{position:relative;z-index:1;max-width:1240px;margin:clamp(90px,11vw,160px) auto 0;text-align:center;}
+#plateforme img{width:100%;height:auto;border-radius:18px;}
 #plateforme figcaption{position:relative;background:#F6F8F4;padding:4px 0;font-size:16px;color:#59645D;}
 .close{position:relative;max-width:760px;margin:clamp(120px,14vw,200px) auto 0;text-align:center;scroll-margin-top:50px;}
 .close h2{font-size:clamp(34px,5vw,68px);}
@@ -383,7 +383,7 @@ body{font-size:16px;}
       <i data-a="-16" class="end"></i>
     </section>
 
-    <figure id="plateforme"><img src="assets/greenance-platform-shot.webp" srcset="assets/greenance-platform-shot-600.webp 600w, assets/greenance-platform-shot.webp 1030w" sizes="(min-width: 1100px) 1030px, 100vw" width="1030" height="578" loading="lazy" alt="Capture d'écran de la plateforme Greenance"><figcaption data-i18n="howShot">Un portefeuille entier dans la plateforme. Vos analyses sont hébergées en France.</figcaption></figure>
+    <figure id="plateforme"><picture><source media="(max-width: 560px)" srcset="assets/greenance-platform-shot-mobile.webp" width="974" height="650"><img src="assets/greenance-platform-shot.webp" srcset="assets/greenance-platform-shot-1000.webp 1000w, assets/greenance-platform-shot.webp 2000w" sizes="(min-width: 1296px) 1240px, 100vw" width="2000" height="966" loading="lazy" alt="Capture d'écran de la plateforme : une carte de France où chaque site d'un portefeuille est coloré selon son score de vulnérabilité"></picture><figcaption data-i18n="howShot">Un portefeuille entier dans la plateforme. Vos analyses sont hébergées en France.</figcaption></figure>
 
     <section class="close" id="demo">
       <i data-a="50" class="last"></i>
