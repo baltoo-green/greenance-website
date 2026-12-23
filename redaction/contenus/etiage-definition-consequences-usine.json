@@ -1,0 +1,245 @@
+{
+ "sujet": "lot-1/9",
+ "slug": "etiage-definition-consequences-usine",
+ "date": "2026-12-23",
+ "expression": "étiage",
+ "rubrique": "Eau",
+ "title": "Étiage : définition et conséquences pour une usine",
+ "h1": "Étiage : définition et conséquences pour une usine",
+ "description": "L'étiage est la période où une rivière a son débit le plus faible. Ce que cela change pour une usine qui y pompe ou y rejette son eau. Sources publiques.",
+ "reponse": "L'<strong>étiage</strong> est la période de l'année où une rivière a son débit le plus faible, souvent en été. L'usine qui pompe garde les mêmes besoins, mais la rivière a moins à donner. <strong>C'est donc sur ce débit bas que se juge un prélèvement</strong>, pas sur la moyenne de l'année.",
+ "schema": {
+  "type": "schema",
+  "titre": "La rivière baisse, le pompage reste",
+  "svg": [
+   "<svg viewBox=\"0 0 620 320\" role=\"img\" aria-label=\"Courbe imaginée du débit d’une rivière sur un an : haut en hiver, sous le seuil d’étiage en été, alors que le pompage de l’usine reste le même\" xmlns=\"http://www.w3.org/2000/svg\"><title>Courbe imaginée du débit d’une rivière sur un an : haut en hiver, sous le seuil d’étiage en été, alors que le pompage de l’usine reste le même</title><rect x=\"312\" y=\"30\" width=\"170\" height=\"230\" rx=\"12\" fill=\"#FBEFDD\"/><text x=\"397\" y=\"54\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#8A5310\">Étiage</text><path d=\"M40 70 C90 40 130 44 170 74 C230 118 270 160 330 196 C380 224 430 226 465 200 C510 164 545 110 590 84 L590 260 L40 260 Z\" fill=\"#DCEBF5\"/><path d=\"M40 70 C90 40 130 44 170 74 C230 118 270 160 330 196 C380 224 430 226 465 200 C510 164 545 110 590 84\" fill=\"none\" stroke=\"#2F7FB5\" stroke-width=\"4\"/><line x1=\"40\" y1=\"186\" x2=\"590\" y2=\"186\" stroke=\"#D98A2B\" stroke-width=\"2\" stroke-dasharray=\"7 6\"/><text x=\"48\" y=\"179\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#8A5310\">Seuil d’étiage</text><rect x=\"40\" y=\"244\" width=\"550\" height=\"16\" fill=\"#5A9E6F\"/><text x=\"48\" y=\"236\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#2F6B45\">Pompage de l’usine : toujours le même</text><text x=\"170\" y=\"48\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#2F7FB5\">Débit de la rivière</text><line x1=\"40\" y1=\"260\" x2=\"590\" y2=\"260\" stroke=\"#1A1A1A\" stroke-width=\"1.5\"/><text x=\"63\" y=\"284\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"500\" fill=\"#4B5563\">Janv.</text><text x=\"200\" y=\"284\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"500\" fill=\"#4B5563\">Avril</text><text x=\"338\" y=\"284\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"500\" fill=\"#4B5563\">Juil.</text><text x=\"384\" y=\"284\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"500\" fill=\"#4B5563\">Août</text><text x=\"475\" y=\"284\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"500\" fill=\"#4B5563\">Oct.</text><text x=\"567\" y=\"284\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"500\" fill=\"#4B5563\">Déc.</text><text x=\"315\" y=\"310\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#1A1A1A\">En août, le même pompage pèse bien plus lourd</text></svg>"
+  ],
+  "legende": "Courbe imaginée, sans échelle. Le seuil est propre à chaque cours d'eau : <a href=\"https://www.eaufrance.fr/glossaire/etiage\" target=\"_blank\" rel=\"noopener\">Eaufrance, glossaire</a>."
+ },
+ "blocs": [
+  {
+   "type": "h2",
+   "texte": "Trois mots à ne pas confondre"
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Le mot",
+    "Ce qu'il veut dire",
+    "Où le vérifier"
+   ],
+   "lignes": [
+    [
+     "Étiage",
+     "Le débit passe sous un seuil bas, pendant une période limitée",
+     "HydroPortail, les débits mesurés des rivières"
+    ],
+    [
+     "QMNA5",
+     "Le débit mensuel d'étiage qui se produit en moyenne 1 année sur 5. C'est la référence de la police de l'eau",
+     "HydroPortail ou dossier d'autorisation du site"
+    ],
+    [
+     "Assec",
+     "Le cours d'eau est complètement à sec",
+     "Onde, les observations de terrain en été"
+    ]
+   ]
+  },
+  {
+   "type": "deux",
+   "gauche": [
+    {
+     "type": "exemple",
+     "titre": "L'exemple de la laiterie en août",
+     "textes": [
+      "Une laiterie pompe dans une petite rivière. C'est un cas imaginé, celui de la courbe ci-dessus. En hiver, personne ne remarque son prélèvement.",
+      "En août, la rivière est au plus bas. La laiterie réduit son pompage : elle réutilise une partie de son eau et reporte les grands lavages. <strong>Son besoin n'a pas changé, c'est la rivière qui a changé.</strong>"
+     ]
+    }
+   ],
+   "droite": [
+    {
+     "type": "schema",
+     "titre": "Été 2025 : des petits cours d'eau à l'arrêt",
+     "svg": [
+      "<svg viewBox=\"0 0 620 230\" role=\"img\" aria-label=\"Petits cours d’eau observés en 2025 : fin août, 26 % à sec et 9 % sans écoulement visible ; fin septembre, 13 % pour les deux réunis\" xmlns=\"http://www.w3.org/2000/svg\"><title>Petits cours d’eau observés en 2025 : fin août, 26 % à sec et 9 % sans écoulement visible ; fin septembre, 13 % pour les deux réunis</title><text x=\"0\" y=\"20\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1A1A1A\">Fin août</text><rect x=\"0\" y=\"32\" width=\"364\" height=\"48\" fill=\"#C0503A\"/><rect x=\"364\" y=\"32\" width=\"126\" height=\"48\" fill=\"#D98A2B\"/><text x=\"182\" y=\"63\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"20\" font-weight=\"800\" fill=\"#FFFFFF\">26 %</text><text x=\"427.0\" y=\"63\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"20\" font-weight=\"800\" fill=\"#1A1A1A\">9 %</text><text x=\"0\" y=\"100\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"500\" fill=\"#4B5563\">À sec</text><text x=\"364\" y=\"100\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"500\" fill=\"#4B5563\">Eau sans écoulement visible</text><text x=\"0\" y=\"146\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1A1A1A\">Fin septembre</text><rect x=\"0\" y=\"158\" width=\"182\" height=\"48\" fill=\"#8C6A5E\"/><text x=\"91.0\" y=\"189\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"20\" font-weight=\"800\" fill=\"#FFFFFF\">13 %</text><text x=\"0\" y=\"226\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"500\" fill=\"#4B5563\">Les deux situations réunies</text></svg>"
+     ],
+     "legende": "Part des observations, petits cours d'eau de France hexagonale, suivi mensuel de 2025. Ce réseau vise surtout l'amont des rivières, pas les fleuves. Source : <a href=\"https://www.eaufrance.fr/sites/default/files/documents/onde_2025_0.pdf\" target=\"_blank\" rel=\"noopener\">OFB, bulletin Onde, avril 2026</a>."
+    }
+   ]
+  },
+  {
+   "type": "deux",
+   "gauche": [
+    {
+     "type": "h2",
+     "texte": "Et pour une usine ?"
+    },
+    {
+     "type": "p",
+     "texte": "<strong>Pour pomper.</strong> La loi sur l'eau compare la capacité de pompage au débit mensuel sec qui revient 1 année sur 5. Une capacité de 5 % de ce débit suffit pour devoir demander une autorisation (<a href=\"https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/mars_2024_nomenclature_tableau_detaille_complete.pdf\" target=\"_blank\" rel=\"noopener\">DRIEAT, mars 2024</a>)."
+    },
+    {
+     "type": "p",
+     "texte": "<strong>Pour rejeter.</strong> L'autorisation d'une usine classée peut fixer des limites de rejet différentes selon le débit de la rivière (<a href=\"https://aida.ineris.fr/reglementation/arrete-020298-relatif-prelevements-a-consommation-deau-ainsi-quaux-emissions-toute\" target=\"_blank\" rel=\"noopener\">arrêté du 2 février 1998</a>)."
+    },
+    {
+     "type": "p",
+     "texte": "La donnée à consulter : HydroPortail pour les débits, Onde pour les petits cours d'eau (<a href=\"https://www.eaufrance.fr/le-niveau-deau-et-le-debit-des-rivieres\" target=\"_blank\" rel=\"noopener\">Eaufrance</a>)."
+    }
+   ],
+   "droite": [
+    {
+     "type": "h2",
+     "texte": "Ce que cela change pour un prêteur"
+    },
+    {
+     "type": "liste",
+     "items": [
+      "<strong>Un étiage marqué n'est pas un accident rare.</strong> Le débit de référence revient en moyenne 1 année sur 5 : un prêt long peut en croiser plusieurs.",
+      "<strong>La moyenne annuelle rassure à tort.</strong> Une rivière peut être abondante sur l'année et très basse en août.",
+      "<strong>Trois questions à poser.</strong> D'où vient l'eau du site ? Quelle part du débit d'étiage pompe-t-il ? Peut-il stocker son eau ou ses rejets ?"
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "La réponse dépend du cours d'eau, donc de l'adresse : c'est le principe de notre <a href=\"/methodologie.html\">méthodologie</a>."
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Quand a lieu l'étiage d'une rivière ?",
+   "r": "Généralement en été ou au début de l'automne, quand il fait plus chaud et qu'il pleut moins. Un hiver peu pluvieux peut l'aggraver (<a href=\"https://www.eaufrance.fr/le-niveau-deau-et-le-debit-des-rivieres\" target=\"_blank\" rel=\"noopener\">Eaufrance</a>)."
+  },
+  {
+   "q": "Quelle différence entre étiage et sécheresse ?",
+   "r": "La sécheresse est un manque d'eau. L'étiage est le débit bas de la rivière. Il peut être une conséquence de la sécheresse, et les prélèvements peuvent l'accentuer (<a href=\"https://www.eaufrance.fr/le-niveau-deau-et-le-debit-des-rivieres\" target=\"_blank\" rel=\"noopener\">Eaufrance</a>)."
+  },
+  {
+   "q": "Qu'est-ce que le QMNA5 ?",
+   "r": "Le QMNA est le débit mensuel le plus faible d'une année civile. Le QMNA5 est la valeur qui ne se produit qu'1 année sur 5 (<a href=\"https://aida.ineris.fr/reglementation/arrete-020298-relatif-prelevements-a-consommation-deau-ainsi-quaux-emissions-toute\" target=\"_blank\" rel=\"noopener\">arrêté du 2 février 1998</a>). Il sert de référence à la police de l'eau (<a href=\"https://www.eaufrance.fr/glossaire/debit-detiage\" target=\"_blank\" rel=\"noopener\">Eaufrance</a>)."
+  },
+  {
+   "q": "Une nappe a-t-elle aussi un étiage ?",
+   "r": "Oui. Dans le sens courant, le mot désigne la période de plus basses eaux des rivières et des nappes souterraines (<a href=\"https://www.eaufrance.fr/glossaire/etiage\" target=\"_blank\" rel=\"noopener\">Eaufrance</a>)."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Eaufrance, glossaire, « Étiage »",
+   "url": "https://www.eaufrance.fr/glossaire/etiage"
+  },
+  {
+   "nom": "Eaufrance, glossaire, « Débit d'étiage »",
+   "url": "https://www.eaufrance.fr/glossaire/debit-detiage"
+  },
+  {
+   "nom": "Eaufrance, « Le niveau d'eau et le débit des rivières »",
+   "url": "https://www.eaufrance.fr/le-niveau-deau-et-le-debit-des-rivieres"
+  },
+  {
+   "nom": "Office français de la biodiversité (OFB), « Observation des écoulements des cours d'eau en été », bulletin n° 14, données 2025, avril 2026",
+   "url": "https://www.eaufrance.fr/sites/default/files/documents/onde_2025_0.pdf"
+  },
+  {
+   "nom": "DRIEAT Île-de-France, nomenclature « eau », tableau détaillé, mars 2024",
+   "url": "https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/mars_2024_nomenclature_tableau_detaille_complete.pdf"
+  },
+  {
+   "nom": "Ineris, AIDA, arrêté du 2 février 1998 relatif aux prélèvements, à la consommation d'eau et aux émissions des installations classées soumises à autorisation",
+   "url": "https://aida.ineris.fr/reglementation/arrete-020298-relatif-prelevements-a-consommation-deau-ainsi-quaux-emissions-toute"
+  }
+ ],
+ "voir_aussi": [
+  "/methodologie.html",
+  "/glossaire.html",
+  "/faq.html"
+ ],
+ "faits": [
+  {
+   "url": "https://www.eaufrance.fr/glossaire/etiage",
+   "citation": "une période limitée dans l'année où les débits passent en dessous d'une valeur seuil, propre à chaque cours d'eau et calculée statistiquement"
+  },
+  {
+   "url": "https://www.eaufrance.fr/glossaire/etiage",
+   "citation": "Période de plus basses eaux des cours d'eau et des nappes souterraines (généralement l'été pour les régimes pluviaux)"
+  },
+  {
+   "url": "https://www.eaufrance.fr/glossaire/debit-detiage",
+   "citation": "est un débit mensuel qui se produit en moyenne une fois tous les cinq ans"
+  },
+  {
+   "url": "https://www.eaufrance.fr/glossaire/debit-detiage",
+   "citation": "constitue le débit d'étiage de référence pour l'application de la police de l'eau"
+  },
+  {
+   "url": "https://www.eaufrance.fr/le-niveau-deau-et-le-debit-des-rivieres",
+   "citation": "L’étiage est généralement provoqué par une augmentation des températures et une diminution des précipitations, en été ou au début de l’automne."
+  },
+  {
+   "url": "https://www.eaufrance.fr/le-niveau-deau-et-le-debit-des-rivieres",
+   "citation": "comme un hiver déficitaire en pluie par exemple"
+  },
+  {
+   "url": "https://www.eaufrance.fr/le-niveau-deau-et-le-debit-des-rivieres",
+   "citation": "Les étiages sont une des conséquences des épisodes de sécheresse"
+  },
+  {
+   "url": "https://www.eaufrance.fr/le-niveau-deau-et-le-debit-des-rivieres",
+   "citation": "Ils peuvent être accentués par les prélèvements d’eau dans les cours d’eau et les nappes souterraines"
+  },
+  {
+   "url": "https://www.eaufrance.fr/le-niveau-deau-et-le-debit-des-rivieres",
+   "citation": "Les données d’hydrométrie des cours d’eau sont accessibles sur le site"
+  },
+  {
+   "url": "https://www.eaufrance.fr/sites/default/files/documents/onde_2025_0.pdf",
+   "citation": "parfois jusqu’à l’assèchement complet (dit « assec »)",
+   "page": 1
+  },
+  {
+   "url": "https://www.eaufrance.fr/sites/default/files/documents/onde_2025_0.pdf",
+   "citation": "La période la plus critique est celle de fin août avec 26% des observations en assec et 9% en rupture d’écoulement.",
+   "page": 3
+  },
+  {
+   "url": "https://www.eaufrance.fr/sites/default/files/documents/onde_2025_0.pdf",
+   "citation": "sont principalement positionnées sur les têtes de bassin versant des cours d’eau",
+   "page": 3
+  },
+  {
+   "url": "https://www.eaufrance.fr/sites/default/files/documents/onde_2025_0.pdf",
+   "citation": "fin septembre avec 13% des observations en assec ou en rupture d’écoulement",
+   "page": 5
+  },
+  {
+   "url": "https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/mars_2024_nomenclature_tableau_detaille_complete.pdf",
+   "citation": "Le débit de référence du cours d'eau s'entend comme le débit moyen mensuel sec de récurrence cinq ans",
+   "page": 1
+  },
+  {
+   "url": "https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/mars_2024_nomenclature_tableau_detaille_complete.pdf",
+   "citation": "ou à 5 % du débit du cours d’eau",
+   "page": 2
+  },
+  {
+   "url": "https://aida.ineris.fr/reglementation/arrete-020298-relatif-prelevements-a-consommation-deau-ainsi-quaux-emissions-toute",
+   "citation": "le débit (Q) mensuel (M) minimal (N) de chaque année civile (A). Il s’agit du débit d’étiage d’un cours d’eau."
+  },
+  {
+   "url": "https://aida.ineris.fr/reglementation/arrete-020298-relatif-prelevements-a-consommation-deau-ainsi-quaux-emissions-toute",
+   "citation": "la valeur du QMNA telle qu’elle ne se produit qu’une année sur cinq"
+  },
+  {
+   "url": "https://aida.ineris.fr/reglementation/arrete-020298-relatif-prelevements-a-consommation-deau-ainsi-quaux-emissions-toute",
+   "citation": "plusieurs niveaux de valeurs limites selon le débit du cours d’eau"
+  },
+  {
+   "url": "https://aida.ineris.fr/reglementation/arrete-020298-relatif-prelevements-a-consommation-deau-ainsi-quaux-emissions-toute",
+   "citation": "prenne en compte les étiages de fréquence au moins quinquennale"
+  }
+ ]
+}
