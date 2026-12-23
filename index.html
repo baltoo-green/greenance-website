@@ -121,6 +121,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 .more:hover{color:#5A9E6F;}
 
 #top{position:relative;}
+.pic,.view,.scene img{-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;}
 #river{position:absolute;left:0;top:0;width:100%;pointer-events:none;overflow:visible;}
 #river path{stroke:#5A9E6F;stroke-width:2.5;stroke-linecap:round;}
 #riverdot{position:absolute;left:-7px;top:-7px;width:14px;height:14px;border-radius:50%;background:#3DDC84;opacity:0;pointer-events:none;}
@@ -176,7 +177,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 /* The render keeps its ratio so that --x/--y always point at the same spot. */
 .map{position:absolute;inset:0;overflow:hidden;}
 .shot{position:absolute;top:0;right:-4%;height:100%;aspect-ratio:1800/1140;}
-.pic{--b:86%;width:100%;height:100%;overflow:hidden;-webkit-mask-image:linear-gradient(transparent,#000 20%,#000 var(--b),transparent),linear-gradient(90deg,transparent 2%,rgba(0,0,0,.06) 9%,rgba(0,0,0,.25) 15%,rgba(0,0,0,.72) 25%,#000 34%,#000 88%,transparent);mask-image:linear-gradient(transparent,#000 20%,#000 var(--b),transparent),linear-gradient(90deg,transparent 2%,rgba(0,0,0,.06) 9%,rgba(0,0,0,.25) 15%,rgba(0,0,0,.72) 25%,#000 34%,#000 88%,transparent);-webkit-mask-composite:source-in;mask-composite:intersect;}
+.pic{--b:86%;width:100%;height:100%;overflow:hidden;-webkit-mask-image:linear-gradient(transparent,#000 20%,#000 var(--b),transparent 99.5%),linear-gradient(90deg,transparent 2%,rgba(0,0,0,.06) 9%,rgba(0,0,0,.25) 15%,rgba(0,0,0,.72) 25%,#000 34%,#000 88%,transparent);mask-image:linear-gradient(transparent,#000 20%,#000 var(--b),transparent 99.5%),linear-gradient(90deg,transparent 2%,rgba(0,0,0,.06) 9%,rgba(0,0,0,.25) 15%,rgba(0,0,0,.72) 25%,#000 34%,#000 88%,transparent);-webkit-mask-composite:source-in;mask-composite:intersect;}
 .panel.high .pic{--b:96%;}
 .pic img{width:100%;height:100%;object-fit:cover;transform-origin:var(--x) var(--y);transition:transform 1.2s ease;}
 .on .pic img{transform:scale(1.07);transition:transform 7s cubic-bezier(.2,.6,.3,1);}
@@ -226,7 +227,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 .panel{display:block;height:auto;}
 .map{position:relative;inset:auto;height:62vw;}
 .shot{top:auto;bottom:0;right:-3%;width:106%;height:auto;}
-.pic{-webkit-mask-image:linear-gradient(transparent,#000 24%,#000 var(--b),transparent);mask-image:linear-gradient(transparent,#000 24%,#000 var(--b),transparent);-webkit-mask-composite:source-over;mask-composite:add;}
+.pic{-webkit-mask-image:linear-gradient(transparent,#000 24%,#000 var(--b),transparent 99.5%);mask-image:linear-gradient(transparent,#000 24%,#000 var(--b),transparent 99.5%);-webkit-mask-composite:source-over;mask-composite:add;}
 .sheet{padding-top:10px;}
 .sheet>*{max-width:600px;}
 }
