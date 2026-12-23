@@ -134,10 +134,20 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 .view img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 18%;}
 #dry{opacity:0;}
 .when{position:absolute;left:max(28px,calc((100% - 1240px)/2));bottom:23%;z-index:1;color:#fff;font-size:15px;line-height:1.5;text-shadow:0 1px 10px rgba(0,0,0,.6);}
+.when{margin:0;}
 .when strong{display:grid;font:800 clamp(24px,2.6vw,36px)/1.15 'Plus Jakarta Sans',sans-serif;letter-spacing:-0.03em;}
 .when strong span{grid-area:1/1;transition:opacity .35s ease;}
 #d22{opacity:0;}
 .flow{max-width:1296px;margin:0 auto;padding:clamp(40px,6vw,90px) 28px clamp(90px,11vw,170px);}
+.scene{position:relative;z-index:1;width:100vw;height:clamp(420px,62vh,680px);margin:clamp(30px,5vw,70px) 0 0 calc(50% - 50vw);}
+.scene img{width:100%;height:100%;object-fit:cover;-webkit-mask-image:linear-gradient(transparent,#000 26%,#000 78%,transparent);mask-image:linear-gradient(transparent,#000 26%,#000 78%,transparent);}
+.scene .when{bottom:27%;}
+.after{margin-top:clamp(20px,3vw,44px);}
+/* The last image runs into the dark footer. */
+.scene.last{margin-bottom:calc(-1px - clamp(90px,11vw,170px));height:clamp(460px,72vh,760px);}
+.scene.last img{object-position:60% 18%;-webkit-mask-image:linear-gradient(transparent,#000 30%);mask-image:linear-gradient(transparent,#000 30%);}
+.scene.last::after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(transparent,#121512);}
+.scene.last .when{bottom:24%;z-index:2;}
 .say{position:relative;max-width:660px;}
 .say.right{margin-left:auto;}
 .say+.say{margin-top:clamp(110px,14vw,210px);}
@@ -188,6 +198,8 @@ body{font-size:16px;}
 .ctas{margin-top:18px;}
 .pin{min-height:600px;}
 .view{margin-top:-14px;}
+.scene{height:400px;}
+.scene.last{height:470px;}
 .view img{object-position:66% 18%;}
 .when{left:20px;bottom:21%;font-size:14px;}
 .flow{padding-left:20px;padding-right:20px;}
@@ -257,6 +269,13 @@ body{font-size:16px;}
       <i data-a="105"></i>
       <h2 data-i18n="s1">Une usine ne se déplace pas quand l’eau se retire.</h2>
       <p data-i18n="s2">Ce qui entoure les sites de vos emprunteurs pèse sur leur activité, puis sur leur capacité à rembourser. Leur bilan ne le montre pas. Leur secteur ne le dit qu’en partie.</p>
+      <i data-a="112" class="end"></i>
+    </section>
+
+    <figure class="scene "><img src="assets/pontivy-2026.webp" srcset="assets/pontivy-2026-825.webp 825w, assets/pontivy-2026.webp 1650w" sizes="100vw" width="1650" height="1080" loading="lazy" alt="Pontivy et la vallée du Blavet vus par satellite le 24 juin 2026"><figcaption class="when"><strong data-i18n="im3">24 juin 2026</strong><span data-i18n="im3c">Pontivy, Morbihan. Données Copernicus Sentinel modifiées, 2026.</span></figcaption></figure>
+
+    <section class="say after">
+      <i data-a="112"></i>
       <p><span data-i18n="s3">À Pontivy, en juin 2026, sept usines ont été privées d’eau en pleine canicule pour préserver celle des habitants et de l’hôpital. Environ 1 500 salariés se sont retrouvés au chômage technique.</span> <a href="https://www.processalimentaire.com/vie-des-iaa/restrictions-d-eau-plusieurs-sites-industriels-a-l-arret-dans-le-bassin-de-pontivy" target="_blank" rel="noopener"><span data-i18n="s3l">Lire l’article de Process Alimentaire</span></a></p>
       <i data-a="118" class="end"></i>
     </section>
@@ -303,6 +322,8 @@ body{font-size:16px;}
       </div>
       <div id="calendly-slot"></div>
     </section>
+
+    <figure class="scene last"><img src="assets/serre-poncon-2026.webp" srcset="assets/serre-poncon-2026-825.webp 825w, assets/serre-poncon-2026.webp 1650w" sizes="100vw" width="1650" height="1080" loading="lazy" alt="Le lac de Serre-Ponçon vu par satellite le 12 juillet 2026, de nouveau plein"><figcaption class="when"><strong data-i18n="im4">12 juillet 2026</strong><span data-i18n="im4c">Serre-Ponçon, l’eau est revenue. Données Copernicus Sentinel modifiées, 2026.</span></figcaption></figure>
   </div>
 
   <!-- FOOTER -->
@@ -395,6 +416,10 @@ class Component extends DCLogic {
       im2:"12 août 2022",
       howShot:"Un portefeuille entier dans la plateforme. Vos analyses sont hébergées en France.",
       imCap:"Lac de Serre-Ponçon, Hautes-Alpes. Données Copernicus Sentinel modifiées, 2021 et 2022.",
+      im3:"24 juin 2026",
+      im3c:"Pontivy, Morbihan. Données Copernicus Sentinel modifiées, 2026.",
+      im4:"12 juillet 2026",
+      im4c:"Serre-Ponçon, l’eau est revenue. Données Copernicus Sentinel modifiées, 2026.",
       s1:"Une usine ne se déplace pas quand l’eau se retire.",
       s2:"Ce qui entoure les sites de vos emprunteurs pèse sur leur activité, puis sur leur capacité à rembourser. Leur bilan ne le montre pas. Leur secteur ne le dit qu’en partie.",
       s3:"À Pontivy, en juin 2026, sept usines ont été privées d’eau en pleine canicule pour préserver celle des habitants et de l’hôpital. Environ 1 500 salariés se sont retrouvés au chômage technique.",
@@ -468,6 +493,10 @@ class Component extends DCLogic {
       im2:"12 August 2022",
       howShot:"An entire portfolio in the platform. Your analyses are hosted in France.",
       imCap:"Lake Serre-Ponçon, French Alps. Modified Copernicus Sentinel data, 2021 and 2022.",
+      im3:"24 June 2026",
+      im3c:"Pontivy, Brittany. Modified Copernicus Sentinel data, 2026.",
+      im4:"12 July 2026",
+      im4c:"Serre-Ponçon, the water is back. Modified Copernicus Sentinel data, 2026.",
       s1:"A plant cannot move when the water recedes.",
       s2:"What surrounds your borrowers’ sites weighs on their business, then on their ability to repay. Their balance sheet does not show it. Their sector tells only part of the story.",
       s3:"In Pontivy, in June 2026, seven plants lost their water supply in the middle of a heatwave, to preserve it for residents and the hospital. Around 1,500 employees were placed on temporary layoff.",

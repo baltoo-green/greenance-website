@@ -67,7 +67,9 @@ belongs to the site and must be re-applied on top of it:
   export. Every text exists twice in `T` (fr, en); the French one is also in the
   markup. `assets/serre-poncon-*.webp`
   are Sentinel-2 crops (scenes S2B_31TGK_20210723 and S2A_31TGK_20220812, same
-  frame, same colour treatment): keep the "Données Copernicus Sentinel modifiées"
+  frame, same colour treatment), like the two lazy-loaded `.scene`
+  images, `pontivy-2026` (S2C_30UVU_20260624) and `serre-poncon-2026`
+  (S2C_31TGK_20260712): keep the "Données Copernicus Sentinel modifiées"
   credit under them. The page is one
   continuous flow, without bands or cards: the lake stays pinned while the 2022
   image fades in on scroll, then a line (`#river`, above 1000px wide) runs through
