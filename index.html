@@ -122,7 +122,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 
 #top{position:relative;}
 /* At fractional sizes the last pixel row escapes the mask and draws a hairline: cut it off. */
-.pic,.view,.scene img{clip-path:inset(2px);}
+.pic,.view,.scene img{clip-path:inset(2px 0);}
 #river{position:absolute;left:0;top:0;width:100%;pointer-events:none;overflow:visible;}
 #river path{stroke:#5A9E6F;stroke-width:2.5;stroke-linecap:round;}
 #riverdot{position:absolute;left:-7px;top:-7px;width:14px;height:14px;border-radius:50%;background:#3DDC84;opacity:0;pointer-events:none;}
