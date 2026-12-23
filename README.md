@@ -75,8 +75,9 @@ belongs to the site and must be re-applied on top of it:
   image fades in on scroll, then a line (`#river`, above 1000px wide) runs through
   the `[data-a]` points down to the booking. The sample report is a fictional
   company: a horizontal band (`#band`) of three panels, moved by tabs or swipe. Its
-  maps (`assets/carte-*.webp`) are generated drawings of places that do not exist:
-  keep the "Carte imaginaire" label, and never put a real site there
+  images (`assets/site-*.webp`) are computer-generated and show places that do not
+  exist: keep the "Site fictif, image de synthèse" label, and never use a real site
+  there. `--x`/`--y` place the marker on what the site depends on
 - articles: LinkedIn bylines, clickable sources (`sources` uses innerHTML),
   "Voir aussi" links
 - FAQ: static Q&A cards in `#accordion` (crawlable without JS), FAQPage

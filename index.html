@@ -171,12 +171,25 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 .name[aria-pressed=true]{color:#121512;border-color:var(--c);}
 .band{display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;}
 .band:focus-visible{outline:2px solid #5A9E6F;outline-offset:-2px;}
-.panel{--c:#C46A1B;position:relative;flex:0 0 100%;scroll-snap-align:start;display:flex;align-items:center;min-height:clamp(560px,72vh,700px);}
-.map{position:absolute;inset:0 0 0 30%;}
-.map img{width:100%;height:100%;object-fit:cover;-webkit-mask-image:linear-gradient(transparent,#000 16%,#000 82%,transparent),linear-gradient(90deg,transparent,#000 38%,#000 86%,transparent);mask-image:linear-gradient(transparent,#000 16%,#000 82%,transparent),linear-gradient(90deg,transparent,#000 38%,#000 86%,transparent);-webkit-mask-composite:source-in;mask-composite:intersect;}
-.map span{position:absolute;right:15%;top:19%;font-size:14px;color:#2B3A31;}
+.panel{--c:#C46A1B;position:relative;flex:0 0 100%;scroll-snap-align:start;display:flex;align-items:center;height:clamp(560px,48vw,820px);}
+/* The render keeps its ratio so that --x/--y always point at the same spot. */
+.map{position:absolute;inset:0;overflow:hidden;}
+.shot{position:absolute;top:0;right:-4%;height:100%;aspect-ratio:1800/1140;}
+.pic{--b:86%;width:100%;height:100%;overflow:hidden;-webkit-mask-image:linear-gradient(transparent,#000 20%,#000 var(--b),transparent),linear-gradient(90deg,transparent 2%,rgba(0,0,0,.06) 9%,rgba(0,0,0,.25) 15%,rgba(0,0,0,.72) 25%,#000 34%,#000 88%,transparent);mask-image:linear-gradient(transparent,#000 20%,#000 var(--b),transparent),linear-gradient(90deg,transparent 2%,rgba(0,0,0,.06) 9%,rgba(0,0,0,.25) 15%,rgba(0,0,0,.72) 25%,#000 34%,#000 88%,transparent);-webkit-mask-composite:source-in;mask-composite:intersect;}
+.panel.high .pic{--b:96%;}
+.pic img{width:100%;height:100%;object-fit:cover;transform-origin:var(--x) var(--y);transition:transform 1.2s ease;}
+.on .pic img{transform:scale(1.07);transition:transform 7s cubic-bezier(.2,.6,.3,1);}
+.call{position:absolute;left:var(--x);top:var(--y);margin:0;}
+.call::before,.call::after{content:"";position:absolute;left:-8px;top:-8px;width:16px;height:16px;border-radius:50%;background:var(--c);box-shadow:0 0 0 3px #fff;}
+.call::after{background:none;box-shadow:0 0 0 2px var(--c);opacity:0;}
+.on .call::after{animation:ring 2.8s ease-out 1.2s infinite;}
+@keyframes ring{0%{transform:scale(1);opacity:.9;}80%,100%{transform:scale(3.4);opacity:0;}}
+.call span{position:absolute;left:22px;bottom:12px;width:max-content;max-width:250px;color:#fff;font-size:16px;font-weight:600;line-height:1.35;text-shadow:0 0 3px rgba(0,0,0,.75),0 1px 14px rgba(0,0,0,.85);opacity:0;transform:translateY(8px);transition:opacity .5s ease,transform .5s ease;}
+.high .call span{left:auto;right:22px;text-align:right;}
+.low .call span{bottom:auto;top:8px;}
+.on .call span{opacity:1;transform:none;transition-delay:.9s;}
 .sheet{position:relative;width:100%;max-width:1296px;margin:0 auto;padding:40px 28px;}
-.sheet>*{max-width:470px;}
+.sheet>*{max-width:430px;}
 .sheet h3{font:800 clamp(28px,2.7vw,38px)/1.15 'Plus Jakarta Sans',sans-serif;letter-spacing:-0.03em;}
 .sheet p{font-size:18px;line-height:1.6;color:#3C4841;margin-top:14px;}
 .sheet p.level{font:800 22px/1.3 'Plus Jakarta Sans',sans-serif;color:var(--c);margin-top:6px;}
@@ -206,12 +219,14 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 @media(min-width:1121px){.nav-burger{display:none;}}
 /* No free margin beside the text: the line would run through it. */
 @media(max-width:1000px){#river,#riverdot{display:none;}.say.right{margin-left:0;}.say{max-width:640px;}}
-@media(max-width:1240px){.map{left:42%;}}
-@media(max-width:900px){
-.panel{display:block;min-height:0;}
-.map{position:relative;inset:auto;height:340px;}
-.map img{-webkit-mask-image:linear-gradient(transparent,#000 14%,#000 72%,transparent),linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(transparent,#000 14%,#000 72%,transparent),linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);}
-.sheet{padding-top:0;}
+/* The sky is empty: the band slides up under the tabs so that the aquifer fits on screen. */
+@media(min-width:1181px){.head{position:relative;z-index:1;}.band{margin-top:-56px;}.sheet{padding-top:92px;padding-bottom:20px;}}
+@media(max-width:1180px){
+.panel{display:block;height:auto;}
+.map{position:relative;inset:auto;height:62vw;}
+.shot{top:auto;bottom:0;right:-3%;width:106%;height:auto;}
+.pic{-webkit-mask-image:linear-gradient(transparent,#000 24%,#000 var(--b),transparent);mask-image:linear-gradient(transparent,#000 24%,#000 var(--b),transparent);-webkit-mask-composite:source-over;mask-composite:add;}
+.sheet{padding-top:10px;}
 .sheet>*{max-width:600px;}
 }
 @media(max-width:560px){
@@ -224,8 +239,10 @@ body{font-size:16px;}
 .scene{height:400px;}
 .head,.note{padding:0 20px;}
 .names{margin:0 -20px;padding:0 20px;}
-.panel{flex-basis:90%;min-height:0;display:block;}
-.map{position:relative;inset:auto;height:250px;}
+.panel{flex-basis:90%;}
+.map{height:290px;}
+.shot{width:auto;height:100%;right:auto;left:50%;transform:translateX(-60%);}
+.call span{font-size:14px;max-width:130px;left:16px;}
 .sheet{padding:0 20px 26px;}
 .sheet p{font-size:17px;}
 .scene.last{height:470px;}
@@ -235,7 +252,7 @@ body{font-size:16px;}
 .row{grid-template-columns:98px minmax(0,1fr) 28px;}
 #plateforme{margin-left:-12px;margin-right:-12px;}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;}*{transition:none !important;}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;}*,*::before,*::after{transition:none !important;animation:none !important;}}
 </style>
 </helmet>
 
@@ -322,7 +339,7 @@ body{font-size:16px;}
       <div class="head"><h2 data-i18n="u1" id="rapport-t">Un exemple avec Norvel, une entreprise fictive</h2><div class="tabs"><div class="names"><button type="button" class="name mid" data-site="1" aria-pressed="true" aria-controls="site1" data-i18n="r1name">Aciérie de Lévrac</button><button type="button" class="name low" data-site="2" aria-pressed="false" aria-controls="site2" data-i18n="r2name">Entrepôt de Mornelle</button><button type="button" class="name high" data-site="3" aria-pressed="false" aria-controls="site3" data-i18n="r3name">Laminoir de Castelvert</button></div></div></div>
       <div class="band" id="band" tabindex="0" role="group" aria-labelledby="rapport-t">
         <article class="panel mid" id="site1">
-          <div class="map"><img src="assets/carte-levrac-750.webp" srcset="assets/carte-levrac-750.webp 750w, assets/carte-levrac.webp 1500w" sizes="(min-width: 901px) 70vw, 100vw" width="1500" height="950" loading="lazy" alt="Carte imaginaire : une rivière étroite entre deux berges à sec"><span data-i18n="mapCap">Carte imaginaire</span></div>
+          <div class="map"><div class="shot" style="--x:67.5%;--y:66%"><div class="pic"><img src="assets/site-levrac-900.webp" srcset="assets/site-levrac-900.webp 900w, assets/site-levrac.webp 1800w" sizes="(min-width: 1181px) 80vw, 130vw" width="1800" height="1140" loading="lazy" alt="Image de synthèse : une aciérie qui pompe son eau dans une rivière très basse"></div><p class="call"><span data-i18n="c1">La prise d’eau, dans une rivière basse</span></p></div></div>
           <div class="sheet">
             <h3 data-i18n="r1name">Aciérie de Lévrac</h3>
             <p data-i18n="sMid" class="level">À surveiller</p>
@@ -332,7 +349,7 @@ body{font-size:16px;}
             <p><b data-i18n="uPlan">À envisager :</b> <span data-i18n="r1plan">Plan de continuité en cas de restriction.</span></p>
           </div>
         </article><article class="panel low" id="site2">
-          <div class="map"><img src="assets/carte-mornelle-750.webp" srcset="assets/carte-mornelle-750.webp 750w, assets/carte-mornelle.webp 1500w" sizes="(min-width: 901px) 70vw, 100vw" width="1500" height="950" loading="lazy" alt="Carte imaginaire : une vallée verte et une rivière bien remplie"><span data-i18n="mapCap">Carte imaginaire</span></div>
+          <div class="map"><div class="shot" style="--x:50%;--y:75%"><div class="pic"><img src="assets/site-mornelle-900.webp" srcset="assets/site-mornelle-900.webp 900w, assets/site-mornelle.webp 1800w" sizes="(min-width: 1181px) 80vw, 130vw" width="1800" height="1140" loading="lazy" alt="Image de synthèse : un entrepôt entouré de prairies, de haies et d’une rivière bien remplie"></div><p class="call"><span data-i18n="c2">Autour du site, un milieu en bon état</span></p></div></div>
           <div class="sheet">
             <h3 data-i18n="r2name">Entrepôt de Mornelle</h3>
             <p data-i18n="sLow" class="level">Faible</p>
@@ -342,7 +359,7 @@ body{font-size:16px;}
             <p><b data-i18n="uPlan">À envisager :</b> <span data-i18n="r2plan">Aucun plan particulier. À revoir à la prochaine revue annuelle.</span></p>
           </div>
         </article><article class="panel high" id="site3">
-          <div class="map"><img src="assets/carte-castelvert-750.webp" srcset="assets/carte-castelvert-750.webp 750w, assets/carte-castelvert.webp 1500w" sizes="(min-width: 901px) 70vw, 100vw" width="1500" height="950" loading="lazy" alt="Carte imaginaire : des collines sèches, sans cours d’eau"><span data-i18n="mapCap">Carte imaginaire</span></div>
+          <div class="map"><div class="shot" style="--x:70.1%;--y:92%"><div class="pic"><img src="assets/site-castelvert-900.webp" srcset="assets/site-castelvert-900.webp 900w, assets/site-castelvert.webp 1800w" sizes="(min-width: 1181px) 80vw, 130vw" width="1800" height="1140" loading="lazy" alt="Image de synthèse : un laminoir dans des collines sèches, relié par un forage à une nappe très basse"></div><p class="call"><span data-i18n="c3">La nappe, seule source d’eau déclarée</span></p></div></div>
           <div class="sheet">
             <h3 data-i18n="r3name">Laminoir de Castelvert</h3>
             <p data-i18n="sHigh" class="level">Critique</p>
@@ -353,7 +370,7 @@ body{font-size:16px;}
           </div>
         </article>
       </div>
-      <p data-i18n="uNote" class="small note">Score de vulnérabilité de 0 à 100. Le pilier le plus critique fixe le niveau.</p>
+      <p class="small note"><span data-i18n="uNote">Score de vulnérabilité de 0 à 100. Le pilier le plus critique fixe le niveau.</span> <span data-i18n="mapCap">Site fictif, image de synthèse</span>.</p>
       <i data-a="80" class="end"></i>
     </section>
 
@@ -486,7 +503,10 @@ class Component extends DCLogic {
       u0:"Prenons Norvel, une entreprise fictive. Trois sites, trois réponses :",
       uAsk:"À demander à l’emprunteur :",
       uPlan:"À envisager :",
-      mapCap:"Carte imaginaire",
+      mapCap:"Site fictif, image de synthèse",
+      c1:"La prise d’eau, dans une rivière basse",
+      c2:"Autour du site, un milieu en bon état",
+      c3:"La nappe, seule source d’eau déclarée",
       u1:"Un exemple avec Norvel, une entreprise fictive",
       uNote:"Score de vulnérabilité de 0 à 100. Le pilier le plus critique fixe le niveau.",
       v1:"Un score que vous pouvez défendre.",
@@ -565,7 +585,10 @@ class Component extends DCLogic {
       u0:"Take Norvel, a fictional company. Three sites, three answers:",
       uAsk:"To ask the borrower:",
       uPlan:"To consider:",
-      mapCap:"Imaginary map",
+      mapCap:"Fictional site, computer-generated image",
+      c1:"The water intake, in a low river",
+      c2:"Around the site, a healthy environment",
+      c3:"The aquifer, the only declared water source",
       u1:"An example with Norvel, a fictional company",
       uNote:"Vulnerability score from 0 to 100. The most critical pillar sets the level.",
       v1:"A score you can defend.",
@@ -631,10 +654,15 @@ class Component extends DCLogic {
     const band = document.getElementById('band'), tabs = [...document.querySelectorAll('[data-site]')];
     const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     let shown = 0;
+    /* .on starts the slow zoom towards what the site depends on, then its label. */
+    const play = () => [...band.children].forEach((p, i) => p.classList.toggle('on', i === shown));
+    this.seen = new IntersectionObserver((e) => { if (e.some(x => x.isIntersecting)) { play(); this.seen.disconnect(); this.seen = null; } }, { threshold: 0.45 });
+    this.seen.observe(band);
     const mark = (n) => {
       if (n === shown) return;
       shown = n;
       tabs.forEach((b, i) => b.setAttribute('aria-pressed', String(i === n)));
+      if (!this.seen) play();
       const row = tabs[n].parentElement;
       row.scrollTo({ left: tabs[n].offsetLeft - row.offsetLeft - 20, behavior: calm ? 'auto' : 'smooth' });
     };
@@ -699,7 +727,7 @@ class Component extends DCLogic {
   }
 
 
-  componentWillUnmount() { window.removeEventListener('scroll', this.onScroll); this.sizes && this.sizes.disconnect(); }
+  componentWillUnmount() { window.removeEventListener('scroll', this.onScroll); this.sizes && this.sizes.disconnect(); this.seen && this.seen.disconnect(); }
 
   renderVals() { return {}; }
 }
