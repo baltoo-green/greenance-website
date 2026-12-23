@@ -164,14 +164,15 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 .tabs{position:relative;margin-top:26px;}
 .names{display:flex;gap:clamp(22px,3vw,44px);overflow-x:auto;scrollbar-width:none;}
 .names::-webkit-scrollbar,.band::-webkit-scrollbar{display:none;}
-.name{--c:#C46A1B;flex:none;background:none;border:0;border-bottom:3px solid transparent;padding:10px 0;cursor:pointer;font:700 clamp(18px,1.5vw,21px)/1.3 'Plus Jakarta Sans',sans-serif;letter-spacing:-0.02em;color:#59645D;transition:color .25s ease,border-color .25s ease;}
-.name.low,.panel.low{--c:#41805A;}
-.name.high,.panel.high{--c:#C9412C;}
+/* --d is the colour of the platform's legend, --c a darker shade for text. */
+.name{--c:#86680F;--d:#E4B859;flex:none;background:none;border:0;border-bottom:3px solid transparent;padding:10px 0;cursor:pointer;font:700 clamp(18px,1.5vw,21px)/1.3 'Plus Jakarta Sans',sans-serif;letter-spacing:-0.02em;color:#59645D;transition:color .25s ease,border-color .25s ease;}
+.name.low,.panel.low{--c:#41805A;--d:#90D5A9;}
+.name.high,.panel.high{--c:#B4540F;--d:#F79A47;}
 .name:hover{color:#121512;}
-.name[aria-pressed=true]{color:#121512;border-color:var(--c);}
+.name[aria-pressed=true]{color:#121512;border-color:var(--d);}
 .band{display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;}
 .band:focus-visible{outline:2px solid #5A9E6F;outline-offset:-2px;}
-.panel{--c:#C46A1B;position:relative;flex:0 0 100%;scroll-snap-align:start;display:flex;align-items:center;height:clamp(560px,48vw,820px);}
+.panel{--c:#86680F;--d:#E4B859;position:relative;flex:0 0 100%;scroll-snap-align:start;display:flex;align-items:center;height:clamp(560px,48vw,820px);}
 /* The render keeps its ratio so that --x/--y always point at the same spot. */
 .map{position:absolute;inset:0;overflow:hidden;}
 .shot{position:absolute;top:0;right:-4%;height:100%;aspect-ratio:1800/1140;}
@@ -180,8 +181,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 .pic img{width:100%;height:100%;object-fit:cover;transform-origin:var(--x) var(--y);transition:transform 1.2s ease;}
 .on .pic img{transform:scale(1.07);transition:transform 7s cubic-bezier(.2,.6,.3,1);}
 .call{position:absolute;left:var(--x);top:var(--y);margin:0;}
-.call::before,.call::after{content:"";position:absolute;left:-8px;top:-8px;width:16px;height:16px;border-radius:50%;background:var(--c);box-shadow:0 0 0 3px #fff;}
-.call::after{background:none;box-shadow:0 0 0 2px var(--c);opacity:0;}
+.call::before,.call::after{content:"";position:absolute;left:-8px;top:-8px;width:16px;height:16px;border-radius:50%;background:var(--d);box-shadow:0 0 0 3px #fff;}
+.call::after{background:none;box-shadow:0 0 0 2px var(--d);opacity:0;}
 .on .call::after{animation:ring 2.8s ease-out 1.2s infinite;}
 @keyframes ring{0%{transform:scale(1);opacity:.9;}80%,100%{transform:scale(3.4);opacity:0;}}
 .call span{position:absolute;left:22px;bottom:12px;width:max-content;max-width:250px;color:#fff;font-size:16px;font-weight:600;line-height:1.35;text-shadow:0 0 3px rgba(0,0,0,.75),0 1px 14px rgba(0,0,0,.85);opacity:0;transform:translateY(8px);transition:opacity .5s ease,transform .5s ease;}
@@ -202,7 +203,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 .row.top,.row.top b{color:#121512;font-weight:700;}
 .track{height:4px;}
 .fill{height:100%;border-radius:4px;background:#A3B3A8;}
-.row.top .fill{background:var(--c);}
+.row.top .fill{background:var(--d);}
 .when{max-width:26em;}
 .when::before{content:"";position:absolute;z-index:-1;inset:-50px -90px -50px -60px;background:radial-gradient(closest-side,rgba(10,24,16,.62),transparent);}
 .say p b{color:#121512;font-weight:600;}
@@ -352,7 +353,7 @@ body{font-size:16px;}
           <div class="map"><div class="shot" style="--x:50%;--y:75%"><div class="pic"><img src="assets/site-mornelle-900.webp" srcset="assets/site-mornelle-900.webp 900w, assets/site-mornelle.webp 1800w" sizes="(min-width: 1181px) 80vw, 130vw" width="1800" height="1140" loading="lazy" alt="Image de synthèse : un entrepôt entouré de prairies, de haies et d’une rivière bien remplie"></div><p class="call"><span data-i18n="c2">Autour du site, un milieu en bon état</span></p></div></div>
           <div class="sheet">
             <h3 data-i18n="r2name">Entrepôt de Mornelle</h3>
-            <p data-i18n="sLow" class="level">Faible</p>
+            <p data-i18n="sLow" class="level">Sans signal prioritaire</p>
             <div class="rows"><div class="row" data-pillar="water"><span data-i18n="water">Eau</span><div class="track"><div class="fill" style="width:14%"></div></div><b>14</b></div><div class="row" data-pillar="soil"><span data-i18n="soil">Sol</span><div class="track"><div class="fill" style="width:18%"></div></div><b>18</b></div><div class="row top" data-pillar="bio"><span data-i18n="bio">Biodiversité</span><div class="track"><div class="fill" style="width:22%"></div></div><b>22</b></div></div>
             <p data-i18n="r2read">L’activité de stockage dépend peu des ressources naturelles, et leur état autour du site est bon.</p>
             <p><b data-i18n="uAsk">À demander à l’emprunteur :</b> <span data-i18n="r2ask">Une extension du bâtiment est-elle prévue ?</span></p>
@@ -362,7 +363,7 @@ body{font-size:16px;}
           <div class="map"><div class="shot" style="--x:70.1%;--y:92%"><div class="pic"><img src="assets/site-castelvert-900.webp" srcset="assets/site-castelvert-900.webp 900w, assets/site-castelvert.webp 1800w" sizes="(min-width: 1181px) 80vw, 130vw" width="1800" height="1140" loading="lazy" alt="Image de synthèse : un laminoir dans des collines sèches, relié par un forage à une nappe très basse"></div><p class="call"><span data-i18n="c3">La nappe, seule source d’eau déclarée</span></p></div></div>
           <div class="sheet">
             <h3 data-i18n="r3name">Laminoir de Castelvert</h3>
-            <p data-i18n="sHigh" class="level">Élevé</p>
+            <p data-i18n="sHigh" class="level">Prioritaire</p>
             <div class="rows"><div class="row top" data-pillar="water"><span data-i18n="water">Eau</span><div class="track"><div class="fill" style="width:86%"></div></div><b>86</b></div><div class="row" data-pillar="soil"><span data-i18n="soil">Sol</span><div class="track"><div class="fill" style="width:41%"></div></div><b>41</b></div><div class="row" data-pillar="bio"><span data-i18n="bio">Biodiversité</span><div class="track"><div class="fill" style="width:52%"></div></div><b>52</b></div></div>
             <p data-i18n="r3read">Le refroidissement repose sur une nappe déjà très sollicitée, sans solution de secours déclarée.</p>
             <p><b data-i18n="uAsk">À demander à l’emprunteur :</b> <span data-i18n="r3ask">Combien de jours le site peut-il produire sans prélever ?</span></p>
@@ -459,9 +460,9 @@ class Component extends DCLogic {
       resAll:"Tous les articles",
       heroCta2:"Voir un exemple de rapport",
       repEx:"Exemple fictif",
-      sLow:"Faible",
+      sLow:"Sans signal prioritaire",
       sMid:"À surveiller",
-      sHigh:"Élevé",
+      sHigh:"Prioritaire",
       water:"Eau",
       soil:"Sol",
       bio:"Biodiversité",
@@ -541,9 +542,9 @@ class Component extends DCLogic {
       resAll:"All articles",
       heroCta2:"See a sample report",
       repEx:"Fictional example",
-      sLow:"Low",
+      sLow:"No priority signal",
       sMid:"To monitor",
-      sHigh:"High",
+      sHigh:"Priority",
       water:"Water",
       soil:"Soil",
       bio:"Biodiversity",
