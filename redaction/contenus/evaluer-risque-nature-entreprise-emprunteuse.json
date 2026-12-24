@@ -1,0 +1,229 @@
+{
+ "sujet": "lot-1/10",
+ "slug": "evaluer-risque-nature-entreprise-emprunteuse",
+ "date": "2026-12-24",
+ "expression": "risque nature entreprise",
+ "rubrique": "Analyse crédit",
+ "title": "Évaluer le risque nature d'une entreprise emprunteuse",
+ "h1": "Évaluer le risque nature d'une entreprise emprunteuse",
+ "description": "Du numéro SIREN à la question au client : 5 étapes pour évaluer le risque nature d'une entreprise emprunteuse, avec un exemple et des sources publiques.",
+ "reponse": "Le risque nature d'une entreprise, c'est ce qu'elle peut perdre si <strong>l'eau, les sols ou le vivant</strong> dont elle a besoin se dégradent. Pour l'évaluer, on part de ses <strong>sites</strong>, pas de son siège. On croise ce dont chaque site a besoin avec l'état du lieu. Puis on interroge le client.",
+ "schema": {
+  "type": "schema",
+  "titre": "Du SIREN à la question au client",
+  "svg": [
+   "<svg viewBox=\"0 0 620 350\" role=\"img\" aria-label=\"Cinq étapes : trouver les sites, lister les besoins, regarder le lieu, vérifier les parades, poser la question au client\" xmlns=\"http://www.w3.org/2000/svg\"><title>Cinq étapes : trouver les sites, lister les besoins, regarder le lieu, vérifier les parades, poser la question au client</title><rect x=\"27\" y=\"35\" width=\"2\" height=\"280\" fill=\"#CFDDD3\"/><rect x=\"66\" y=\"6\" width=\"552\" height=\"58\" rx=\"14\" fill=\"#F4F8F5\"/><circle cx=\"28\" cy=\"35\" r=\"22\" fill=\"#3B7FB5\"/><text x=\"28\" y=\"42\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#FFFFFF\">1</text><text x=\"86\" y=\"31\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#1A1A1A\">Trouver les sites</text><text x=\"86\" y=\"53\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"500\" fill=\"#4B5563\">Du SIREN aux adresses des usines</text><rect x=\"66\" y=\"76\" width=\"552\" height=\"58\" rx=\"14\" fill=\"#F4F8F5\"/><circle cx=\"28\" cy=\"105\" r=\"22\" fill=\"#3B7FB5\"/><text x=\"28\" y=\"112\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#FFFFFF\">2</text><text x=\"86\" y=\"101\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#1A1A1A\">Lister les besoins</text><text x=\"86\" y=\"123\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"500\" fill=\"#4B5563\">Eau, sols, récoltes : de quoi vit l’activité ?</text><rect x=\"66\" y=\"146\" width=\"552\" height=\"58\" rx=\"14\" fill=\"#F4F8F5\"/><circle cx=\"28\" cy=\"175\" r=\"22\" fill=\"#5A9E6F\"/><text x=\"28\" y=\"182\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#FFFFFF\">3</text><text x=\"86\" y=\"171\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#1A1A1A\">Regarder le lieu</text><text x=\"86\" y=\"193\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"500\" fill=\"#4B5563\">Dans quel état est la nature sur place ?</text><rect x=\"66\" y=\"216\" width=\"552\" height=\"58\" rx=\"14\" fill=\"#F4F8F5\"/><circle cx=\"28\" cy=\"245\" r=\"22\" fill=\"#5A9E6F\"/><text x=\"28\" y=\"252\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#FFFFFF\">4</text><text x=\"86\" y=\"241\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#1A1A1A\">Vérifier les parades</text><text x=\"86\" y=\"263\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"500\" fill=\"#4B5563\">Réserve d’eau, autre fournisseur, assurance</text><rect x=\"66\" y=\"286\" width=\"552\" height=\"58\" rx=\"14\" fill=\"#FBF1E4\"/><circle cx=\"28\" cy=\"315\" r=\"22\" fill=\"#D98A2B\"/><text x=\"28\" y=\"322\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#FFFFFF\">5</text><text x=\"86\" y=\"311\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#1A1A1A\">Poser la question</text><text x=\"86\" y=\"333\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"500\" fill=\"#4B5563\">Que se passe-t-il si cette ressource manque ?</text></svg>"
+  ],
+  "legende": "Démarche simplifiée par Greenance. Elle reprend des critères cités par l'EBA : lieu des sites, chaîne d'approvisionnement, assurance. Source : <a href=\"https://www.eba.europa.eu/sites/default/files/2025-04/fb22982a-d69d-42cc-9d62-1023497ad58a/Guidelines%20on%20the%20management%20of%20ESG%20risks%20%28EBA%20GL%202025%2001%29_FR_COR.pdf\" target=\"_blank\" rel=\"noopener\">EBA/GL/2025/01, paragraphes 28 et 32</a>."
+ },
+ "blocs": [
+  {
+   "type": "h2",
+   "texte": "Trois ressources à passer en revue"
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "",
+    "À quoi elle sert",
+    "Ce qu'on vérifie"
+   ],
+   "lignes": [
+    [
+     "L'eau",
+     "Laver, cuire, refroidir",
+     "Les volumes prélevés, dans la <a href=\"https://hubeau.eaufrance.fr/page/api-prelevements-eau\" target=\"_blank\" rel=\"noopener\">base nationale BNPE</a>"
+    ],
+    [
+     "Les sols",
+     "Porter les bâtiments, nourrir les cultures",
+     "Les risques connus à l'adresse, dans <a href=\"https://www.georisques.gouv.fr/que-signifient-les-niveaux-de-risques-indiques-dans-le-descriptif-de-risques\" target=\"_blank\" rel=\"noopener\">Géorisques</a>"
+    ],
+    [
+     "Le vivant",
+     "Polliniser, fournir des matières premières",
+     "L'origine des achats, à demander au client"
+    ]
+   ]
+  },
+  {
+   "type": "deux",
+   "gauche": [
+    {
+     "type": "exemple",
+     "titre": "L'exemple d'une conserverie",
+     "textes": [
+      "Une ETI fictive met des légumes en conserve. Son siège est en centre-ville : rien à signaler. Son usine principale, elle, pompe dans une nappe qui baisse. Et ses légumes viennent tous de la même vallée.",
+      "Un seul été sec peut donc toucher l'usine et les récoltes. <strong>Le siège ne montrait ni l'un ni l'autre.</strong>",
+      "La question au client : « Si le pompage est limité en août, combien de temps tenez-vous, et qui d'autre peut vous livrer ? »"
+     ]
+    }
+   ],
+   "droite": [
+    {
+     "type": "schema",
+     "titre": "Les fournisseurs changent le résultat",
+     "svg": [
+      "<svg viewBox=\"0 0 620 180\" role=\"img\" aria-label=\"Part des prêts aux entreprises fortement dépendants de la nature : 61 % en regardant l’entreprise seule, 75 % en ajoutant ses fournisseurs\" xmlns=\"http://www.w3.org/2000/svg\"><title>Part des prêts aux entreprises fortement dépendants de la nature : 61 % en regardant l’entreprise seule, 75 % en ajoutant ses fournisseurs</title><text x=\"0\" y=\"24\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#1A1A1A\">L’entreprise seule</text><rect x=\"0\" y=\"38\" width=\"540\" height=\"34\" rx=\"6\" fill=\"#EEF2EF\"/><rect x=\"0\" y=\"38\" width=\"329.4\" height=\"34\" rx=\"6\" fill=\"#3B7FB5\"/><text x=\"552\" y=\"62\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#1A1A1A\">61 %</text><text x=\"0\" y=\"124\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#1A1A1A\">L’entreprise et ses fournisseurs</text><rect x=\"0\" y=\"138\" width=\"540\" height=\"34\" rx=\"6\" fill=\"#EEF2EF\"/><rect x=\"0\" y=\"138\" width=\"405.0\" height=\"34\" rx=\"6\" fill=\"#D98A2B\"/><text x=\"552\" y=\"162\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#1A1A1A\">75 %</text></svg>"
+     ],
+     "legende": "Part des prêts bancaires aux entreprises fortement dépendants d'au moins un service rendu par la nature. Zone euro, prêts de décembre 2021, valeurs arrondies. Source : <a href=\"https://www.ecb.europa.eu/pub/pdf/scpops/ecb.op333~1b97e436be.en.pdf\" target=\"_blank\" rel=\"noopener\">étude n° 333 publiée par la BCE, page 21</a> (en anglais, n'engage que ses auteurs)."
+    }
+   ]
+  },
+  {
+   "type": "deux",
+   "gauche": [
+    {
+     "type": "h2",
+     "texte": "Et pour une usine ?"
+    },
+    {
+     "type": "p",
+     "texte": "Son secteur donne un premier indice, pas la réponse. La base publique ENCORE dit de quoi un secteur dépend, mais la version utilisée dans une étude publiée par la BCE ne tient pas compte du lieu (<a href=\"https://www.ecb.europa.eu/pub/pdf/scpops/ecb.op333~1b97e436be.en.pdf\" target=\"_blank\" rel=\"noopener\">étude n° 333</a>). Deux usines du même secteur y ont donc le même profil."
+    },
+    {
+     "type": "p",
+     "texte": "L'adresse fait la différence. Chaque établissement a son propre numéro, le SIRET, qui commence par le SIREN de l'entreprise (<a href=\"https://www.insee.fr/fr/metadonnees/definition/c1841\" target=\"_blank\" rel=\"noopener\">INSEE</a>). C'est le point de départ pour lister les sites."
+    }
+   ],
+   "droite": [
+    {
+     "type": "h2",
+     "texte": "Ce que cela change pour un prêteur"
+    },
+    {
+     "type": "liste",
+     "items": [
+      "<strong>Savoir quoi demander.</strong> Pour une grande entreprise, l'EBA cite le lieu des principaux sites, les besoins en eau et l'assurance (<a href=\"https://www.eba.europa.eu/sites/default/files/2025-04/fb22982a-d69d-42cc-9d62-1023497ad58a/Guidelines%20on%20the%20management%20of%20ESG%20risks%20%28EBA%20GL%202025%2001%29_FR_COR.pdf\" target=\"_blank\" rel=\"noopener\">paragraphe 28</a>). Pour les autres, cette liste sert de repère.",
+      "<strong>Noter ce qui manque.</strong> Une estimation par secteur ou par région est admise, si elle est documentée (<a href=\"https://www.eba.europa.eu/sites/default/files/2025-04/fb22982a-d69d-42cc-9d62-1023497ad58a/Guidelines%20on%20the%20management%20of%20ESG%20risks%20%28EBA%20GL%202025%2001%29_FR_COR.pdf\" target=\"_blank\" rel=\"noopener\">paragraphe 27</a>).",
+      "<strong>Relier au remboursement.</strong> Un arrêt de l'usine pèse sur les ventes, puis sur la trésorerie."
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Cette lecture se fait site par site : c'est le principe de notre <a href=\"/methodologie.html\">méthodologie</a>."
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Qu'est-ce que le risque nature pour une entreprise ?",
+   "r": "C'est le risque de perdre de l'argent parce que l'eau, les sols ou le vivant se dégradent, ou parce que les règles qui les protègent changent. On parle de risque physique dans le premier cas et de risque de transition dans le second (<a href=\"https://www.ecb.europa.eu/pub/pdf/scpops/ecb.op333~1b97e436be.en.pdf\" target=\"_blank\" rel=\"noopener\">étude publiée par la BCE</a>)."
+  },
+  {
+   "q": "Le secteur d'activité suffit-il pour évaluer le risque nature ?",
+   "r": "Non. Il indique les besoins probables, pas l'état du lieu ni les mesures déjà prises par l'entreprise. Une étude publiée par la BCE signale ces 2 limites (<a href=\"https://www.ecb.europa.eu/pub/pdf/scpops/ecb.op333~1b97e436be.en.pdf\" target=\"_blank\" rel=\"noopener\">étude n° 333</a>)."
+  },
+  {
+   "q": "Comment trouver les sites d'une entreprise à partir de son SIREN ?",
+   "r": "Chaque établissement a un numéro SIRET de 14 chiffres, qui commence par le SIREN de l'entreprise (<a href=\"https://www.insee.fr/fr/metadonnees/definition/c1841\" target=\"_blank\" rel=\"noopener\">INSEE</a>). Il faut ensuite distinguer les usines des simples bureaux."
+  },
+  {
+   "q": "Que faire si l'entreprise n'apparaît pas dans la base des prélèvements d'eau ?",
+   "r": "Ne pas conclure qu'elle n'utilise pas d'eau. Les volumes inférieurs à 10 000 m³ sont peu connus (<a href=\"https://hubeau.eaufrance.fr/page/api-prelevements-eau\" target=\"_blank\" rel=\"noopener\">Hub'Eau</a>), et le site peut être raccordé au réseau public. Il faut demander sa consommation au client."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Autorité bancaire européenne (EBA), « Orientations en matière de gestion des risques ESG », EBA/GL/2025/01, version française",
+   "url": "https://www.eba.europa.eu/sites/default/files/2025-04/fb22982a-d69d-42cc-9d62-1023497ad58a/Guidelines%20on%20the%20management%20of%20ESG%20risks%20%28EBA%20GL%202025%2001%29_FR_COR.pdf"
+  },
+  {
+   "nom": "S. Boldrini et autres, « Living in a world of disappearing nature », Banque centrale européenne (BCE), Occasional Paper n° 333 (en anglais)",
+   "url": "https://www.ecb.europa.eu/pub/pdf/scpops/ecb.op333~1b97e436be.en.pdf"
+  },
+  {
+   "nom": "INSEE, définition du numéro SIRET",
+   "url": "https://www.insee.fr/fr/metadonnees/definition/c1841"
+  },
+  {
+   "nom": "Hub'Eau, « Prélèvements en eau » (données de la BNPE)",
+   "url": "https://hubeau.eaufrance.fr/page/api-prelevements-eau"
+  },
+  {
+   "nom": "Géorisques, « Que signifient les niveaux de risques indiqués dans le descriptif de risques ? »",
+   "url": "https://www.georisques.gouv.fr/que-signifient-les-niveaux-de-risques-indiques-dans-le-descriptif-de-risques"
+  }
+ ],
+ "voir_aussi": [
+  "/methodologie.html",
+  "/encore.html",
+  "/tnfd-leap.html"
+ ],
+ "faits": [
+  {
+   "url": "https://www.ecb.europa.eu/pub/pdf/scpops/ecb.op333~1b97e436be.en.pdf",
+   "page": 22,
+   "citation": "approximately 75% of euro area banks’ corporate loans"
+  },
+  {
+   "url": "https://www.ecb.europa.eu/pub/pdf/scpops/ecb.op333~1b97e436be.en.pdf",
+   "page": 22,
+   "citation": "falls to approximately 61% instead of the 75% obtained when also factoring in supply chain exposure"
+  },
+  {
+   "url": "https://www.ecb.europa.eu/pub/pdf/scpops/ecb.op333~1b97e436be.en.pdf",
+   "page": 22,
+   "citation": "Dec. 2021, total dependency score"
+  },
+  {
+   "url": "https://www.ecb.europa.eu/pub/pdf/scpops/ecb.op333~1b97e436be.en.pdf",
+   "page": 14,
+   "citation": "ENCORE does not distinguish across geography and excludes the value chain"
+  },
+  {
+   "url": "https://www.ecb.europa.eu/pub/pdf/scpops/ecb.op333~1b97e436be.en.pdf",
+   "page": 35,
+   "citation": "A company could have mitigation measures in place to avoid or reduce its actual dependency on a specific ecosystem service"
+  },
+  {
+   "url": "https://www.ecb.europa.eu/pub/pdf/scpops/ecb.op333~1b97e436be.en.pdf",
+   "page": 4,
+   "citation": "There are two main channels via which nature affects NFCs and banks: physical risks and transition risks"
+  },
+  {
+   "url": "https://www.eba.europa.eu/sites/default/files/2025-04/fb22982a-d69d-42cc-9d62-1023497ad58a/Guidelines%20on%20the%20management%20of%20ESG%20risks%20%28EBA%20GL%202025%2001%29_FR_COR.pdf",
+   "page": 10,
+   "citation": "la localisation géographique des principaux actifs (par exemple, les sites de production)"
+  },
+  {
+   "url": "https://www.eba.europa.eu/sites/default/files/2025-04/fb22982a-d69d-42cc-9d62-1023497ad58a/Guidelines%20on%20the%20management%20of%20ESG%20risks%20%28EBA%20GL%202025%2001%29_FR_COR.pdf",
+   "page": 10,
+   "citation": "la disponibilité d’une assurance"
+  },
+  {
+   "url": "https://www.eba.europa.eu/sites/default/files/2025-04/fb22982a-d69d-42cc-9d62-1023497ad58a/Guidelines%20on%20the%20management%20of%20ESG%20risks%20%28EBA%20GL%202025%2001%29_FR_COR.pdf",
+   "page": 10,
+   "citation": "la demande et/ou la consommation d’énergie et d’eau"
+  },
+  {
+   "url": "https://www.eba.europa.eu/sites/default/files/2025-04/fb22982a-d69d-42cc-9d62-1023497ad58a/Guidelines%20on%20the%20management%20of%20ESG%20risks%20%28EBA%20GL%202025%2001%29_FR_COR.pdf",
+   "page": 10,
+   "citation": "par exemple sur la base de caractéristiques sectorielles et/ou régionales"
+  },
+  {
+   "url": "https://www.eba.europa.eu/sites/default/files/2025-04/fb22982a-d69d-42cc-9d62-1023497ad58a/Guidelines%20on%20the%20management%20of%20ESG%20risks%20%28EBA%20GL%202025%2001%29_FR_COR.pdf",
+   "page": 11,
+   "citation": "en tenant compte de la liste fournie au paragraphe 28"
+  },
+  {
+   "url": "https://www.eba.europa.eu/sites/default/files/2025-04/fb22982a-d69d-42cc-9d62-1023497ad58a/Guidelines%20on%20the%20management%20of%20ESG%20risks%20%28EBA%20GL%202025%2001%29_FR_COR.pdf",
+   "page": 12,
+   "citation": "l’incidence de la perte de biodiversité, du stress hydrique ou de la pollution"
+  },
+  {
+   "url": "https://www.insee.fr/fr/metadonnees/definition/c1841",
+   "citation": "Cet identifiant numérique de 14 chiffres est articulé en deux parties : la première est le numéro Siren"
+  },
+  {
+   "url": "https://hubeau.eaufrance.fr/page/api-prelevements-eau",
+   "citation": "les volumes inférieurs à 10 000 m3 n'étant pas déclarés au titre de la redevance pour prélèvement"
+  },
+  {
+   "url": "https://www.georisques.gouv.fr/que-signifient-les-niveaux-de-risques-indiques-dans-le-descriptif-de-risques",
+   "citation": "Géorisques ne peut pas déterminer la valeur du risque à l'adresse recherchée"
+  }
+ ],
+ "calculs": []
+}

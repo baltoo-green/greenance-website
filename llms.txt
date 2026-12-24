@@ -27,6 +27,7 @@ Built first for banks (credit analysts, risk management, ESG and compliance team
 - [ENCORE: the database behind sector-level nature risk scoring](https://greenance.fr/encore.html)
 
 ## Articles (French)
+- [Évaluer le risque nature d'une entreprise emprunteuse](https://greenance.fr/articles/evaluer-risque-nature-entreprise-emprunteuse.html): Du numéro SIREN à la question au client : 5 étapes pour évaluer le risque nature d'une entreprise emprunteuse, avec un exemple et des sources publiques.
 - [Étiage : définition et conséquences pour une usine](https://greenance.fr/articles/etiage-definition-consequences-usine.html): L'étiage est la période où une rivière a son débit le plus faible. Ce que cela change pour une usine qui y pompe ou y rejette son eau. Sources publiques.
 - [Géorisques : lire le rapport d'un site en 5 minutes](https://greenance.fr/articles/georisques-lire-rapport-site.html): Existant, inconnu, concerné : ce que veulent dire les mots du rapport Géorisques, ce qu'il ne montre pas, et comment le lire pour une usine. Sources publiques.
 - [Restriction d'eau : vigilance, alerte, alerte renforcée, crise](https://greenance.fr/articles/restriction-eau-vigilance-alerte-crise.html): Vigilance, alerte, alerte renforcée, crise : ce que chaque niveau de restriction d'eau impose à un particulier, à un agriculteur, à une usine. Avec les sources.
