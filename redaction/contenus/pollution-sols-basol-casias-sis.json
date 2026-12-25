@@ -1,0 +1,256 @@
+{
+ "sujet": "lot-1/11",
+ "slug": "pollution-sols-basol-casias-sis",
+ "date": "2026-12-25",
+ "expression": "pollution des sols",
+ "rubrique": "Sols",
+ "title": "Pollution des sols : BASOL, CASIAS et SIS, qui dit quoi ?",
+ "h1": "Pollution des sols : BASOL, CASIAS et SIS, qui dit quoi ?",
+ "description": "CASIAS garde la mémoire des anciennes activités. BASOL suit les pollutions suspectées ou avérées. Le SIS impose une étude du sol avant de construire un projet.",
+ "reponse": "<strong>CASIAS</strong> dit qu'une activité à risque a existé sur le terrain. <strong>BASOL</strong> dit que l'administration y suit une pollution, suspectée ou avérée. <strong>Le SIS</strong> dit que la pollution est connue et qu'il faut étudier le sol avant de construire.",
+ "schema": {
+  "type": "schema",
+  "titre": "Trois bases, trois questions",
+  "svg": [
+   "<svg viewBox=\"0 0 620 356\" role=\"img\" aria-label=\"CASIAS : une activité à risque a-t-elle existé ici ? Ex-BASOL : l’administration suit-elle une pollution ? SIS : faut-il étudier le sol avant de construire ?\" xmlns=\"http://www.w3.org/2000/svg\"><title>CASIAS : une activité à risque a-t-elle existé ici ? Ex-BASOL : l’administration suit-elle une pollution ? SIS : faut-il étudier le sol avant de construire ?</title><g transform=\"translate(0 0)\"><rect x=\"1\" y=\"1\" width=\"618\" height=\"110\" rx=\"16\" fill=\"#F4F8F5\" stroke=\"#CFDDD3\" stroke-width=\"1.5\"/><rect x=\"14\" y=\"14\" width=\"96\" height=\"84\" rx=\"12\" fill=\"#3B7FB5\"/><path d=\"M34 84V54L52 64V54L70 64V54L88 64V84Z\" fill=\"#fff\"/><rect x=\"38\" y=\"32\" width=\"9\" height=\"24\" fill=\"#fff\"/><text x=\"132\" y=\"63\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#1A1A1A\">CASIAS</text><text x=\"278\" y=\"50\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"20\" font-weight=\"600\" fill=\"#1A1A1A\">Une activité à risque a-t-elle</text><text x=\"278\" y=\"78\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"20\" font-weight=\"600\" fill=\"#1A1A1A\">existé ici ?</text></g><g transform=\"translate(0 122)\"><rect x=\"1\" y=\"1\" width=\"618\" height=\"110\" rx=\"16\" fill=\"#F4F8F5\" stroke=\"#CFDDD3\" stroke-width=\"1.5\"/><rect x=\"14\" y=\"14\" width=\"96\" height=\"84\" rx=\"12\" fill=\"#D98A2B\"/><circle cx=\"57\" cy=\"52\" r=\"16\" fill=\"none\" stroke=\"#fff\" stroke-width=\"6\"/><path d=\"M69 64L86 81\" stroke=\"#fff\" stroke-width=\"8\" stroke-linecap=\"round\"/><text x=\"132\" y=\"63\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#1A1A1A\">Ex-BASOL</text><text x=\"278\" y=\"50\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"20\" font-weight=\"600\" fill=\"#1A1A1A\">L’administration suit-elle</text><text x=\"278\" y=\"78\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"20\" font-weight=\"600\" fill=\"#1A1A1A\">une pollution ici ?</text></g><g transform=\"translate(0 244)\"><rect x=\"1\" y=\"1\" width=\"618\" height=\"110\" rx=\"16\" fill=\"#F4F8F5\" stroke=\"#CFDDD3\" stroke-width=\"1.5\"/><rect x=\"14\" y=\"14\" width=\"96\" height=\"84\" rx=\"12\" fill=\"#5A9E6F\"/><path d=\"M32 74L46 42H78L92 74Z\" fill=\"none\" stroke=\"#fff\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M54 57L61 65L74 50\" fill=\"none\" stroke=\"#fff\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"132\" y=\"63\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#1A1A1A\">SIS</text><text x=\"278\" y=\"50\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"20\" font-weight=\"600\" fill=\"#1A1A1A\">Faut-il étudier le sol</text><text x=\"278\" y=\"78\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"20\" font-weight=\"600\" fill=\"#1A1A1A\">avant de construire ?</text></g></svg>"
+  ],
+  "legende": "SIS : secteur d'information sur les sols. Sources : <a href=\"https://www.data.gouv.fr/datasets/66602812d3819d98f09fc8f5/\" target=\"_blank\" rel=\"noopener\">BRGM, CASIAS</a>, <a href=\"https://www.data.gouv.fr/datasets/information-de-ladministration-concernant-une-pollution-suspectee-ou-averee-ex-basol\" target=\"_blank\" rel=\"noopener\">BRGM, ex-BASOL</a> et <a href=\"https://www.ecologie.gouv.fr/politiques-publiques/sites-sols-pollues\" target=\"_blank\" rel=\"noopener\">ministère de la Transition écologique</a>."
+ },
+ "blocs": [
+  {
+   "type": "h2",
+   "texte": "Du simple souvenir à l'obligation"
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "",
+    "CASIAS",
+    "Ex-BASOL",
+    "SIS"
+   ],
+   "lignes": [
+    [
+     "Ce qu'on y trouve",
+     "Les anciennes usines, garages, stations-service ou blanchisseries",
+     "Les sites qui appellent une action des pouvoirs publics",
+     "Les terrains dont l'État connaît la pollution"
+    ],
+    [
+     "Le sol est-il pollué ?",
+     "Peut-être : la carte ne le dit pas",
+     "C'est suspecté ou avéré",
+     "Oui, c'est avéré"
+    ],
+    [
+     "Ce que cela entraîne",
+     "Une vérification à faire",
+     "Un suivi par l'administration",
+     "Une étude du sol pour tout projet de construction"
+    ]
+   ]
+  },
+  {
+   "type": "deux",
+   "gauche": [
+    {
+     "type": "exemple",
+     "titre": "L'exemple de l'ancienne station-service",
+     "textes": [
+      "Une entreprise veut racheter une station-service fermée pour y bâtir des bureaux. Le terrain figure dans CASIAS. C'est logique : ce type d'activité y est recensé. Mais rien ne prouve encore que le sol est pollué. Il faut le faire analyser.",
+      "Si le terrain est aussi en SIS, la question est tranchée : <strong>la pollution est connue, et le permis de construire demande une étude du sol.</strong>"
+     ]
+    }
+   ],
+   "droite": [
+    {
+     "type": "schema",
+     "titre": "Beaucoup d'anciens sites, peu de sites suivis",
+     "svg": [
+      "<svg viewBox=\"0 0 620 220\" role=\"img\" aria-label=\"Environ 276 000 anciens sites dans BASIAS en 2016, environ 9 500 sites dans BASOL mi-2021\" xmlns=\"http://www.w3.org/2000/svg\"><title>Environ 276 000 anciens sites dans BASIAS en 2016, environ 9 500 sites dans BASOL mi-2021</title><text x=\"0\" y=\"24\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#1A1A1A\">Anciens sites (BASIAS, devenue CASIAS)</text><text x=\"0\" y=\"48\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"500\" fill=\"#4B5563\">2016</text><rect x=\"0\" y=\"60\" width=\"480\" height=\"34\" rx=\"6\" fill=\"#3B7FB5\"/><text x=\"492\" y=\"84\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#1A1A1A\">276 000</text><text x=\"0\" y=\"142\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#1A1A1A\">Sites suivis pour une pollution (BASOL)</text><text x=\"0\" y=\"166\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"500\" fill=\"#4B5563\">mi-2021</text><rect x=\"0\" y=\"178\" width=\"16.5\" height=\"34\" rx=\"4\" fill=\"#D98A2B\"/><text x=\"28\" y=\"202\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#1A1A1A\">environ 9 500</text></svg>"
+     ],
+     "legende": "Nombre de sites en France. Les deux années diffèrent : à lire comme un ordre de grandeur. Source : <a href=\"https://www.statistiques.developpement-durable.gouv.fr/media/4973/download?inline\" target=\"_blank\" rel=\"noopener\">SDES, décembre 2021</a>."
+    }
+   ]
+  },
+  {
+   "type": "deux",
+   "gauche": [
+    {
+     "type": "h2",
+     "texte": "Et pour une usine ?"
+    },
+    {
+     "type": "p",
+     "texte": "Les 3 bases se consultent sur le site public Géorisques. Vérifiez l'adresse : dans CASIAS, la position d'un site <a href=\"https://www.bretagne.developpement-durable.gouv.fr/IMG/pdf/20220921_sis_collectivites.pdf\" target=\"_blank\" rel=\"noopener\">peut être imprécise ou erronée</a>."
+    },
+    {
+     "type": "p",
+     "texte": "Attention à l'absence de SIS. Une installation classée encore en exploitation <a href=\"https://www.corse.developpement-durable.gouv.fr/IMG/pdf/plaquette_sis.pdf\" target=\"_blank\" rel=\"noopener\">en est exclue</a>. Son terrain peut donc être pollué sans y figurer."
+    },
+    {
+     "type": "p",
+     "texte": "À l'inverse, un terrain en SIS <a href=\"https://www.ecologie.gouv.fr/politiques-publiques/sites-sols-pollues\" target=\"_blank\" rel=\"noopener\">ne présente pas de risque pour les populations</a> s'il garde l'usage et les conditions prévus lors de sa réhabilitation."
+    }
+   ],
+   "droite": [
+    {
+     "type": "h2",
+     "texte": "Ce que cela change pour un prêteur"
+    },
+    {
+     "type": "liste",
+     "items": [
+      "<strong>Le coût du projet.</strong> Changer l'usage d'un terrain pollué peut demander une étude, puis des travaux. Le budget les prévoit-il ?",
+      "<strong>La valeur du terrain.</strong> Le vendeur doit signaler un SIS. S'il se tait et que la pollution empêche l'usage prévu, l'acheteur peut <a href=\"https://www.corse.developpement-durable.gouv.fr/IMG/pdf/plaquette_sis.pdf\" target=\"_blank\" rel=\"noopener\">demander la résolution du contrat ou des réparations</a>.",
+      "<strong>Le document à demander.</strong> Le certificat d'urbanisme <a href=\"https://www.bretagne.developpement-durable.gouv.fr/IMG/pdf/20220921_sis_collectivites.pdf\" target=\"_blank\" rel=\"noopener\">précise si le terrain est en SIS ou en CASIAS</a>."
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "La lecture se fait terrain par terrain, comme dans notre <a href=\"/methodologie.html\">méthodologie</a>."
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Un terrain dans CASIAS est-il pollué ?",
+   "r": "Pas forcément. CASIAS retrace l'histoire des activités et <a href=\"https://www.data.gouv.fr/datasets/66602812d3819d98f09fc8f5/\" target=\"_blank\" rel=\"noopener\">ne préjuge pas de la pollution effective des sols</a>. Seule une analyse du sol permet de le savoir."
+  },
+  {
+   "q": "BASIAS et BASOL existent-elles encore ?",
+   "r": "Les noms ont changé. BASIAS s'appelle <a href=\"https://www.ecologie.gouv.fr/politiques-publiques/sites-sols-pollues\" target=\"_blank\" rel=\"noopener\">aujourd’hui CASIAS</a>. Les données de BASOL sont diffusées dans Géorisques sous le nom <a href=\"https://www.data.gouv.fr/datasets/information-de-ladministration-concernant-une-pollution-suspectee-ou-averee-ex-basol\" target=\"_blank\" rel=\"noopener\">« Information de l’administration concernant une pollution suspectée ou avérée »</a>."
+  },
+  {
+   "q": "Combien y a-t-il de sites pollués en France ?",
+   "r": "En décembre 2025, 11 607 sites pollués ou potentiellement pollués appelaient une action des pouvoirs publics. Les anciennes régions minières en concentrent la moitié (<a href=\"https://www.statistiques.developpement-durable.gouv.fr/les-sols-en-france-etat-des-connaissances-en-2025\" target=\"_blank\" rel=\"noopener\">SDES</a>)."
+  },
+  {
+   "q": "Peut-on construire sur un terrain en SIS ?",
+   "r": "Oui, sous condition. La demande de permis doit contenir <a href=\"https://www.ecologie.gouv.fr/politiques-publiques/sites-sols-pollues\" target=\"_blank\" rel=\"noopener\">une attestation</a> d'un bureau d'études spécialisé. Elle confirme que le sol a été étudié et que le projet en tient compte."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Ministère de la Transition écologique, « Sites et sols pollués », mis à jour le 28 juillet 2025",
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/sites-sols-pollues"
+  },
+  {
+   "nom": "BRGM, « Carte des anciens sites industriels et activités de services (CASIAS) », data.gouv.fr",
+   "url": "https://www.data.gouv.fr/datasets/66602812d3819d98f09fc8f5/"
+  },
+  {
+   "nom": "BRGM, « Information de l'administration concernant une pollution suspectée ou avérée (ex-BASOL) », data.gouv.fr",
+   "url": "https://www.data.gouv.fr/datasets/information-de-ladministration-concernant-une-pollution-suspectee-ou-averee-ex-basol"
+  },
+  {
+   "nom": "SDES, « Les sols en France : état des connaissances en 2025 », février 2026",
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/les-sols-en-france-etat-des-connaissances-en-2025"
+  },
+  {
+   "nom": "SDES, « Cartographie de l'arsenic et du mercure dans les sols », décembre 2021",
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/media/4973/download?inline"
+  },
+  {
+   "nom": "DREAL Bretagne, « Collectivités et information sur la pollution des sols », septembre 2022",
+   "url": "https://www.bretagne.developpement-durable.gouv.fr/IMG/pdf/20220921_sis_collectivites.pdf"
+  },
+  {
+   "nom": "DREAL Corse, « Les secteurs d'information sur les sols (SIS) »",
+   "url": "https://www.corse.developpement-durable.gouv.fr/IMG/pdf/plaquette_sis.pdf"
+  }
+ ],
+ "voir_aussi": [
+  "/methodologie.html",
+  "/glossaire.html",
+  "/faq.html"
+ ],
+ "faits": [
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/sites-sols-pollues",
+   "citation": "Cette cartographie permet d’identifier tous les endroits où une activité susceptible d’avoir pollué a été exercée, sans présager de la pollution réelle du site"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/sites-sols-pollues",
+   "citation": "Il s’agit de tous les sites pour lesquels l’état a connaissance d’une pollution"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/sites-sols-pollues",
+   "citation": "Un terrain classé en SIS ne présente pas de risque pour les populations, s’il est utilisé pour l’usage et dans les conditions prévues lors de la réhabilitation du site"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/sites-sols-pollues",
+   "citation": "une attestation garantissant la réalisation d’une étude des sols et de sa prise en compte dans la conception du projet de construction ou de lotissement"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/sites-sols-pollues",
+   "citation": "réalisée par un bureau d'études certifié dans le domaine des sites et sols pollués ou équivalent"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/sites-sols-pollues",
+   "citation": "BASIAS (aujourd'hui CASIAS)"
+  },
+  {
+   "url": "https://www.data.gouv.fr/datasets/66602812d3819d98f09fc8f5/",
+   "citation": "par exemple les blanchisseries, les stations-services et garages"
+  },
+  {
+   "url": "https://www.data.gouv.fr/datasets/66602812d3819d98f09fc8f5/",
+   "citation": "ne préjuge pas de la pollution effective des sols des établissements recensés"
+  },
+  {
+   "url": "https://www.data.gouv.fr/datasets/information-de-ladministration-concernant-une-pollution-suspectee-ou-averee-ex-basol",
+   "citation": "appelant une action des pouvoirs publics, à titre préventif ou curatif"
+  },
+  {
+   "url": "https://www.data.gouv.fr/datasets/information-de-ladministration-concernant-une-pollution-suspectee-ou-averee-ex-basol",
+   "citation": "diffusées dans GéoRisques en tant qu’Information de l’administration concernant une pollution suspectée ou avérée"
+  },
+  {
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/les-sols-en-france-etat-des-connaissances-en-2025",
+   "citation": "En décembre 2025, 11 607 sites et sols pollués (ou potentiellement pollués) appelant une action des pouvoirs publics sont recensés en France"
+  },
+  {
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/les-sols-en-france-etat-des-connaissances-en-2025",
+   "citation": "les anciennes régions minières en concentrent la moitié"
+  },
+  {
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/media/4973/download?inline",
+   "citation": "Basias, qui compte 276 000 sites (Basias, 2016)",
+   "page": 12
+  },
+  {
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/media/4973/download?inline",
+   "citation": "Mi-2021, Basol recense environ 9 500 sites",
+   "page": 4
+  },
+  {
+   "url": "https://www.bretagne.developpement-durable.gouv.fr/IMG/pdf/20220921_sis_collectivites.pdf",
+   "citation": "la localisation des CASIAS peut être imprécise ou erronée"
+  },
+  {
+   "url": "https://www.bretagne.developpement-durable.gouv.fr/IMG/pdf/20220921_sis_collectivites.pdf",
+   "citation": "Terrains sur lesquels une pollution des sols est avérée"
+  },
+  {
+   "url": "https://www.bretagne.developpement-durable.gouv.fr/IMG/pdf/20220921_sis_collectivites.pdf",
+   "citation": "instructeur précise si le terrain est inscrit"
+  },
+  {
+   "url": "https://www.bretagne.developpement-durable.gouv.fr/IMG/pdf/20220921_sis_collectivites.pdf",
+   "citation": "en SIS ou en CASIAS"
+  },
+  {
+   "url": "https://www.corse.developpement-durable.gouv.fr/IMG/pdf/plaquette_sis.pdf",
+   "citation": "Sont exclus notamment des SIS les installations classées pour la protection de l’environnement (ICPE) en exploitation",
+   "page": 2
+  },
+  {
+   "url": "https://www.corse.developpement-durable.gouv.fr/IMG/pdf/plaquette_sis.pdf",
+   "citation": "en cas de découverte d’une pollution rendant impropre la destination du terrain, l’acquéreur ou le locataire peut demander la résolution du contrat ou des réparations",
+   "page": 3
+  }
+ ],
+ "calculs": []
+}
