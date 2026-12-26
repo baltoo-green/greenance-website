@@ -1,0 +1,256 @@
+{
+ "sujet": "lot-1/12",
+ "slug": "submersion-marine-ou-erosion-cotiere",
+ "date": "2026-12-26",
+ "expression": "submersion marine",
+ "rubrique": "Littoral",
+ "title": "Submersion marine ou érosion côtière : la différence",
+ "h1": "Submersion marine ou érosion côtière : quelle différence ?",
+ "description": "La submersion marine inonde la côte, puis l'eau se retire. L'érosion côtière emporte le terrain pour de bon. La différence en un schéma, un exemple, 8 sources.",
+ "reponse": "La <strong>submersion marine</strong> est une inondation : la mer envahit la côte pendant une tempête, puis se retire. L'<strong>érosion côtière</strong> est une perte de terrain : le rivage recule, et le sol emporté ne revient pas. La première abîme un site. La seconde peut le faire disparaître.",
+ "schema": {
+  "type": "schema",
+  "titre": "L'eau repart, le terrain non",
+  "svg": [
+   "<svg viewBox=\"0 0 360 300\" role=\"img\" aria-label=\"Submersion marine : pendant une tempête, la mer passe par-dessus la dune et inonde l’usine, puis se retire\" xmlns=\"http://www.w3.org/2000/svg\"><title>Submersion marine : pendant une tempête, la mer passe par-dessus la dune et inonde l’usine, puis se retire</title><text x=\"180\" y=\"24\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#1A1A1A\">Submersion marine</text><rect x=\"262\" y=\"166\" width=\"70\" height=\"40\" fill=\"#F4F8F5\" stroke=\"#4B5563\" stroke-width=\"2\"/><path d=\"M262 166L279 152L279 166L296 152L296 166L313 152L313 166Z\" fill=\"#CFDDD3\" stroke=\"#4B5563\" stroke-width=\"2\"/><rect x=\"318\" y=\"138\" width=\"9\" height=\"28\" fill=\"#4B5563\"/><path d=\"M0 142L132 142Q150 134 168 150L206 170L360 170L360 260L0 260Z\" fill=\"#9CC4E4\"/><path d=\"M0 238L60 232L112 196Q142 150 172 176L212 206L360 206L360 260L0 260Z\" fill=\"#D9B48C\"/><path d=\"M2 204L100 204\" stroke=\"#2C5F88\" stroke-width=\"2\" stroke-dasharray=\"6 5\" fill=\"none\"/><text x=\"4\" y=\"222\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#2C5F88\">niveau habituel</text><path d=\"M112 116L204 116\" stroke=\"#D98A2B\" stroke-width=\"4\" fill=\"none\"/><path d=\"M204 107L204 125L220 116Z\" fill=\"#D98A2B\"/><text x=\"110\" y=\"121\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#1A1A1A\">tempête</text><text x=\"180\" y=\"286\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#4B5563\">L’eau entre, puis se retire</text></svg>",
+   "<svg viewBox=\"0 0 360 300\" role=\"img\" aria-label=\"Érosion côtière : la falaise recule vers l’usine, et le terrain perdu ne revient pas\" xmlns=\"http://www.w3.org/2000/svg\"><title>Érosion côtière : la falaise recule vers l’usine, et le terrain perdu ne revient pas</title><text x=\"180\" y=\"24\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#1A1A1A\">Érosion côtière</text><path d=\"M0 204L200 204L200 260L0 260Z\" fill=\"#9CC4E4\"/><path d=\"M112 130L232 130L222 160L214 238L104 238Z\" fill=\"#FFFFFF\" fill-opacity=\"0.55\" stroke=\"#B4472E\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><path d=\"M0 244L214 238L222 160L232 130L360 130L360 260L0 260Z\" fill=\"#D9B48C\"/><rect x=\"262\" y=\"90\" width=\"70\" height=\"40\" fill=\"#F4F8F5\" stroke=\"#4B5563\" stroke-width=\"2\"/><path d=\"M262 90L279 76L279 90L296 76L296 90L313 76L313 90Z\" fill=\"#CFDDD3\" stroke=\"#4B5563\" stroke-width=\"2\"/><rect x=\"318\" y=\"62\" width=\"9\" height=\"28\" fill=\"#4B5563\"/><text x=\"165\" y=\"166\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#B4472E\">terrain perdu</text><path d=\"M118 104L212 104\" stroke=\"#D98A2B\" stroke-width=\"4\" fill=\"none\"/><path d=\"M212 95L212 113L228 104Z\" fill=\"#D98A2B\"/><text x=\"116\" y=\"92\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#1A1A1A\">la côte recule</text><text x=\"180\" y=\"286\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#4B5563\">Le sol part, et ne revient pas</text></svg>"
+  ],
+  "legende": "Coupes simplifiées. D'après <a href=\"https://www.notre-environnement.gouv.fr/rapport-sur-l-etat-de-l-environnement/informations/indicateurs-snml/article/enjeux-humains-en-zones-de-submersion-marine-et-dans-les-secteurs-en-erosion\" target=\"_blank\" rel=\"noopener\">le rapport sur l’état de l’environnement</a> et <a href=\"https://www.cerema.fr/system/files/documents/2023/12/guide_de_la_gestion_des_risques_littoraux_volet_2_print_1.pdf\" target=\"_blank\" rel=\"noopener\">le Cerema</a>."
+ },
+ "blocs": [
+  {
+   "type": "h2",
+   "texte": "Deux phénomènes, deux horizons"
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "",
+    "Submersion marine",
+    "Érosion côtière"
+   ],
+   "lignes": [
+    [
+     "Ce qui se passe",
+     "La mer passe au-dessus d'une digue ou d'une dune, ou la rompt",
+     "Les vagues, les courants et les tempêtes usent la plage, la dune ou la falaise"
+    ],
+    [
+     "Le rythme",
+     "Brutal : quelques heures à quelques jours",
+     "Continu sur des années, avec des reculs soudains en tempête"
+    ],
+    [
+     "Après",
+     "L'eau se retire, on répare",
+     "Pas de retour à la normale"
+    ]
+   ]
+  },
+  {
+   "type": "deux",
+   "gauche": [
+    {
+     "type": "exemple",
+     "titre": "L'exemple de la conserverie de bord de mer",
+     "textes": [
+      "Une conserverie est bâtie en zone basse, derrière une digue. Une nuit de tempête, la mer entre dans l'atelier. Il faut nettoyer, remplacer des machines, puis la production reprend.",
+      "Une autre est posée en haut d'une falaise. Ses murs sont intacts. Mais le bord se rapproche, hiver après hiver. <strong>Un jour, le bâtiment est sain et le site est perdu.</strong> Ce sont 2 cas imaginés."
+     ]
+    }
+   ],
+   "droite": [
+    {
+     "type": "schema",
+     "titre": "Submersion : 3 régions concentrent les entreprises exposées",
+     "svg": [
+      "<svg viewBox=\"0 0 620 170\" role=\"img\" aria-label=\"Établissements professionnels en zone de submersion marine potentielle : 26 % en Nouvelle-Aquitaine, 22 % dans les Hauts-de-France, 17 % en Normandie\" xmlns=\"http://www.w3.org/2000/svg\"><title>Établissements professionnels en zone de submersion marine potentielle : 26 % en Nouvelle-Aquitaine, 22 % dans les Hauts-de-France, 17 % en Normandie</title><text x=\"0\" y=\"39\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#1A1A1A\">Nouvelle-Aquitaine</text><rect x=\"170\" y=\"20\" width=\"338\" height=\"26\" rx=\"6\" fill=\"#3B7FB5\"/><text x=\"518\" y=\"39\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1A1A1A\">26 %</text><text x=\"0\" y=\"91\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#1A1A1A\">Hauts-de-France</text><rect x=\"170\" y=\"72\" width=\"286\" height=\"26\" rx=\"6\" fill=\"#3B7FB5\"/><text x=\"466\" y=\"91\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1A1A1A\">22 %</text><text x=\"0\" y=\"143\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#1A1A1A\">Normandie</text><rect x=\"170\" y=\"124\" width=\"221\" height=\"26\" rx=\"6\" fill=\"#3B7FB5\"/><text x=\"401\" y=\"143\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1A1A1A\">17 %</text></svg>"
+     ],
+     "legende": "Part des établissements professionnels situés dans les zones que la mer pourrait inonder (contour approché), France hors Mayotte, 2022. Les autres régions ne sont pas montrées. Source : <a href=\"https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-risques-naturels-2023/15-exposition-aux-submersions-marines.php\" target=\"_blank\" rel=\"noopener\">SDES, Chiffres clés des risques naturels 2023</a>."
+    }
+   ]
+  },
+  {
+   "type": "deux",
+   "gauche": [
+    {
+     "type": "h2",
+     "texte": "Et pour une usine ?"
+    },
+    {
+     "type": "p",
+     "texte": "Un peu moins de 72 000 établissements professionnels se trouvaient en 2022 dans une zone que la mer pourrait inonder (<a href=\"https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-risques-naturels-2023/15-exposition-aux-submersions-marines.php\" target=\"_blank\" rel=\"noopener\">SDES</a>). Pour l'érosion, 1 400 locaux d'activité pourraient être touchés d'ici 2050 (<a href=\"https://www.cerema.fr/fr/actualites/evaluation-enjeux-exposes-au-recul-du-trait-cote-court-moyen\" target=\"_blank\" rel=\"noopener\">Cerema, 2024</a>). Ces 2 chiffres ne se comparent pas : l'un décrit une zone, l'autre une projection."
+    },
+    {
+     "type": "p",
+     "texte": "Pour l'érosion, l'application publique « Le littoral de ma commune » montre l'évolution de la côte (<a href=\"https://www.service-public.gouv.fr/particuliers/actualites/A18977\" target=\"_blank\" rel=\"noopener\">Service Public</a>). Certaines communes doivent aussi cartographier les zones exposées à 30 et 100 ans (<a href=\"https://www.ecologie.gouv.fr/politiques-publiques/adaptation-territoires-aux-evolutions-du-littoral\" target=\"_blank\" rel=\"noopener\">ministère</a>). Pour la submersion, lisez le plan de prévention des risques, s'il existe : il encadre les constructions."
+    }
+   ],
+   "droite": [
+    {
+     "type": "h2",
+     "texte": "Ce que cela change pour un prêteur"
+    },
+    {
+     "type": "liste",
+     "items": [
+      "<strong>La submersion pèse sur l'activité.</strong> La question est la durée de l'arrêt et le coût des réparations.",
+      "<strong>L'érosion pèse sur le bien lui-même.</strong> La question est la date : le terrain sera-t-il encore là à la fin du prêt ?",
+      "<strong>L'assurance ne les traite pas pareil.</strong> Le régime des catastrophes naturelles peut jouer après une tempête d'intensité anormale. Il ne joue pas pour un bien détruit par l'érosion continue, sans événement précis (<a href=\"https://igedd.documentation.developpement-durable.gouv.fr/documents/Affaires-0011235/012532-01_rapport-publie.pdf\" target=\"_blank\" rel=\"noopener\">rapport d’inspection de l’État, 2019</a>)."
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Les 2 risques se lisent à l'adresse du site : c'est le principe de notre <a href=\"/methodologie.html\">méthodologie</a>."
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Qu'est-ce que le recul du trait de côte ?",
+   "r": "Le trait de côte est la limite entre la mer et la terre. Il recule quand cette ligne avance vers l'intérieur des terres. L'érosion côtière en est la cause (<a href=\"https://www.service-public.gouv.fr/particuliers/actualites/A18977\" target=\"_blank\" rel=\"noopener\">Service Public</a>)."
+  },
+  {
+   "q": "Quelle part du littoral français recule ?",
+   "r": "Près de 20 % des côtes, soit environ 900 km, selon l'indicateur national de l'érosion côtière (<a href=\"https://www.cerema.fr/fr/actualites/evaluation-enjeux-exposes-au-recul-du-trait-cote-court-moyen\" target=\"_blank\" rel=\"noopener\">Cerema, 2024</a>)."
+  },
+  {
+   "q": "L'érosion peut-elle aggraver la submersion ?",
+   "r": "Oui, et l'inverse aussi. Dans les zones basses, les vagues et la hausse temporaire du niveau de la mer aggravent l'érosion. L'érosion peut ensuite favoriser la submersion (<a href=\"https://igedd.documentation.developpement-durable.gouv.fr/documents/Affaires-0011235/012532-01_rapport-publie.pdf\" target=\"_blank\" rel=\"noopener\">rapport d’inspection de l’État, 2019</a>)."
+  },
+  {
+   "q": "Combien de temps dure une submersion marine ?",
+   "r": "De quelques heures à quelques jours (<a href=\"https://www.cerema.fr/system/files/documents/2023/12/guide_de_la_gestion_des_risques_littoraux_volet_2_print_1.pdf\" target=\"_blank\" rel=\"noopener\">Cerema</a>)."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Rapport sur l'état de l'environnement, « Enjeux humains en zones de submersion marine et dans les secteurs en érosion »",
+   "url": "https://www.notre-environnement.gouv.fr/rapport-sur-l-etat-de-l-environnement/informations/indicateurs-snml/article/enjeux-humains-en-zones-de-submersion-marine-et-dans-les-secteurs-en-erosion"
+  },
+  {
+   "nom": "SDES, Chiffres clés des risques naturels, édition 2023, « Exposition aux submersions marines »",
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-risques-naturels-2023/15-exposition-aux-submersions-marines.php"
+  },
+  {
+   "nom": "Cerema, « Évaluation des enjeux exposés au recul du trait de côte à court, moyen et long terme », 2024",
+   "url": "https://www.cerema.fr/fr/actualites/evaluation-enjeux-exposes-au-recul-du-trait-cote-court-moyen"
+  },
+  {
+   "nom": "Cerema, Guide méthodologique de gestion des risques littoraux en Finistère, volet 2",
+   "url": "https://www.cerema.fr/system/files/documents/2023/12/guide_de_la_gestion_des_risques_littoraux_volet_2_print_1.pdf"
+  },
+  {
+   "nom": "CGEDD, IGA et IGF, « Recomposition spatiale des territoires littoraux », mars 2019",
+   "url": "https://igedd.documentation.developpement-durable.gouv.fr/documents/Affaires-0011235/012532-01_rapport-publie.pdf"
+  },
+  {
+   "nom": "Ministère de la Transition écologique, « Adaptation des territoires aux évolutions du littoral »",
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/adaptation-territoires-aux-evolutions-du-littoral"
+  },
+  {
+   "nom": "Ministère de la Transition écologique, « Prévention des inondations »",
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/prevention-inondations"
+  },
+  {
+   "nom": "Service Public, « Une application web pour découvrir les effets du changement climatique sur le littoral français », 26 juin 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18977"
+  }
+ ],
+ "voir_aussi": [
+  "/methodologie.html",
+  "/glossaire.html",
+  "/encore.html"
+ ],
+ "faits": [
+  {
+   "url": "https://www.notre-environnement.gouv.fr/rapport-sur-l-etat-de-l-environnement/informations/indicateurs-snml/article/enjeux-humains-en-zones-de-submersion-marine-et-dans-les-secteurs-en-erosion",
+   "citation": "on entend une inondation temporaire de la zone côtière par la mer dans des conditions météorologiques et marégraphiques sévères"
+  },
+  {
+   "url": "https://www.notre-environnement.gouv.fr/rapport-sur-l-etat-de-l-environnement/informations/indicateurs-snml/article/enjeux-humains-en-zones-de-submersion-marine-et-dans-les-secteurs-en-erosion",
+   "citation": "survient quand le niveau de la mer dépasse la cote des ouvrages de protection ou des terrains en bord de mer, lorsque la mer crée des brèches et rompt les ouvrages ou les cordons naturels"
+  },
+  {
+   "url": "https://www.notre-environnement.gouv.fr/rapport-sur-l-etat-de-l-environnement/informations/indicateurs-snml/article/enjeux-humains-en-zones-de-submersion-marine-et-dans-les-secteurs-en-erosion",
+   "citation": "est un phénomène naturel qui se traduit par le recul de la position du rivage"
+  },
+  {
+   "url": "https://www.notre-environnement.gouv.fr/rapport-sur-l-etat-de-l-environnement/informations/indicateurs-snml/article/enjeux-humains-en-zones-de-submersion-marine-et-dans-les-secteurs-en-erosion",
+   "citation": "l’EPRI a défini deux enveloppes approchées des inondations potentielles (EAIP)"
+  },
+  {
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-risques-naturels-2023/15-exposition-aux-submersions-marines.php",
+   "citation": "Un peu moins de 72 000 établissements professionnels se situent dans l'EAIP par submersion marine"
+  },
+  {
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-risques-naturels-2023/15-exposition-aux-submersions-marines.php",
+   "citation": "Nouvelle-Aquitaine (26 %), les Hauts-de-France (22 %) et la Normandie (17 %)"
+  },
+  {
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-risques-naturels-2023/15-exposition-aux-submersions-marines.php",
+   "citation": "Nombre d'établissements professionnels présents dans l'emprise de l'EAIP par submersion marine en 2022"
+  },
+  {
+   "url": "https://www.cerema.fr/fr/actualites/evaluation-enjeux-exposes-au-recul-du-trait-cote-court-moyen",
+   "citation": "5 200 logements et 1 400 locaux d'activité pourraient être affectés par le recul du trait de côte"
+  },
+  {
+   "url": "https://www.cerema.fr/fr/actualites/evaluation-enjeux-exposes-au-recul-du-trait-cote-court-moyen",
+   "citation": "près de 20 % des côtes sont actuellement en recul, soit environ 900 km"
+  },
+  {
+   "url": "https://www.cerema.fr/system/files/documents/2023/12/guide_de_la_gestion_des_risques_littoraux_volet_2_print_1.pdf",
+   "citation": "celle-ci peut durer quelques heures comme quelques jours"
+  },
+  {
+   "url": "https://www.cerema.fr/system/files/documents/2023/12/guide_de_la_gestion_des_risques_littoraux_volet_2_print_1.pdf",
+   "citation": "un phénomène qui menace l’intégralité d’un enjeu sans retour à la normale"
+  },
+  {
+   "url": "https://www.cerema.fr/system/files/documents/2023/12/guide_de_la_gestion_des_risques_littoraux_volet_2_print_1.pdf",
+   "citation": "Il s’agit soit d’une vitesse instantanée (mesurée lors d’un épisode de tempête par exemple)"
+  },
+  {
+   "url": "https://igedd.documentation.developpement-durable.gouv.fr/documents/Affaires-0011235/012532-01_rapport-publie.pdf",
+   "citation": "Contrairement à la submersion marine, il s’agit d’un phénomène progressif et irréversible"
+  },
+  {
+   "url": "https://igedd.documentation.developpement-durable.gouv.fr/documents/Affaires-0011235/012532-01_rapport-publie.pdf",
+   "citation": "la reconnaissance peut jouer pour des dégâts causés par une tempête d’intensité anormale, ayant entraîné par exemple une submersion marine"
+  },
+  {
+   "url": "https://igedd.documentation.developpement-durable.gouv.fr/documents/Affaires-0011235/012532-01_rapport-publie.pdf",
+   "citation": "Elle ne le peut pas pour des biens détruits suite à l’érosion continue du littoral, sans événement spécifique"
+  },
+  {
+   "url": "https://igedd.documentation.developpement-durable.gouv.fr/documents/Affaires-0011235/012532-01_rapport-publie.pdf",
+   "citation": "susceptibles de fortement aggraver l’érosion des littoraux, entraînant un recul du trait de côte, érosion qui pourra à son tour favoriser la submersion marine"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/adaptation-territoires-aux-evolutions-du-littoral",
+   "citation": "les zones exposées au recul du trait de côte, aux échéances 30 et 100 ans"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/adaptation-territoires-aux-evolutions-du-littoral",
+   "citation": "l’établissement par décret d’une liste des communes devant élaborer une carte locale d’exposition au recul du trait de côte"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/prevention-inondations",
+   "citation": "précise les règles générales d’interdiction et d’encadrement des constructions"
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18977",
+   "citation": "les vagues, les courants marins et les tempêtes, notamment, provoquent une usure progressive du littoral"
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18977",
+   "citation": "Le trait de côte est la limite entre la mer et la terre"
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18977",
+   "citation": "un aperçu des évolutions du trait de côte, grâce à des photographies aériennes"
+  }
+ ]
+}
