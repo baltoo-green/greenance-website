@@ -27,6 +27,7 @@ Built first for banks (credit analysts, risk management, ESG and compliance team
 - [ENCORE: the database behind sector-level nature risk scoring](https://greenance.fr/encore.html)
 
 ## Articles (French)
+- [PPRI, PPRN, PPRT : lire un plan de prévention des risques](https://greenance.fr/articles/ppri-pprn-pprt-plan-prevention-risques.html): Un plan de prévention des risques dit où l'on peut construire, et à quelles conditions. PPRI, PPRN, PPRT, zones rouge, bleue et blanche : le mode d'emploi.
 - [Submersion marine ou érosion côtière : quelle différence ?](https://greenance.fr/articles/submersion-marine-ou-erosion-cotiere.html): La submersion marine inonde la côte, puis l'eau se retire. L'érosion côtière emporte le terrain pour de bon. La différence en un schéma, un exemple, 8 sources.
 - [Pollution des sols : BASOL, CASIAS et SIS, qui dit quoi ?](https://greenance.fr/articles/pollution-sols-basol-casias-sis.html): CASIAS garde la mémoire des anciennes activités. BASOL suit les pollutions suspectées ou avérées. Le SIS impose une étude du sol avant de construire un projet.
 - [Évaluer le risque nature d'une entreprise emprunteuse](https://greenance.fr/articles/evaluer-risque-nature-entreprise-emprunteuse.html): Du numéro SIREN à la question au client : 5 étapes pour évaluer le risque nature d'une entreprise emprunteuse, avec un exemple et des sources publiques.

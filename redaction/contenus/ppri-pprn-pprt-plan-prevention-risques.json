@@ -1,0 +1,279 @@
+{
+ "sujet": "lot-1/13",
+ "slug": "ppri-pprn-pprt-plan-prevention-risques",
+ "date": "2026-12-27",
+ "expression": "plan de prévention des risques",
+ "rubrique": "Risques",
+ "title": "PPRI, PPRN, PPRT : lire un plan de prévention des risques",
+ "h1": "PPRI, PPRN, PPRT : lire un plan de prévention des risques",
+ "description": "Un plan de prévention des risques dit où l'on peut construire, et à quelles conditions. PPRI, PPRN, PPRT, zones rouge, bleue et blanche : le mode d'emploi.",
+ "reponse": "Un <strong>plan de prévention des risques</strong> est une carte et un règlement, approuvés par le préfet. Il dit où l'on peut construire, et à quelles conditions. Le <strong>PPRN</strong> traite les risques naturels, le <strong>PPRI</strong> l'inondation, le <strong>PPRT</strong> les accidents industriels.",
+ "schema": {
+  "type": "schema",
+  "titre": "Trois couleurs, trois réponses",
+  "svg": [
+   "<svg viewBox=\"0 0 620 340\" role=\"img\" aria-label=\"Carte vue de dessus : la zone rouge borde la rivière, la zone bleue vient ensuite, la zone blanche est la plus loin. L’usine et son extension sont en zone bleue\" xmlns=\"http://www.w3.org/2000/svg\"><title>Carte vue de dessus : la zone rouge borde la rivière, la zone bleue vient ensuite, la zone blanche est la plus loin. L’usine et son extension sont en zone bleue</title><rect x=\"0\" y=\"0\" width=\"620\" height=\"340\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#CFDDD3\" stroke-width=\"2\"/><path d=\"M0 296q38.75 -12 77.5 0t77.5 0t77.5 0t77.5 0t77.5 0t77.5 0t77.5 0t77.5 0V326Q620 340 606 340H14Q0 340 0 326Z\" fill=\"#9CC4E4\"/><path d=\"M0 206q38.75 -12 77.5 0t77.5 0t77.5 0t77.5 0t77.5 0t77.5 0t77.5 0t77.5 0V296q-38.75 12 -77.5 0t-77.5 0t-77.5 0t-77.5 0t-77.5 0t-77.5 0t-77.5 0t-77.5 0Z\" fill=\"#F0B7A8\"/><path d=\"M0 96q38.75 -12 77.5 0t77.5 0t77.5 0t77.5 0t77.5 0t77.5 0t77.5 0t77.5 0V206q-38.75 12 -77.5 0t-77.5 0t-77.5 0t-77.5 0t-77.5 0t-77.5 0t-77.5 0t-77.5 0Z\" fill=\"#CFE3F2\"/><text x=\"24\" y=\"40\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#1A1A1A\">Zone blanche</text><text x=\"24\" y=\"64\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"500\" fill=\"#374151\">Constructible : risque négligeable</text><text x=\"24\" y=\"140\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#1A1A1A\">Zone bleue</text><text x=\"24\" y=\"164\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"500\" fill=\"#374151\">Constructible sous conditions</text><text x=\"24\" y=\"242\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#1A1A1A\">Zone rouge</text><text x=\"24\" y=\"266\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"500\" fill=\"#374151\">Inconstructible, sauf exceptions</text><text x=\"24\" y=\"325\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#2C5F88\">La rivière</text><rect x=\"372\" y=\"124\" width=\"104\" height=\"58\" fill=\"#F4F8F5\" stroke=\"#4B5563\" stroke-width=\"2\"/><text x=\"424\" y=\"158\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1A1A1A\">Usine</text><rect x=\"476\" y=\"124\" width=\"104\" height=\"58\" fill=\"#FFFFFF\" stroke=\"#D98A2B\" stroke-width=\"3\" stroke-dasharray=\"7 5\"/><text x=\"528\" y=\"158\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#8A4F0C\">Extension</text></svg>"
+  ],
+  "legende": "Carte imaginée d'un plan inondation. Couleurs et sous-zones changent d'un plan à l'autre. D'après <a href=\"https://www.gard.gouv.fr/contenu/telechargement/4485/28348/file/Plaquette_LR_cle72923c.pdf\" target=\"_blank\" rel=\"noopener\">la DIREN Languedoc-Roussillon</a> et <a href=\"https://www.drome.gouv.fr/contenu/telechargement/4664/54268/file/Sederon_1__cle7515fc.pdf\" target=\"_blank\" rel=\"noopener\">un plan de la Drôme</a>."
+ },
+ "blocs": [
+  {
+   "type": "h2",
+   "texte": "Trois sigles, deux familles"
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "",
+    "PPRN, dont PPRI",
+    "PPRT"
+   ],
+   "lignes": [
+    [
+     "Le danger",
+     "Naturel : inondation, mouvement de terrain, feu de forêt",
+     "Industriel : un accident dans un site Seveso seuil haut"
+    ],
+    [
+     "Ce que le plan limite",
+     "Les constructions nouvelles et existantes",
+     "Les constructions nouvelles et les extensions"
+    ],
+    [
+     "Le cas extrême",
+     "Une zone inconstructible",
+     "Une expropriation, là où le risque est très fort"
+    ]
+   ]
+  },
+  {
+   "type": "deux",
+   "gauche": [
+    {
+     "type": "exemple",
+     "titre": "L'exemple de l'extension en zone bleue",
+     "textes": [
+      "Une usine imaginée veut agrandir son atelier. Le terrain est en zone bleue. Le projet n'est pas interdit, mais le règlement fixe ses conditions.",
+      "Dans un <a href=\"https://www.gironde.gouv.fr/sites/default/files/contenu/telechargement/66791/497689/file/PPRI_Bordeaux_B%c3%a8gles_R%c3%a8glement_04-2023.pdf\" target=\"_blank\" rel=\"noopener\">projet de plan pour l’agglomération bordelaise</a> (2023), les extensions d'activité sont admises en zone bleue. Le plancher des ateliers où l'on travaille doit dépasser une hauteur fixée par le plan. <strong>La couleur ne suffit donc pas : il faut lire le règlement.</strong>"
+     ]
+    }
+   ],
+   "droite": [
+    {
+     "type": "schema",
+     "titre": "Inondation : peu de communes, beaucoup d'habitants",
+     "svg": [
+      "<svg viewBox=\"0 0 620 150\" role=\"img\" aria-label=\"Territoires inondables en 2023 : 34,7 % des communes ont un plan, mais 74,3 % des habitants sont couverts\" xmlns=\"http://www.w3.org/2000/svg\"><title>Territoires inondables en 2023 : 34,7 % des communes ont un plan, mais 74,3 % des habitants sont couverts</title><text x=\"0\" y=\"20\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1A1A1A\">Communes qui ont un plan</text><rect x=\"0\" y=\"32\" width=\"180.4\" height=\"28\" rx=\"6\" fill=\"#3B7FB5\"/><text x=\"190.4\" y=\"52\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#1A1A1A\">34,7 %</text><text x=\"0\" y=\"96\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1A1A1A\">Habitants couverts par un plan</text><rect x=\"0\" y=\"108\" width=\"386.4\" height=\"28\" rx=\"6\" fill=\"#5A9E6F\"/><text x=\"396.4\" y=\"128\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#1A1A1A\">74,3 %</text></svg>"
+     ],
+     "legende": "France métropolitaine, 2023, dans les zones potentiellement inondables (contour approché). Plans inondation ou multirisques. Source : <a href=\"https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-risques-naturels/16-prevention-des-inondations\" target=\"_blank\" rel=\"noopener\">SDES, Chiffres clés des risques naturels</a>."
+    }
+   ]
+  },
+  {
+   "type": "deux",
+   "gauche": [
+    {
+     "type": "h2",
+     "texte": "Et pour une usine ?"
+    },
+    {
+     "type": "p",
+     "texte": "Lisez dans cet ordre : la carte de zonage, puis le règlement de la zone. Le plan se consulte en mairie. Géorisques publie aussi les plans naturels (<a href=\"https://www.ecologie.gouv.fr/politiques-publiques/prevention-risques-naturels\" target=\"_blank\" rel=\"noopener\">ministère</a>)."
+    },
+    {
+     "type": "p",
+     "texte": "Un bâtiment existant peut être concerné. Un plan inondation peut imposer des travaux, si leur coût ne dépasse pas 10 % de la valeur du bien (<a href=\"https://www.gard.gouv.fr/contenu/telechargement/4485/28348/file/Plaquette_LR_cle72923c.pdf\" target=\"_blank\" rel=\"noopener\">DIREN, 2008</a>)."
+    },
+    {
+     "type": "p",
+     "texte": "Près d'un site Seveso, c'est différent. Depuis la réforme d'octobre 2015, les PPRT n'imposent plus de travaux aux locaux d'activité. Le préfet informe l'entreprise du danger, et elle doit protéger les personnes (<a href=\"https://aida.ineris.fr/inspection-icpe/plans-prevention-risques-technologiques-pprt/page-daccueil-pprt\" target=\"_blank\" rel=\"noopener\">Ineris</a>)."
+    }
+   ],
+   "droite": [
+    {
+     "type": "h2",
+     "texte": "Ce que cela change pour un prêteur"
+    },
+    {
+     "type": "liste",
+     "items": [
+      "<strong>Le projet financé est-il permis ?</strong> Une extension prévue en zone rouge peut être refusée.",
+      "<strong>Le budget est-il complet ?</strong> Plancher surélevé ou travaux imposés s'ajoutent au devis.",
+      "<strong>Le bien se revendra-t-il ?</strong> Le vendeur doit joindre un état des risques. Ce document dit si des travaux sont prescrits et s'ils sont faits (<a href=\"https://www.service-public.gouv.fr/particuliers/vosdroits/F12239\" target=\"_blank\" rel=\"noopener\">Service Public</a>)."
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Une absence de plan ne veut pas dire une absence de risque. Le danger se lit site par site : c'est le principe de notre <a href=\"/methodologie.html\">méthodologie</a>."
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Quelle est la différence entre un PPRI et un PPRN ?",
+   "r": "Le PPRI est un PPRN consacré à l'inondation. D'autres PPRN traitent les mouvements de terrain ou les feux de forêt. Un même plan peut couvrir plusieurs risques (<a href=\"https://www.gard.gouv.fr/contenu/telechargement/4485/28348/file/Plaquette_LR_cle72923c.pdf\" target=\"_blank\" rel=\"noopener\">DIREN Languedoc-Roussillon</a>)."
+  },
+  {
+   "q": "Peut-on construire en zone rouge ?",
+   "r": "En règle générale, non. Des exceptions existent, surtout pour les bâtiments déjà là. Le projet de plan bordelais de 2023 admet par exemple des extensions d'activité limitées en zone rouge urbanisée (<a href=\"https://www.gironde.gouv.fr/sites/default/files/contenu/telechargement/66791/497689/file/PPRI_Bordeaux_B%c3%a8gles_R%c3%a8glement_04-2023.pdf\" target=\"_blank\" rel=\"noopener\">préfecture de la Gironde</a>). Seul le règlement local fait foi."
+  },
+  {
+   "q": "Un plan de prévention des risques est-il obligatoire à respecter ?",
+   "r": "Oui. Une fois approuvé, le PPRN est annexé au plan local d'urbanisme comme servitude d'utilité publique : il s'impose aux projets (<a href=\"https://www.ecologie.gouv.fr/politiques-publiques/prevention-risques-naturels\" target=\"_blank\" rel=\"noopener\">ministère</a>)."
+  },
+  {
+   "q": "Que veut dire « délaissement » dans un PPRT ?",
+   "r": "C'est le droit, pour un propriétaire en zone de risque fort, de demander à la collectivité d'acheter son bien. Il a 6 ans pour le faire, une fois le financement en place (<a href=\"https://aida.ineris.fr/inspection-icpe/plans-prevention-risques-technologiques-pprt/page-daccueil-pprt\" target=\"_blank\" rel=\"noopener\">Ineris</a>)."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Ministère de la Transition écologique, « Prévention des risques naturels »",
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/prevention-risques-naturels"
+  },
+  {
+   "nom": "DIREN Languedoc-Roussillon, « Le plan de prévention des risques inondation », novembre 2008",
+   "url": "https://www.gard.gouv.fr/contenu/telechargement/4485/28348/file/Plaquette_LR_cle72923c.pdf"
+  },
+  {
+   "nom": "Ineris, AIDA, « Plans de prévention des risques technologiques (PPRT) »",
+   "url": "https://aida.ineris.fr/inspection-icpe/plans-prevention-risques-technologiques-pprt/page-daccueil-pprt"
+  },
+  {
+   "nom": "SDES, Chiffres clés des risques naturels, « Prévention des inondations »",
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-risques-naturels/16-prevention-des-inondations"
+  },
+  {
+   "nom": "Préfecture de la Gironde, PPRI de l'agglomération bordelaise, règlement, dossier de concertation, avril 2023",
+   "url": "https://www.gironde.gouv.fr/sites/default/files/contenu/telechargement/66791/497689/file/PPRI_Bordeaux_B%c3%a8gles_R%c3%a8glement_04-2023.pdf"
+  },
+  {
+   "nom": "Préfecture de la Drôme, plan de prévention des risques naturels de Séderon, règlement, mars 2002",
+   "url": "https://www.drome.gouv.fr/contenu/telechargement/4664/54268/file/Sederon_1__cle7515fc.pdf"
+  },
+  {
+   "nom": "Service Public, « État des risques »",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12239"
+  }
+ ],
+ "voir_aussi": [
+  "/methodologie.html",
+  "/glossaire.html",
+  "/encore.html"
+ ],
+ "faits": [
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/prevention-risques-naturels",
+   "citation": "identifiant des zones inconstructibles, constructibles sous réserve d’aménagements particuliers ou constructibles"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/prevention-risques-naturels",
+   "citation": "Un règlement décrivant les contraintes constructives et/ou d’urbanisme à respecter dans chaque zone"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/prevention-risques-naturels",
+   "citation": "est annexé, après enquête publique et approbation, au Plan Local d’Urbanisme (PLU) en tant que servitude d’utilité publique"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/prevention-risques-naturels",
+   "citation": "Les réglementations s’appliquent tant aux futures constructions qu’aux constructions existantes"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/prevention-risques-naturels",
+   "citation": "Plusieurs documents sont consultables en mairie"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/prevention-risques-naturels",
+   "citation": "les cartes d’aléa et les PPRN"
+  },
+  {
+   "url": "https://www.gard.gouv.fr/contenu/telechargement/4485/28348/file/Plaquette_LR_cle72923c.pdf",
+   "citation": "des zones bleues constructibles sous condition et des zones rouges inconstructibles"
+  },
+  {
+   "url": "https://www.gard.gouv.fr/contenu/telechargement/4485/28348/file/Plaquette_LR_cle72923c.pdf",
+   "citation": "Plan de Prévention des Risques Naturels, dont le PPRi est la déclinaison inondation"
+  },
+  {
+   "url": "https://www.gard.gouv.fr/contenu/telechargement/4485/28348/file/Plaquette_LR_cle72923c.pdf",
+   "citation": "Ces mesures ne sont obligatoires que si leur coût ne dépasse pas 10 % de la valeur vénale du bien"
+  },
+  {
+   "url": "https://www.gard.gouv.fr/contenu/telechargement/4485/28348/file/Plaquette_LR_cle72923c.pdf",
+   "citation": "La charte graphique varie d'un département à l'autre"
+  },
+  {
+   "url": "https://www.gard.gouv.fr/contenu/telechargement/4485/28348/file/Plaquette_LR_cle72923c.pdf",
+   "citation": "incendies de forêt, mouvements de terrain"
+  },
+  {
+   "url": "https://www.gard.gouv.fr/contenu/telechargement/4485/28348/file/Plaquette_LR_cle72923c.pdf",
+   "citation": "un PPR multirisques"
+  },
+  {
+   "url": "https://aida.ineris.fr/inspection-icpe/plans-prevention-risques-technologiques-pprt/page-daccueil-pprt",
+   "citation": "présentes et futures s’installant à proximité des sites Seveso seuil haut"
+  },
+  {
+   "url": "https://aida.ineris.fr/inspection-icpe/plans-prevention-risques-technologiques-pprt/page-daccueil-pprt",
+   "citation": "les constructions nouvelles et l’extension des constructions existantes, ou les subordonner au respect de prescriptions"
+  },
+  {
+   "url": "https://aida.ineris.fr/inspection-icpe/plans-prevention-risques-technologiques-pprt/page-daccueil-pprt",
+   "citation": "les PPRT peuvent définir des zones d’expropriation (risque très fort) et de délaissement (risque fort)"
+  },
+  {
+   "url": "https://aida.ineris.fr/inspection-icpe/plans-prevention-risques-technologiques-pprt/page-daccueil-pprt",
+   "citation": "ont un délai de 6 ans à compter de la signature de la convention de financement"
+  },
+  {
+   "url": "https://aida.ineris.fr/inspection-icpe/plans-prevention-risques-technologiques-pprt/page-daccueil-pprt",
+   "citation": "Depuis la publication de l’ordonnance du 22 octobre 2015, les PPRT ne prévoient plus de prescription de travaux pour les biens autres que les logements"
+  },
+  {
+   "url": "https://aida.ineris.fr/inspection-icpe/plans-prevention-risques-technologiques-pprt/page-daccueil-pprt",
+   "citation": "le préfet devra informer leurs propriétaires ou gestionnaires"
+  },
+  {
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-risques-naturels/16-prevention-des-inondations",
+   "citation": "34,7 % des communes de France métropolitaine ayant au moins un habitant résidant dans une des EAIP sont dotées d'un plan de prévention des risques"
+  },
+  {
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-risques-naturels/16-prevention-des-inondations",
+   "citation": "74,3 % de la population résidant dans au moins une des EAIP en France métropolitaine est couverte par un plan de prévention des risques"
+  },
+  {
+   "url": "https://www.gironde.gouv.fr/sites/default/files/contenu/telechargement/66791/497689/file/PPRI_Bordeaux_B%c3%a8gles_R%c3%a8glement_04-2023.pdf",
+   "citation": "Le développement n’est pas interdit mais réglementé afin de tenir compte du risque"
+  },
+  {
+   "url": "https://www.gironde.gouv.fr/sites/default/files/contenu/telechargement/66791/497689/file/PPRI_Bordeaux_B%c3%a8gles_R%c3%a8glement_04-2023.pdf",
+   "citation": "quel que soit le type d’activité"
+  },
+  {
+   "url": "https://www.gironde.gouv.fr/sites/default/files/contenu/telechargement/66791/497689/file/PPRI_Bordeaux_B%c3%a8gles_R%c3%a8glement_04-2023.pdf",
+   "citation": "Ainsi, dans cette zone, l’inconstructibilité reste la règle générale"
+  },
+  {
+   "url": "https://www.gironde.gouv.fr/sites/default/files/contenu/telechargement/66791/497689/file/PPRI_Bordeaux_B%c3%a8gles_R%c3%a8glement_04-2023.pdf",
+   "citation": "Les extensions* devront être limitées et proportionnées selon la nature et le type d’activité"
+  },
+  {
+   "url": "https://www.gironde.gouv.fr/sites/default/files/contenu/telechargement/66791/497689/file/PPRI_Bordeaux_B%c3%a8gles_R%c3%a8glement_04-2023.pdf",
+   "citation": "il s’agit du plancher des pièces dans lesquelles sont exercées les diverses activités professionnelles"
+  },
+  {
+   "url": "https://www.drome.gouv.fr/contenu/telechargement/4664/54268/file/Sederon_1__cle7515fc.pdf",
+   "citation": "dommages éventuels étant estimés négligeables"
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12239",
+   "citation": "indiquant si des travaux sont prescrits par ce règlement pour ce bien et s'ils ont été réalisés"
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12239",
+   "citation": "Le vendeur a l'obligation de fournir au futur acquéreur un état des risques"
+  }
+ ]
+}
