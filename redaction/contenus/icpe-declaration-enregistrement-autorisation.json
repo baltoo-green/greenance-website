@@ -1,0 +1,319 @@
+{
+ "sujet": "lot-1/14",
+ "slug": "icpe-declaration-enregistrement-autorisation",
+ "date": "2026-12-28",
+ "expression": "icpe",
+ "rubrique": "Réglementation",
+ "title": "ICPE : déclaration, enregistrement ou autorisation ?",
+ "h1": "ICPE : déclaration, enregistrement ou autorisation ?",
+ "description": "Une ICPE est un site classé selon le danger qu'il présente. Déclaration, enregistrement, autorisation : les trois régimes, leurs seuils et un exemple concret.",
+ "reponse": "Une <strong>ICPE</strong> est une installation classée : son activité peut nuire aux voisins ou à l'environnement. Plus le risque est grand, plus la démarche est lourde. Risque faible : <strong>déclaration</strong>. Risque modéré : <strong>enregistrement</strong>. Risque élevé : <strong>autorisation</strong>.",
+ "schema": {
+  "type": "schema",
+  "titre": "Trois marches selon la taille : le cas d'un entrepôt",
+  "svg": [
+   "<svg viewBox=\"0 0 620 312\" role=\"img\" aria-label=\"Trois marches selon le volume d’un entrepôt, en mètres cubes : déclaration de 5 000 à 50 000, enregistrement de 50 000 à 900 000, autorisation à partir de 900 000\" xmlns=\"http://www.w3.org/2000/svg\"><title>Trois marches selon le volume d’un entrepôt, en mètres cubes : déclaration de 5 000 à 50 000, enregistrement de 50 000 à 900 000, autorisation à partir de 900 000</title><text x=\"0\" y=\"24\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#4B5563\">Volume d’un entrepôt, en mètres cubes</text><rect x=\"0\" y=\"210\" width=\"200\" height=\"100\" rx=\"8\" fill=\"#F4F8F5\" stroke=\"#CFDDD3\" stroke-width=\"1.5\"/><rect x=\"0\" y=\"210\" width=\"200\" height=\"10\" rx=\"5\" fill=\"#5A9E6F\"/><text x=\"100\" y=\"248\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#1A1A1A\">Déclaration</text><text x=\"100\" y=\"274\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"500\" fill=\"#374151\">de 5 000</text><text x=\"100\" y=\"295\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"500\" fill=\"#374151\">à 50 000</text><rect x=\"210\" y=\"140\" width=\"200\" height=\"170\" rx=\"8\" fill=\"#F4F8F5\" stroke=\"#CFDDD3\" stroke-width=\"1.5\"/><rect x=\"210\" y=\"140\" width=\"200\" height=\"10\" rx=\"5\" fill=\"#3B7FB5\"/><text x=\"310\" y=\"178\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#1A1A1A\">Enregistrement</text><text x=\"310\" y=\"204\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"500\" fill=\"#374151\">de 50 000</text><text x=\"310\" y=\"225\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"500\" fill=\"#374151\">à 900 000</text><rect x=\"420\" y=\"70\" width=\"200\" height=\"240\" rx=\"8\" fill=\"#F4F8F5\" stroke=\"#CFDDD3\" stroke-width=\"1.5\"/><rect x=\"420\" y=\"70\" width=\"200\" height=\"10\" rx=\"5\" fill=\"#D98A2B\"/><text x=\"520\" y=\"108\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#1A1A1A\">Autorisation</text><text x=\"520\" y=\"134\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"500\" fill=\"#374151\">900 000</text><text x=\"520\" y=\"155\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"500\" fill=\"#374151\">et plus</text></svg>"
+  ],
+  "legende": "Entrepôts couverts de plus de 500 tonnes de produits combustibles, cas général. Certains projets passent en autorisation sous 900 000. Source : <a href=\"https://aida.ineris.fr/reglementation/1510-stockage-matieres-produits-substances-combustibles-entrepots-couverts\" target=\"_blank\" rel=\"noopener\">Ineris, rubrique 1510</a>."
+ },
+ "blocs": [
+  {
+   "type": "h2",
+   "texte": "Trois régimes, trois démarches"
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "",
+    "Déclaration",
+    "Enregistrement",
+    "Autorisation"
+   ],
+   "lignes": [
+    [
+     "Le risque",
+     "Faible",
+     "Modéré et bien connu",
+     "Élevé"
+    ],
+    [
+     "Le dossier",
+     "Un formulaire en ligne",
+     "Une demande, avec avis du public",
+     "Une étude de dangers et une étude des effets sur l'environnement, avec avis du public"
+    ],
+    [
+     "Le feu vert",
+     "15 jours après la preuve de dépôt, sauf avis contraire du préfet",
+     "La décision du préfet, en principe sous 5 mois",
+     "La décision du préfet, avec des conditions propres au site"
+    ]
+   ]
+  },
+  {
+   "type": "deux",
+   "gauche": [
+    {
+     "type": "exemple",
+     "titre": "L'exemple de la menuiserie qui s'agrandit",
+     "textes": [
+      "Une menuiserie imaginée fait tourner 150 kW de machines. Elle est en déclaration. Elle double son atelier et son parc de machines : 300 kW.",
+      "Pour le travail du bois, la surface ne compte pas. Le critère est la puissance des machines fixes qui peuvent tourner ensemble. Au-delà de 250 kW, il faut un enregistrement (<a href=\"https://aida.ineris.fr/reglementation/2410-travail-bois-materiaux-combustibles-analogues\" target=\"_blank\" rel=\"noopener\">Ineris, rubrique 2410</a>). <strong>L'agrandissement a changé le régime du site.</strong>"
+     ]
+    }
+   ],
+   "droite": [
+    {
+     "type": "schema",
+     "titre": "La déclaration, de loin la plus courante",
+     "svg": [
+      "<svg viewBox=\"0 0 620 228\" role=\"img\" aria-label=\"ICPE en France en 2025 : 18 370 sites en autorisation, 22 530 sites en enregistrement, 450 000 installations en déclaration\" xmlns=\"http://www.w3.org/2000/svg\"><title>ICPE en France en 2025 : 18 370 sites en autorisation, 22 530 sites en enregistrement, 450 000 installations en déclaration</title><text x=\"0\" y=\"20\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1A1A1A\">Autorisation</text><rect x=\"0\" y=\"32\" width=\"16.3\" height=\"28\" rx=\"6\" fill=\"#D98A2B\"/><text x=\"26.3\" y=\"52\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#1A1A1A\">18 370 sites</text><text x=\"0\" y=\"98\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1A1A1A\">Enregistrement</text><rect x=\"0\" y=\"110\" width=\"20.0\" height=\"28\" rx=\"6\" fill=\"#3B7FB5\"/><text x=\"30.0\" y=\"130\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#1A1A1A\">22 530 sites</text><text x=\"0\" y=\"176\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#1A1A1A\">Déclaration</text><rect x=\"0\" y=\"188\" width=\"400.0\" height=\"28\" rx=\"6\" fill=\"#5A9E6F\"/><text x=\"410.0\" y=\"208\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#1A1A1A\">450 000 installations</text></svg>"
+     ],
+     "legende": "France, 2025. Attention : des sites en haut, des installations en bas. Un site peut en compter plusieurs. Source : <a href=\"https://www.ecologie.gouv.fr/presse/cinquantenaire-loi-relative-aux-installations-classees-protection-lenvironnement-icpe\" target=\"_blank\" rel=\"noopener\">ministère de la Transition écologique, août 2026</a>. Le <a href=\"https://www.statistiques.developpement-durable.gouv.fr/industrie-et-environnement-en-france-etat-des-connaissances-en-2025?list-actu=true\" target=\"_blank\" rel=\"noopener\">SDES</a> compte, lui, 19 418 ICPE en autorisation en 2025."
+    }
+   ]
+  },
+  {
+   "type": "deux",
+   "gauche": [
+    {
+     "type": "h2",
+     "texte": "Et pour une usine ?"
+    },
+    {
+     "type": "p",
+     "texte": "Chaque activité a sa ligne dans une liste officielle, la nomenclature, avec ses propres seuils. Si un projet relève de plusieurs lignes, le régime le plus strict s'applique (<a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F33414\" target=\"_blank\" rel=\"noopener\">Service Public</a>)."
+    },
+    {
+     "type": "p",
+     "texte": "Toute modification doit être déclarée au préfet. Commencer sans attendre sa réponse expose à des travaux en plus, voire à un retour à l'état initial (<a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F39594\" target=\"_blank\" rel=\"noopener\">Service Public</a>)."
+    },
+    {
+     "type": "p",
+     "texte": "La donnée à consulter : la base <a href=\"https://www.georisques.gouv.fr/donnees/bases-de-donnees/installations-industrielles\" target=\"_blank\" rel=\"noopener\">Installations industrielles de Géorisques</a>. Elle couvre l'autorisation et l'enregistrement, pas la déclaration."
+    }
+   ],
+   "droite": [
+    {
+     "type": "h2",
+     "texte": "Ce que cela change pour un prêteur"
+    },
+    {
+     "type": "liste",
+     "items": [
+      "<strong>Le régime est-il encore le bon ?</strong> Un site qui a grandi a pu franchir un seuil. Comparez son activité réelle à son dossier.",
+      "<strong>Le calendrier tient-il ?</strong> Un projet qui change de régime attend une décision. Les recettes prévues attendent aussi.",
+      "<strong>Que coûtera la fermeture ?</strong> L'exploitant reste responsable de son site jusqu'à la fin d'activité, dépollution comprise (<a href=\"https://www.ecologie.gouv.fr/politiques-publiques/installations-classees-protection-lenvironnement\" target=\"_blank\" rel=\"noopener\">ministère</a>)."
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Le régime dit le danger que le site crée. Il ne dit pas ceux qu'il subit, comme une crue. Ceux-là se lisent site par site : c'est le principe de notre <a href=\"/methodologie.html\">méthodologie</a>."
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Comment savoir si une entreprise est une ICPE ?",
+   "r": "Cherchez le site dans la base de Géorisques. Elle recense les ICPE en autorisation ou en enregistrement (<a href=\"https://www.georisques.gouv.fr/donnees/bases-de-donnees/installations-industrielles\" target=\"_blank\" rel=\"noopener\">Géorisques</a>). Une absence ne prouve rien : le site peut être en déclaration. Demandez alors la preuve de dépôt à l'entreprise."
+  },
+  {
+   "q": "Quelle est la différence entre D et DC ?",
+   "r": "DC veut dire déclaration avec contrôle périodique. Un organisme agréé vient vérifier que le site respecte les règles (<a href=\"https://www.georisques.gouv.fr/risques/installations\" target=\"_blank\" rel=\"noopener\">Géorisques</a>)."
+  },
+  {
+   "q": "Que risque une entreprise sans enregistrement ni autorisation ?",
+   "r": "Pour une société, l'amende peut atteindre 375 000 €. Une personne physique risque aussi la prison. Quand seule la déclaration manque, l'amende de départ est de 7 500 € (<a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F33414\" target=\"_blank\" rel=\"noopener\">Service Public</a>)."
+  },
+  {
+   "q": "Que se passe-t-il sous le seuil de déclaration ?",
+   "r": "L'installation est dite « non classée ». Elle relève alors de la police du maire (<a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F33414\" target=\"_blank\" rel=\"noopener\">Service Public</a>)."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Service Public Entreprendre, « Installations classées pour la protection de l'environnement (ICPE) », vérifié le 3 août 2026",
+   "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F33414"
+  },
+  {
+   "nom": "Service Public Entreprendre, fiche sur la modification d'une ICPE, vérifiée le 5 mars 2026",
+   "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F39594"
+  },
+  {
+   "nom": "Ministère de la Transition écologique, page sur les installations classées",
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/installations-classees-protection-lenvironnement"
+  },
+  {
+   "nom": "Ministère de la Transition écologique, « Cinquantenaire de la loi ICPE », août 2026",
+   "url": "https://www.ecologie.gouv.fr/presse/cinquantenaire-loi-relative-aux-installations-classees-protection-lenvironnement-icpe"
+  },
+  {
+   "nom": "Ineris, AIDA, rubrique 1510 : entrepôts couverts",
+   "url": "https://aida.ineris.fr/reglementation/1510-stockage-matieres-produits-substances-combustibles-entrepots-couverts"
+  },
+  {
+   "nom": "Ineris, AIDA, rubrique 2410 : travail du bois",
+   "url": "https://aida.ineris.fr/reglementation/2410-travail-bois-materiaux-combustibles-analogues"
+  },
+  {
+   "nom": "Géorisques, base « Installations industrielles »",
+   "url": "https://www.georisques.gouv.fr/donnees/bases-de-donnees/installations-industrielles"
+  },
+  {
+   "nom": "Géorisques, « Les installations classées pour la protection de l'environnement »",
+   "url": "https://www.georisques.gouv.fr/risques/installations"
+  },
+  {
+   "nom": "SDES, « Industrie et environnement en France : état des connaissances en 2025 »",
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/industrie-et-environnement-en-france-etat-des-connaissances-en-2025?list-actu=true"
+  }
+ ],
+ "voir_aussi": [
+  "/methodologie.html",
+  "/glossaire.html",
+  "/encore.html"
+ ],
+ "faits": [
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/installations-classees-protection-lenvironnement",
+   "citation": "Le régime de déclaration (risques faibles)"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/installations-classees-protection-lenvironnement",
+   "citation": "Le régime d’enregistrement (risques modérés)"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/installations-classees-protection-lenvironnement",
+   "citation": "Le régime d’autorisation (risques élevés)"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/installations-classees-protection-lenvironnement",
+   "citation": "dont les risques sont connus et peuvent être encadrés par des prescriptions génériques"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/installations-classees-protection-lenvironnement",
+   "citation": "une étude de dangers visant à évaluer les risques technologiques"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/installations-classees-protection-lenvironnement",
+   "citation": "une étude d’incidence ou une étude d’impact"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/installations-classees-protection-lenvironnement",
+   "citation": "Tout comme le régime d’enregistrement, le public et les conseils municipaux concernés sont consultés au cours de la procédure"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/installations-classees-protection-lenvironnement",
+   "citation": "le préfet de département peut autoriser l’installation sous conditions spécifiques"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/installations-classees-protection-lenvironnement",
+   "citation": "L’exploitant reste néanmoins responsable de ses installations depuis sa création jusqu’à une éventuelle cessation d’activité (incluant la réhabilitation des éventuelles pollutions)"
+  },
+  {
+   "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F33414",
+   "citation": "c'est le régime le plus contraignant qui s'applique : autorisation, puis enregistrement, puis déclaration"
+  },
+  {
+   "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F33414",
+   "citation": "le déclarant peut mettre en service et exploiter l'installation 15 jours après la délivrance de la preuve de dépôt"
+  },
+  {
+   "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F33414",
+   "citation": "Le préfet statue dans un délai de 5 mois à compter de la réception du dossier complet et régulier"
+  },
+  {
+   "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F33414",
+   "citation": "est puni d' un an d'emprisonnement et de 75 000 € d'amende"
+  },
+  {
+   "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F33414",
+   "citation": "ou 375 000 € d'amende"
+  },
+  {
+   "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F33414",
+   "citation": "l'exploitation en absence de déclaration est punie de 1 500 € d'amende (personne physique) ou 7 500 € d'amende (personne morale)"
+  },
+  {
+   "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F33414",
+   "citation": "En dessous du seuil de la déclaration, l'installation est dite « Non Classée (NC) »"
+  },
+  {
+   "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F33414",
+   "citation": "Elle est soumise à la police du maire"
+  },
+  {
+   "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F39594",
+   "citation": "doit être déclarée au préfet par l’exploitant"
+  },
+  {
+   "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F39594",
+   "citation": "Mettre en oeuvre les modifications sans attendre le retour du service instructeur vous expose au risque de devoir faire des travaux complémentaire, voire de devoir revenir à l'était initial"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/presse/cinquantenaire-loi-relative-aux-installations-classees-protection-lenvironnement-icpe",
+   "citation": "18 370 sites soumis au régime d’autorisation (A)"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/presse/cinquantenaire-loi-relative-aux-installations-classees-protection-lenvironnement-icpe",
+   "citation": "22 530 sites soumis au régime d’enregistrement (E)"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/presse/cinquantenaire-loi-relative-aux-installations-classees-protection-lenvironnement-icpe",
+   "citation": "450 000 installations relevant du régime de déclaration (D)"
+  },
+  {
+   "url": "https://aida.ineris.fr/reglementation/1510-stockage-matieres-produits-substances-combustibles-entrepots-couverts",
+   "citation": "en quantité supérieure à 500 tonnes"
+  },
+  {
+   "url": "https://aida.ineris.fr/reglementation/1510-stockage-matieres-produits-substances-combustibles-entrepots-couverts",
+   "citation": "Entrant dans le champ de la colonne « évaluation environnementale systématique »"
+  },
+  {
+   "url": "https://aida.ineris.fr/reglementation/1510-stockage-matieres-produits-substances-combustibles-entrepots-couverts",
+   "citation": "Supérieur ou égal à 900 000 m ³"
+  },
+  {
+   "url": "https://aida.ineris.fr/reglementation/1510-stockage-matieres-produits-substances-combustibles-entrepots-couverts",
+   "citation": "Supérieur ou égal à 50 000 m ³ mais inférieur à 900 000 m ³"
+  },
+  {
+   "url": "https://aida.ineris.fr/reglementation/1510-stockage-matieres-produits-substances-combustibles-entrepots-couverts",
+   "citation": "Supérieur ou égal à 5 000 m ³ mais inférieur à 50 000 m ³"
+  },
+  {
+   "url": "https://aida.ineris.fr/reglementation/2410-travail-bois-materiaux-combustibles-analogues",
+   "citation": "La puissance maximum de l'ensemble des machines fixes pouvant concourir simultanément au fonctionnement de l'installation"
+  },
+  {
+   "url": "https://aida.ineris.fr/reglementation/2410-travail-bois-materiaux-combustibles-analogues",
+   "citation": "Supérieure à 250 kW. (E)"
+  },
+  {
+   "url": "https://aida.ineris.fr/reglementation/2410-travail-bois-materiaux-combustibles-analogues",
+   "citation": "Supérieure à 50 kW, mais inférieure ou égale à 250 kW (D)"
+  },
+  {
+   "url": "https://www.georisques.gouv.fr/donnees/bases-de-donnees/installations-industrielles",
+   "citation": "soumises à autorisation ou à enregistrement (en fonctionnement ou en cessation d'activité)"
+  },
+  {
+   "url": "https://www.georisques.gouv.fr/risques/installations",
+   "citation": "le régime de déclaration avec contrôle périodique (DC)"
+  },
+  {
+   "url": "https://www.georisques.gouv.fr/risques/installations",
+   "citation": "des contrôles périodiques effectués par des organismes agréés"
+  },
+  {
+   "url": "https://www.georisques.gouv.fr/risques/installations",
+   "citation": "si un établissement comporte plusieurs installations classées"
+  },
+  {
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/industrie-et-environnement-en-france-etat-des-connaissances-en-2025?list-actu=true",
+   "citation": "En 2025, la France compte 19 418 ICPE soumises au régime de l’autorisation"
+  }
+ ]
+}
