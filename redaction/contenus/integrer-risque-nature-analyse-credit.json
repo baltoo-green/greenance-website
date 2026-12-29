@@ -1,0 +1,262 @@
+{
+ "sujet": "lot-1/15",
+ "slug": "integrer-risque-nature-analyse-credit",
+ "date": "2026-12-29",
+ "expression": "analyse crédit esg",
+ "rubrique": "Analyse crédit",
+ "title": "Intégrer le risque nature dans l'analyse crédit",
+ "h1": "Intégrer le risque nature dans l'analyse crédit : où l'écrire dans le dossier",
+ "description": "Prévisions, note interne, garanties, suivi : les 4 endroits du dossier où le risque nature entre dans l'analyse crédit, avec un exemple avant et après.",
+ "reponse": "Le risque nature n'a pas besoin d'un dossier à part. Il entre à <strong>4 endroits</strong> du dossier de crédit : les prévisions, la note interne, les garanties et le suivi. À chaque fois, la question est la même : si l'eau, les sols ou le vivant se dégradent, <strong>le client peut-il encore rembourser ?</strong>",
+ "schema": {
+  "type": "schema",
+  "titre": "Un dossier, 4 endroits où écrire le risque",
+  "svg": [
+   "<svg viewBox=\"0 0 620 280\" role=\"img\" aria-label=\"Quatre endroits du dossier de crédit où écrire le risque nature : les prévisions, la note interne, les garanties, le suivi\" xmlns=\"http://www.w3.org/2000/svg\"><title>Quatre endroits du dossier de crédit où écrire le risque nature : les prévisions, la note interne, les garanties, le suivi</title><rect x=\"27\" y=\"35\" width=\"2\" height=\"210\" fill=\"#CFDDD3\"/><rect x=\"66\" y=\"6\" width=\"552\" height=\"58\" rx=\"14\" fill=\"#F4F8F5\"/><circle cx=\"28\" cy=\"35\" r=\"22\" fill=\"#3B7FB5\"/><text x=\"28\" y=\"42\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#FFFFFF\">1</text><text x=\"86\" y=\"31\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#1A1A1A\">Les prévisions</text><text x=\"86\" y=\"53\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"500\" fill=\"#4B5563\">Que perd l’usine si l’eau manque ?</text><rect x=\"66\" y=\"76\" width=\"552\" height=\"58\" rx=\"14\" fill=\"#F4F8F5\"/><circle cx=\"28\" cy=\"105\" r=\"22\" fill=\"#3B7FB5\"/><text x=\"28\" y=\"112\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#FFFFFF\">2</text><text x=\"86\" y=\"101\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#1A1A1A\">La note interne</text><text x=\"86\" y=\"123\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"500\" fill=\"#4B5563\">Ce risque peut-il gêner le remboursement ?</text><rect x=\"66\" y=\"146\" width=\"552\" height=\"58\" rx=\"14\" fill=\"#F4F8F5\"/><circle cx=\"28\" cy=\"175\" r=\"22\" fill=\"#5A9E6F\"/><text x=\"28\" y=\"182\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#FFFFFF\">3</text><text x=\"86\" y=\"171\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#1A1A1A\">Les garanties</text><text x=\"86\" y=\"193\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"500\" fill=\"#4B5563\">Le bien donné en gage est-il exposé ? Assuré ?</text><rect x=\"66\" y=\"216\" width=\"552\" height=\"58\" rx=\"14\" fill=\"#FBF1E4\"/><circle cx=\"28\" cy=\"245\" r=\"22\" fill=\"#D98A2B\"/><text x=\"28\" y=\"252\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#FFFFFF\">4</text><text x=\"86\" y=\"241\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#1A1A1A\">Le suivi</text><text x=\"86\" y=\"263\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"500\" fill=\"#4B5563\">Quel signal regarder chaque année ?</text></svg>"
+  ],
+  "legende": "Présentation simplifiée par Greenance, à partir des orientations de l'Autorité bancaire européenne (EBA). Source : <a href=\"https://www.eba.europa.eu/sites/default/files/2025-04/fb22982a-d69d-42cc-9d62-1023497ad58a/Guidelines%20on%20the%20management%20of%20ESG%20risks%20%28EBA%20GL%202025%2001%29_FR_COR.pdf\" target=\"_blank\" rel=\"noopener\">EBA/GL/2025/01, paragraphes 31, 32 et 79</a>."
+ },
+ "blocs": [
+  {
+   "type": "h2",
+   "texte": "Le même dossier, avant et après"
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "",
+    "Sans le risque nature",
+    "Avec le risque nature"
+   ],
+   "lignes": [
+    [
+     "Les prévisions",
+     "Les ventes suivent la tendance",
+     "Un scénario ajoute un été où l'eau est limitée"
+    ],
+    [
+     "La note interne",
+     "Les comptes et le secteur",
+     "On y ajoute le lieu des sites et les parades du client"
+    ],
+    [
+     "Les garanties",
+     "La valeur du bâtiment",
+     "On vérifie aussi son exposition et son assurance"
+    ]
+   ]
+  },
+  {
+   "type": "deux",
+   "gauche": [
+    {
+     "type": "exemple",
+     "titre": "L'exemple d'une teinturerie",
+     "textes": [
+      "Une ETI fictive teint des tissus et demande un prêt pour une nouvelle machine. <strong>Avant</strong>, le dossier dit : ventes stables, carnet rempli, usine donnée en gage.",
+      "<strong>Après</strong>, il ajoute 3 lignes. L'usine pompe dans une rivière souvent basse l'été. Sans eau, elle s'arrête. Son assurance ne couvre pas cet arrêt.",
+      "Le prêt n'est pas refusé pour autant. L'analyste sait maintenant quoi demander : une réserve d'eau, ou de l'eau recyclée ?"
+     ]
+    }
+   ],
+   "droite": [
+    {
+     "type": "schema",
+     "titre": "Les banques s'y mettent, à des degrés divers",
+     "svg": [
+      "<svg viewBox=\"0 0 620 236\" role=\"img\" aria-label=\"Banques sans aucune pratique en place : 25 % en 2022, 5 % fin 2024. Banques avec des pratiques avancées : 3 % en 2022, 56 % fin 2024\" xmlns=\"http://www.w3.org/2000/svg\"><title>Banques sans aucune pratique en place : 25 % en 2022, 5 % fin 2024. Banques avec des pratiques avancées : 3 % en 2022, 56 % fin 2024</title><text x=\"0\" y=\"22\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#1A1A1A\">Aucune pratique en place</text><text x=\"0\" y=\"55\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"500\" fill=\"#4B5563\">2022 :</text><rect x=\"84\" y=\"36\" width=\"190.0\" height=\"26\" rx=\"6\" fill=\"#A9B8AE\"/><text x=\"284.0\" y=\"55\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1A1A1A\">25 %</text><text x=\"0\" y=\"91\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"500\" fill=\"#4B5563\">fin 2024 :</text><rect x=\"84\" y=\"72\" width=\"38.0\" height=\"26\" rx=\"6\" fill=\"#3B7FB5\"/><text x=\"132.0\" y=\"91\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1A1A1A\">5 %</text><text x=\"0\" y=\"148\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#1A1A1A\">Pratiques les plus avancées</text><text x=\"0\" y=\"181\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"500\" fill=\"#4B5563\">2022 :</text><rect x=\"84\" y=\"162\" width=\"22.8\" height=\"26\" rx=\"6\" fill=\"#A9B8AE\"/><text x=\"116.8\" y=\"181\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1A1A1A\">3 %</text><text x=\"0\" y=\"217\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"500\" fill=\"#4B5563\">fin 2024 :</text><rect x=\"84\" y=\"198\" width=\"425.6\" height=\"26\" rx=\"6\" fill=\"#3B7FB5\"/><text x=\"519.6\" y=\"217\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1A1A1A\">56 %</text></svg>"
+     ],
+     "legende": "Part des banques selon leurs pratiques sur les risques climat et nature réunis. Banques suivies par la BCE. Une banque compte même si la pratique ne couvre qu'une partie de ses prêts. Les niveaux intermédiaires ne sont pas montrés. Source : <a href=\"https://www.bankingsupervision.europa.eu/ecb/pub/pdf/ssm.thematicreviewcercompendiumgoodpractices052026.en.pdf\" target=\"_blank\" rel=\"noopener\">BCE, mai 2026, page 3</a> (en anglais)."
+    }
+   ]
+  },
+  {
+   "type": "deux",
+   "gauche": [
+    {
+     "type": "h2",
+     "texte": "Et pour une usine ?"
+    },
+    {
+     "type": "p",
+     "texte": "Son exposition compte, ses parades aussi. Une banque citée par la BCE classe les usines de ses clients selon leur sensibilité au manque d'eau. Elle regarde aussi le recyclage de l'eau et l'usage de la pluie (<a href=\"https://www.bankingsupervision.europa.eu/ecb/pub/pdf/ssm.thematicreviewcercompendiumgoodpractices052026.en.pdf\" target=\"_blank\" rel=\"noopener\">BCE, page 152</a>)."
+    },
+    {
+     "type": "p",
+     "texte": "La donnée publique à consulter d'abord : VigiEau, le site des arrêtés de restriction d'eau. Les seuils sont fixés localement par les préfets (<a href=\"https://www.ecologie.gouv.fr/politiques-publiques/origine-gestion-secheresse\" target=\"_blank\" rel=\"noopener\">ministère de la Transition écologique</a>)."
+    }
+   ],
+   "droite": [
+    {
+     "type": "h2",
+     "texte": "Ce que cela change pour un prêteur"
+    },
+    {
+     "type": "liste",
+     "items": [
+      "<strong>Chiffrer l'arrêt.</strong> Une banque simule plusieurs mois de restriction d'eau. Elle mesure l'effet sur les ventes, les coûts, puis ses notes internes (<a href=\"https://www.bankingsupervision.europa.eu/ecb/pub/pdf/ssm.thematicreviewcercompendiumgoodpractices052026.en.pdf\" target=\"_blank\" rel=\"noopener\">BCE, page 152</a>).",
+      "<strong>Justifier la note.</strong> Dans une banque, un client très exposé et sans parade prouvée oblige à se demander s'il faut baisser la note (<a href=\"https://www.bankingsupervision.europa.eu/ecb/pub/pdf/ssm.thematicreviewcercompendiumgoodpractices052026.en.pdf\" target=\"_blank\" rel=\"noopener\">page 108</a>).",
+      "<strong>Garder une trace.</strong> Une donnée estimée est admise, si on l'écrit (<a href=\"https://www.eba.europa.eu/sites/default/files/2025-04/fb22982a-d69d-42cc-9d62-1023497ad58a/Guidelines%20on%20the%20management%20of%20ESG%20risks%20%28EBA%20GL%202025%2001%29_FR_COR.pdf\" target=\"_blank\" rel=\"noopener\">EBA, paragraphe 27</a>)."
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Tout part du lieu de chaque site : c'est le principe de notre <a href=\"/methodologie.html\">méthodologie</a>."
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Comment intégrer les critères ESG dans l'analyse crédit ?",
+   "r": "L'EBA demande d'en tenir compte dans l'évaluation du risque de défaut de l'emprunteur. Quand le risque est important, il doit aussi entrer dans les modèles de notation et dans la valeur des garanties (<a href=\"https://www.eba.europa.eu/sites/default/files/2025-04/fb22982a-d69d-42cc-9d62-1023497ad58a/Guidelines%20on%20the%20management%20of%20ESG%20risks%20%28EBA%20GL%202025%2001%29_FR_COR.pdf\" target=\"_blank\" rel=\"noopener\">paragraphe 31</a>)."
+  },
+  {
+   "q": "Le risque nature fait-il baisser la note interne d'un emprunteur ?",
+   "r": "Pas automatiquement. Dans une banque citée par la BCE, la question se pose quand le client est très exposé et ne peut pas prouver ses parades, comme une assurance (<a href=\"https://www.bankingsupervision.europa.eu/ecb/pub/pdf/ssm.thematicreviewcercompendiumgoodpractices052026.en.pdf\" target=\"_blank\" rel=\"noopener\">page 108</a>)."
+  },
+  {
+   "q": "Les banques sont-elles obligées de suivre les exemples de la BCE ?",
+   "r": "Non. La BCE précise que ces exemples n'ont pas de force obligatoire (<a href=\"https://www.bankingsupervision.europa.eu/ecb/pub/pdf/ssm.thematicreviewcercompendiumgoodpractices052026.en.pdf\" target=\"_blank\" rel=\"noopener\">page 5</a>). Les orientations de l'EBA, elles, s'appliquent aux petits établissements au plus tard à partir du 11 janvier 2027 (<a href=\"https://www.eba.europa.eu/sites/default/files/2025-04/fb22982a-d69d-42cc-9d62-1023497ad58a/Guidelines%20on%20the%20management%20of%20ESG%20risks%20%28EBA%20GL%202025%2001%29_FR_COR.pdf\" target=\"_blank\" rel=\"noopener\">paragraphe 10</a>)."
+  },
+  {
+   "q": "Que faire si le client est une PME sans données ?",
+   "r": "L'EBA admet le jugement d'experts, des données qualitatives et des approximations (<a href=\"https://www.eba.europa.eu/sites/default/files/2025-04/fb22982a-d69d-42cc-9d62-1023497ad58a/Guidelines%20on%20the%20management%20of%20ESG%20risks%20%28EBA%20GL%202025%2001%29_FR_COR.pdf\" target=\"_blank\" rel=\"noopener\">paragraphe 29</a>). Il faut noter ce qui est estimé, puis poser la question au client."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Autorité bancaire européenne (EBA), « Orientations en matière de gestion des risques ESG », EBA/GL/2025/01, version française",
+   "url": "https://www.eba.europa.eu/sites/default/files/2025-04/fb22982a-d69d-42cc-9d62-1023497ad58a/Guidelines%20on%20the%20management%20of%20ESG%20risks%20%28EBA%20GL%202025%2001%29_FR_COR.pdf"
+  },
+  {
+   "nom": "Banque centrale européenne (BCE), supervision bancaire, « Good practices for climate and nature risk management », mai 2026 (en anglais)",
+   "url": "https://www.bankingsupervision.europa.eu/ecb/pub/pdf/ssm.thematicreviewcercompendiumgoodpractices052026.en.pdf"
+  },
+  {
+   "nom": "Ministère de la Transition écologique, « Origine et gestion de la sécheresse »",
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/origine-gestion-secheresse"
+  }
+ ],
+ "voir_aussi": [
+  "/methodologie.html",
+  "/barometre-2026-risques-nature-analyse-credit.html",
+  "/reglementation-bce-2026.html"
+ ],
+ "faits": [
+  {
+   "url": "https://www.eba.europa.eu/sites/default/files/2025-04/fb22982a-d69d-42cc-9d62-1023497ad58a/Guidelines%20on%20the%20management%20of%20ESG%20risks%20%28EBA%20GL%202025%2001%29_FR_COR.pdf",
+   "citation": "soient pris en considération dans l’évaluation globale du risque de défaut d’un emprunteur",
+   "page": 11
+  },
+  {
+   "url": "https://www.eba.europa.eu/sites/default/files/2025-04/fb22982a-d69d-42cc-9d62-1023497ad58a/Guidelines%20on%20the%20management%20of%20ESG%20risks%20%28EBA%20GL%202025%2001%29_FR_COR.pdf",
+   "citation": "soient intégrés dans les indicateurs de risque et les modèles internes d’évaluation ou de notation du crédit, ainsi que dans la valorisation des sûretés",
+   "page": 12
+  },
+  {
+   "url": "https://www.eba.europa.eu/sites/default/files/2025-04/fb22982a-d69d-42cc-9d62-1023497ad58a/Guidelines%20on%20the%20management%20of%20ESG%20risks%20%28EBA%20GL%202025%2001%29_FR_COR.pdf",
+   "citation": "compte tenu de la situation géographique des principaux actifs des contreparties et des garants, ou de la sûreté physique adossée aux expositions",
+   "page": 12
+  },
+  {
+   "url": "https://www.eba.europa.eu/sites/default/files/2025-04/fb22982a-d69d-42cc-9d62-1023497ad58a/Guidelines%20on%20the%20management%20of%20ESG%20risks%20%28EBA%20GL%202025%2001%29_FR_COR.pdf",
+   "citation": "l’incidence de la perte de biodiversité, du stress hydrique ou de la pollution",
+   "page": 12
+  },
+  {
+   "url": "https://www.eba.europa.eu/sites/default/files/2025-04/fb22982a-d69d-42cc-9d62-1023497ad58a/Guidelines%20on%20the%20management%20of%20ESG%20risks%20%28EBA%20GL%202025%2001%29_FR_COR.pdf",
+   "citation": "tels que la couverture d’assurance privée ou publique",
+   "page": 12
+  },
+  {
+   "url": "https://www.eba.europa.eu/sites/default/files/2025-04/fb22982a-d69d-42cc-9d62-1023497ad58a/Guidelines%20on%20the%20management%20of%20ESG%20risks%20%28EBA%20GL%202025%2001%29_FR_COR.pdf",
+   "citation": "dans les examens de crédit réguliers pour les contreparties de taille moyenne et de grande taille",
+   "page": 25
+  },
+  {
+   "url": "https://www.eba.europa.eu/sites/default/files/2025-04/fb22982a-d69d-42cc-9d62-1023497ad58a/Guidelines%20on%20the%20management%20of%20ESG%20risks%20%28EBA%20GL%202025%2001%29_FR_COR.pdf",
+   "citation": "rectives et les documenter, notamment l’utilisation d’estimations ou d’approximations",
+   "page": 9
+  },
+  {
+   "url": "https://www.eba.europa.eu/sites/default/files/2025-04/fb22982a-d69d-42cc-9d62-1023497ad58a/Guidelines%20on%20the%20management%20of%20ESG%20risks%20%28EBA%20GL%202025%2001%29_FR_COR.pdf",
+   "citation": "utiliser le jugement d’experts, des données qualitatives, des évaluations au niveau du portefeuille et des approximations",
+   "page": 11
+  },
+  {
+   "url": "https://www.eba.europa.eu/sites/default/files/2025-04/fb22982a-d69d-42cc-9d62-1023497ad58a/Guidelines%20on%20the%20management%20of%20ESG%20risks%20%28EBA%20GL%202025%2001%29_FR_COR.pdf",
+   "citation": "s’appliquent aux établissements de petite taille et non complexes au plus tard à partir du 11 janvier 2027",
+   "page": 4
+  },
+  {
+   "url": "https://www.bankingsupervision.europa.eu/ecb/pub/pdf/ssm.thematicreviewcercompendiumgoodpractices052026.en.pdf",
+   "citation": "In 2022, 25% of institutions had no practices in place",
+   "page": 4
+  },
+  {
+   "url": "https://www.bankingsupervision.europa.eu/ecb/pub/pdf/ssm.thematicreviewcercompendiumgoodpractices052026.en.pdf",
+   "citation": "3% had leading practices in place for at least some exposures",
+   "page": 4
+  },
+  {
+   "url": "https://www.bankingsupervision.europa.eu/ecb/pub/pdf/ssm.thematicreviewcercompendiumgoodpractices052026.en.pdf",
+   "citation": "By the end of 2024, 5% of institutions had no practices in place",
+   "page": 4
+  },
+  {
+   "url": "https://www.bankingsupervision.europa.eu/ecb/pub/pdf/ssm.thematicreviewcercompendiumgoodpractices052026.en.pdf",
+   "citation": "56% had leading practices in place for at least some exposures",
+   "page": 4
+  },
+  {
+   "url": "https://www.bankingsupervision.europa.eu/ecb/pub/pdf/ssm.thematicreviewcercompendiumgoodpractices052026.en.pdf",
+   "citation": "even if that leading practice relates only to a subset of its exposures",
+   "page": 4
+  },
+  {
+   "url": "https://www.bankingsupervision.europa.eu/ecb/pub/pdf/ssm.thematicreviewcercompendiumgoodpractices052026.en.pdf",
+   "citation": "They have no legally binding effect",
+   "page": 6
+  },
+  {
+   "url": "https://www.bankingsupervision.europa.eu/ecb/pub/pdf/ssm.thematicreviewcercompendiumgoodpractices052026.en.pdf",
+   "citation": "is unable to evidence the existence of relevant mitigants, the local business unit must consider an override of the PD rating",
+   "page": 109
+  },
+  {
+   "url": "https://www.bankingsupervision.europa.eu/ecb/pub/pdf/ssm.thematicreviewcercompendiumgoodpractices052026.en.pdf",
+   "citation": "at the level of factories and production plants, accounting for the location of these assets, the technologies used and their sensitivity to water stress",
+   "page": 153
+  },
+  {
+   "url": "https://www.bankingsupervision.europa.eu/ecb/pub/pdf/ssm.thematicreviewcercompendiumgoodpractices052026.en.pdf",
+   "citation": "such as the recycling of water in the production process, the use of rainwater",
+   "page": 153
+  },
+  {
+   "url": "https://www.bankingsupervision.europa.eu/ecb/pub/pdf/ssm.thematicreviewcercompendiumgoodpractices052026.en.pdf",
+   "citation": "simulates a three-month water curtailment period, with associated stoppages in production",
+   "page": 153
+  },
+  {
+   "url": "https://www.bankingsupervision.europa.eu/ecb/pub/pdf/ssm.thematicreviewcercompendiumgoodpractices052026.en.pdf",
+   "citation": "It analyses how the shock to the firms’ turnover and costs affects internal ratings",
+   "page": 153
+  },
+  {
+   "url": "https://www.bankingsupervision.europa.eu/ecb/pub/pdf/ssm.thematicreviewcercompendiumgoodpractices052026.en.pdf",
+   "citation": "Insurance schemes (e.g. flood insurance, building insurance",
+   "page": 120
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/origine-gestion-secheresse",
+   "citation": "VigiEau : le site dédié aux arrêtés de restriction d’eau"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/origine-gestion-secheresse",
+   "citation": "Les seuils entraînant des mesures de restriction d’eau sont définis au niveau local par les préfets."
+  }
+ ],
+ "calculs": []
+}
