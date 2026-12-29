@@ -83,7 +83,7 @@
     },
     {
      "type": "p",
-     "texte": "La donnée publique à consulter d'abord : VigiEau, le site des arrêtés de restriction d'eau. Les seuils sont fixés localement par les préfets (<a href=\"https://www.ecologie.gouv.fr/politiques-publiques/origine-gestion-secheresse\" target=\"_blank\" rel=\"noopener\">ministère de la Transition écologique</a>)."
+     "texte": "La donnée publique à consulter d'abord : la BNPE, la base nationale des prélèvements d'eau. Elle donne les volumes pompés chaque année, par lieu et par usage. Les petits volumes y sont peu connus (<a href=\"https://hubeau.eaufrance.fr/page/api-prelevements-eau\" target=\"_blank\" rel=\"noopener\">Hub'Eau</a>)."
     }
    ],
    "droite": [
@@ -134,8 +134,8 @@
    "url": "https://www.bankingsupervision.europa.eu/ecb/pub/pdf/ssm.thematicreviewcercompendiumgoodpractices052026.en.pdf"
   },
   {
-   "nom": "Ministère de la Transition écologique, « Origine et gestion de la sécheresse »",
-   "url": "https://www.ecologie.gouv.fr/politiques-publiques/origine-gestion-secheresse"
+   "nom": "Hub'Eau, « Prélèvements en eau » (données de la BNPE)",
+   "url": "https://hubeau.eaufrance.fr/page/api-prelevements-eau"
   }
  ],
  "voir_aussi": [
@@ -250,12 +250,12 @@
    "page": 120
   },
   {
-   "url": "https://www.ecologie.gouv.fr/politiques-publiques/origine-gestion-secheresse",
-   "citation": "VigiEau : le site dédié aux arrêtés de restriction d’eau"
+   "url": "https://hubeau.eaufrance.fr/page/api-prelevements-eau",
+   "citation": "les volumes annuels directement prélevés sur la ressource en eau, déclinés par localisation et catégorie d’usage de l’eau"
   },
   {
-   "url": "https://www.ecologie.gouv.fr/politiques-publiques/origine-gestion-secheresse",
-   "citation": "Les seuils entraînant des mesures de restriction d’eau sont définis au niveau local par les préfets."
+   "url": "https://hubeau.eaufrance.fr/page/api-prelevements-eau",
+   "citation": "les petits volumes de prélèvement sont peu connus"
   }
  ],
  "calculs": []
