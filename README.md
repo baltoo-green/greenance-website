@@ -22,6 +22,14 @@ components (`.dc.html`) and deployed on Vercel from `main`.
 - `consent.js`: cookie consent banner. Google Analytics and Calendly only
   load after consent; "Gérer les cookies" in the footer reopens it; without
   consent, "Réserver une démo" buttons open a dialog instead of Calendly
+- `analyse.js`: "Recevoir l'analyse d'un site" form in a dialog, opened by any
+  `[data-analyse]` link (homepage and study page). It posts to
+  `/api/demande-analyse`. Locally there is no such address, so sending shows
+  the error message
+- `api/demande-analyse.js`: Vercel function that emails the request through
+  Azure Communication Services, without storing it. It needs two environment
+  variables in Vercel: `ACS_CONNEXION` (connection string, secret) and
+  `ACS_EXPEDITEUR` (sender address). `vercel.json` runs it in Paris (`cdg1`)
 - `assets/vendor/`: self-hosted React 18.3.1 (same files and SRI hashes the
   runtime would otherwise fetch from unpkg)
 - `assets/fonts/`: self-hosted Plus Jakarta Sans, Inter and Merriweather 900
@@ -42,7 +50,8 @@ belongs to the site and must be re-applied on top of it:
 
 - `<head>`: SEO title (45-60 chars), meta description (150-160 chars),
   canonical, JSON-LD, then `assets/fonts/fonts.css`, the two React vendor
-  scripts, `lang.js`, `consent.js`, `support.js` and Vercel Analytics
+  scripts, `lang.js`, `consent.js`, `analyse.js` (homepage and study page),
+  `support.js` and Vercel Analytics
 - remove from `<helmet>`: title/description/canonical (they live in
   `<head>`), Google Fonts links, Calendly widget script/CSS
 - `__gnBrand` must not load Merriweather from Google (it is in fonts.css)
@@ -57,7 +66,7 @@ belongs to the site and must be re-applied on top of it:
   root: `favicon.ico` (16, 32, 48), `favicon-96x96.png`, `icon-192.png`,
   `apple-touch-icon.png` (180); four `<link>` tags after the viewport meta in
   the 13 pages. No sharper source exists (logo is 1064x230), so no 512 size
-- performance: the five head scripts are `defer` and `<style>x-dc{display:none!important}</style>`
+- performance: the head scripts are `defer` and `<style>x-dc{display:none!important}</style>`
   hides the raw template until the runtime renders it
 - footer: privacy policy link, "Mentions légales", "Gérer les cookies"
 - each page's initial language via `window.__gnLang(this.props.defaultLang)`;

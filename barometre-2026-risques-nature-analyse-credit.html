@@ -30,6 +30,7 @@
 <script defer src="assets/vendor/react-dom.production.min.js"></script>
 <script defer src="lang.js"></script>
 <script defer src="consent.js"></script>
+<script defer src="analyse.js"></script>
 <script defer src="posthog.js"></script>
 <script defer src="./support.js"></script>
 <script>
@@ -233,6 +234,14 @@ a:focus-visible,button:focus-visible{outline:3px solid #3DDC84;outline-offset:3p
 .colh{font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:17px;margin:0 0 14px;color:#121512;}
 .obslist,.leadlist{margin:0;padding-left:20px;display:grid;gap:12px;font-size:15px;line-height:1.7;color:#4B5563;}
 .leadlist strong{color:#2F4A3A;}
+.sitebtn{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-align:center;text-decoration:none;font-family:'Plus Jakarta Sans',sans-serif;font-size:15.5px;font-weight:700;line-height:1.3;padding:16px 26px;border-radius:100px;transition:background .2s ease,transform .2s ease,box-shadow .2s ease;}
+.sitebtn:hover{transform:translateY(-2px);}
+.sitebtn-light{background:#fff;color:#121512;box-shadow:0 10px 24px -16px rgba(30,60,40,0.45);}
+.sitebtn-light:hover{background:#EAF4EC;}
+.sitebtn-green{background:#5A9E6F;color:#fff;box-shadow:0 16px 34px -12px rgba(90,158,111,0.6);}
+.sitebtn-green:hover{background:#4A8C5E;}
+.invite{margin-top:48px;background:#EAF4EC;border:1px solid #D3E6D8;border-radius:24px;padding:clamp(24px,3.5vw,36px);}
+.dlafter{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;margin-top:26px;padding-top:24px;border-top:1px solid rgba(255,255,255,0.12);}
 .takeaway{margin-top:16px;background:#121512;border-radius:24px;padding:clamp(24px,3.5vw,34px);}
 </style>
 </helmet>
@@ -279,11 +288,12 @@ a:focus-visible,button:focus-visible{outline:3px solid #3DDC84;outline-offset:3p
     <div class="herogrid">
       <div>
         <a class="backlink" href="ressources.html" data-i18n="backLink">← Ressources</a>
-        <span data-i18n="studyEyebrow" style="display:block;font-family:'Plus Jakarta Sans',sans-serif;font-size:13px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#5A9E6F;margin-bottom:14px;margin-top:18px;">Étude · Octobre 2026</span>
-        <h1 data-i18n="studyTitle" style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:clamp(30px,3.7vw,46px);line-height:1.08;letter-spacing:-0.035em;margin:0 0 16px;text-wrap:balance;">Baromètre 2026 : la place pour les risques liés à la nature dans l'analyse crédit</h1>
+        <span data-i18n="studyEyebrow" style="display:block;font-family:'Plus Jakarta Sans',sans-serif;font-size:13px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#5A9E6F;margin-bottom:14px;margin-top:18px;">Baromètre 2026 · Étude en accès libre</span>
+        <h1 data-i18n="studyTitle" style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:clamp(30px,3.7vw,46px);line-height:1.08;letter-spacing:-0.035em;margin:0 0 16px;text-wrap:balance;">Où en est le risque nature dans vos dossiers de crédit ? 81 professionnels ont répondu.</h1>
         <p data-i18n="studyPartners" style="font-family:'Plus Jakarta Sans',sans-serif;font-size:17px;font-weight:700;color:#121512;margin:0 0 18px;">Greenance × Junior ESSEC</p>
-        <p data-i18n="studyIntro" style="font-size:clamp(16.5px,1.6vw,18px);line-height:1.65;color:#4B5563;margin:0 0 12px;text-wrap:pretty;" class="herointro">Cette enquête exploratoire porte sur les pratiques déclarées de 81 professionnels de la banque, d'autres activités financières et du conseil : la prise en compte des risques liés à la nature, les outils utilisés, les freins rencontrés et les formats attendus pour intégrer ces informations dans l'analyse crédit.</p>
-        <p data-i18n="studyIntro2" style="font-size:15px;line-height:1.6;color:#6B7280;margin:0;">Entretiens téléphoniques réalisés par la Junior ESSEC pour Greenance, de juillet à octobre 2026.</p>
+        <p data-i18n="studyIntro" style="font-size:clamp(16.5px,1.6vw,18px);line-height:1.65;color:#4B5563;margin:0 0 12px;text-wrap:pretty;" class="herointro">La question peut venir de votre comité, de votre direction ou de votre superviseur. Ce baromètre vous donne un point de comparaison : ce que des professionnels de la banque, d'autres activités financières et du conseil déclarent faire aujourd'hui, les outils qu'ils utilisent, ce qui les bloque et le format qu'ils attendent en comité de crédit.</p>
+        <p data-i18n="studyIntro2" style="font-size:15px;line-height:1.6;color:#6B7280;margin:0;">« La place pour les risques liés à la nature dans l'analyse crédit » : enquête exploratoire menée par téléphone par la Junior ESSEC pour Greenance, de juillet à octobre 2026.</p>
+        <div style="margin-top:26px;"><a href="mailto:balthazar.courtois@greenance.fr?subject=Analyse%20d%27un%20site" data-analyse="barometre-haut" class="sitebtn sitebtn-light"><span data-i18n="siteCta">Recevoir l'analyse d'un site de mon portefeuille</span></a></div>
       </div>
       <div id="telecharger" role="region" aria-labelledby="dl-top-h" style="scroll-margin-top:90px;">
           <div class="dlpanel">
@@ -314,8 +324,8 @@ a:focus-visible,button:focus-visible{outline:3px solid #3DDC84;outline-offset:3p
   <section aria-labelledby="key-h" style="position:relative;z-index:2;padding:clamp(24px,4vw,40px) 24px clamp(48px,6vw,72px);">
     <div style="max-width:960px;margin:0 auto;">
       <div data-reveal="">
-        <span data-i18n="keyEyebrow" style="display:block;font-family:'Plus Jakarta Sans',sans-serif;font-size:13px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#5A9E6F;margin-bottom:14px;">Principaux enseignements</span>
-        <h2 data-i18n="keyTitle" style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:clamp(26px,3.4vw,38px);line-height:1.12;letter-spacing:-0.025em;margin:0 0 14px;text-wrap:balance;" id="key-h">Quatre chiffres à retenir</h2>
+        <span data-i18n="keyEyebrow" style="display:block;font-family:'Plus Jakarta Sans',sans-serif;font-size:13px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#5A9E6F;margin-bottom:14px;">Où en sont les répondants</span>
+        <h2 data-i18n="keyTitle" style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:clamp(26px,3.4vw,38px);line-height:1.12;letter-spacing:-0.025em;margin:0 0 14px;text-wrap:balance;" id="key-h">Quatre chiffres pour vous situer</h2>
       </div>
       <div class="statgrid" data-reveal="">
           <div class="stat">
@@ -351,20 +361,27 @@ a:focus-visible,button:focus-visible{outline:3px solid #3DDC84;outline-offset:3p
       <div class="findings" data-reveal="">
           <div class="finding">
             <span class="findnum" aria-hidden="true">01</span>
-            <div><h3 data-i18n="f1h" class="findh">L'équipement ne renseigne pas, à lui seul, sur l'usage</h3><p data-i18n="f1p" style="font-size:16.5px;line-height:1.75;color:#4B5563;margin:0;text-wrap:pretty;">Une majorité de répondants déclare un outil ou une source dédiée, mais la moitié des analystes crédit interrogés répond ne pas en utiliser. Ce contraste invite à examiner l'accès aux outils, leur connaissance et leur usage selon les métiers ; il ne prouve pas une défaillance des dispositifs.</p></div>
+            <div><h3 data-i18n="f1h" class="findh">L'outil existe souvent, l'analyste crédit ne s'en sert pas toujours</h3><p data-i18n="f1p" style="font-size:16.5px;line-height:1.75;color:#4B5563;margin:0;text-wrap:pretty;">62 répondants sur 81 déclarent un outil ou une source dédiée. Pourtant, la moitié des analystes crédit interrogés, 9 sur 18, répond ne pas en utiliser. Dans votre établissement, qui a accès à l'outil, qui le connaît, qui s'en sert ? Ce contraste invite à poser la question ; il ne prouve pas une défaillance des dispositifs.</p></div>
           </div>
           <div class="finding">
             <span class="findnum" aria-hidden="true">02</span>
-            <div><h3 data-i18n="f2h" class="findh">Les dépendances sont évaluées selon des modalités diverses</h3><p data-i18n="f2p" style="font-size:16.5px;line-height:1.75;color:#4B5563;margin:0;text-wrap:pretty;">53 répondants sur 81 (65,4 %) déclarent évaluer la dépendance des emprunteurs aux ressources naturelles : 16 systématiquement et 37 au cas par cas. 17 répondent non et 11 ne savent pas, deux situations à distinguer. Le questionnaire ne permet pas de juger la profondeur des évaluations.</p></div>
+            <div><h3 data-i18n="f2h" class="findh">La dépendance à la nature s'évalue surtout au cas par cas</h3><p data-i18n="f2p" style="font-size:16.5px;line-height:1.75;color:#4B5563;margin:0;text-wrap:pretty;">53 répondants sur 81 (65,4 %) déclarent évaluer la dépendance des emprunteurs aux ressources naturelles : 37 au cas par cas et 16 systématiquement. 17 répondent non et 11 ne savent pas, deux situations à distinguer. Le questionnaire ne dit pas jusqu'où vont ces évaluations.</p></div>
           </div>
           <div class="finding">
             <span class="findnum" aria-hidden="true">03</span>
-            <div><h3 data-i18n="f3h" class="findh">L'information doit pouvoir être utilisée dans le dossier</h3><p data-i18n="f3p" style="font-size:16.5px;line-height:1.75;color:#4B5563;margin:0;text-wrap:pretty;">Comme principal blocage, 26 répondants retiennent les données fiables à l'échelle du site, 15 l'absence de méthodologie standard reconnue, 11 le temps analyste et 10 la compatibilité des outils avec les processus de crédit. Les réponses ouvertes évoquent la localisation des actifs productifs, leurs dépendances, les approvisionnements et les conséquences possibles sur les coûts, les revenus ou les garanties.</p></div>
+            <div><h3 data-i18n="f3h" class="findh">Premier blocage : des données fiables à l'échelle du site</h3><p data-i18n="f3p" style="font-size:16.5px;line-height:1.75;color:#4B5563;margin:0;text-wrap:pretty;">26 répondants sur 81 le placent en tête, devant l'absence de méthodologie standard reconnue (15), le temps analyste (11) et la compatibilité des outils avec les processus de crédit (10). Les réponses ouvertes montrent ce que les professionnels veulent mieux comprendre : où sont les actifs productifs, de quoi ils dépendent, comment l'entreprise s'approvisionne et ce que cela peut changer pour les coûts, les revenus ou les garanties.</p></div>
           </div>
           <div class="finding">
             <span class="findnum" aria-hidden="true">04</span>
-            <div><h3 data-i18n="f4h" class="findh">La visibilité sur le dispositif mérite une attention propre</h3><p data-i18n="f4p" style="font-size:16.5px;line-height:1.75;color:#4B5563;margin:0;text-wrap:pretty;">29 répondants (35,8 %) se disent totalement prêts aux attentes de la BCE. Parmi eux, 7 ne savent pas si les dépendances sont évaluées et 3 répondent qu'elles ne le sont pas. Le sentiment de préparation et la connaissance d'une pratique précise mesurent des objets différents ; ce croisement ne vaut pas contrôle de conformité.</p></div>
+            <div><h3 data-i18n="f4h" class="findh">On peut se dire prêt pour la BCE sans savoir ce qui est évalué</h3><p data-i18n="f4p" style="font-size:16.5px;line-height:1.75;color:#4B5563;margin:0;text-wrap:pretty;">29 répondants (35,8 %) se disent totalement prêts aux attentes de la BCE. Parmi eux, 7 ne savent pas si les dépendances sont évaluées et 3 répondent qu'elles ne le sont pas. Se sentir prêt et connaître une pratique précise sont deux choses différentes ; ce croisement ne vaut pas contrôle de conformité.</p></div>
           </div>
+      </div>
+      <div class="invite" data-reveal="">
+        <div data-i18n="inviteEyebrow" style="font-size:12.5px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#2F6B45;margin-bottom:10px;">Une proposition de Greenance</div>
+        <h2 data-i18n="inviteTitle" style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:clamp(23px,2.8vw,30px);line-height:1.18;letter-spacing:-0.02em;margin:0 0 12px;color:#121512;">Et sur un site de votre portefeuille ?</h2>
+        <p data-i18n="inviteBody" style="font-size:16.5px;line-height:1.7;color:#3F4A43;margin:0 0 22px;max-width:760px;text-wrap:pretty;">Vous avez un dossier en tête ? Donnez-nous le nom de l'entreprise : nous vous envoyons l'analyse d'un de ses sites, avec sa dépendance à l'eau, au sol, à la biodiversité et aux aléas physiques, et les sources utilisées.</p>
+        <a href="mailto:balthazar.courtois@greenance.fr?subject=Analyse%20d%27un%20site" data-analyse="barometre-invitation" class="sitebtn sitebtn-green"><span data-i18n="siteCta">Recevoir l'analyse d'un site de mon portefeuille</span></a>
+        <p data-i18n="inviteNote" style="font-size:13.5px;line-height:1.6;color:#56635B;margin:18px 0 0;">Cette proposition est distincte de l'enquête : le rapport ne présente ni ne compare de solutions.</p>
       </div>
     </div>
   </section>
@@ -373,7 +390,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #3DDC84;outline-offset:3p
   <section aria-labelledby="method-h" style="position:relative;z-index:2;padding:clamp(24px,4vw,40px) 24px clamp(48px,6vw,72px);">
     <div style="max-width:960px;margin:0 auto;" data-reveal="">
       <span data-i18n="methodEyebrow" style="display:block;font-family:'Plus Jakarta Sans',sans-serif;font-size:13px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#5A9E6F;margin-bottom:14px;">Méthodologie et limites</span>
-      <h2 data-i18n="methodTitle" style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:clamp(26px,3.4vw,38px);line-height:1.12;letter-spacing:-0.025em;margin:0 0 14px;text-wrap:balance;" id="method-h">Comment lire ces résultats</h2>
+      <h2 data-i18n="methodTitle" style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:clamp(26px,3.4vw,38px);line-height:1.12;letter-spacing:-0.025em;margin:0 0 14px;text-wrap:balance;" id="method-h">Ce que ces chiffres disent, et ce qu'ils ne disent pas</h2>
       <dl class="mlist">
         <div class="mrow"><dt data-i18n="m1l">Collecte</dt><dd data-i18n="m1t">Entretiens téléphoniques assistés par ordinateur (CATI), réalisés par la Junior ESSEC pour Greenance, de juillet à octobre 2026.</dd></div>
         <div class="mrow"><dt data-i18n="m2l">Répondants</dt><dd data-i18n="m2t">81 professionnels, population mixte : banque, autres activités financières et conseil. Profils déclarés : gestion des risques (25), direction (22), analystes crédit (18), conformité (13), ESG et durabilité (3).</dd></div>
@@ -389,31 +406,31 @@ a:focus-visible,button:focus-visible{outline:3px solid #3DDC84;outline-offset:3p
     <div style="max-width:960px;margin:0 auto;">
       <div data-reveal="">
         <span data-i18n="conclEyebrow" style="display:block;font-family:'Plus Jakarta Sans',sans-serif;font-size:13px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#5A9E6F;margin-bottom:14px;">Conclusion</span>
-        <h2 data-i18n="conclTitle" style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:clamp(26px,3.4vw,38px);line-height:1.12;letter-spacing:-0.025em;margin:0 0 14px;text-wrap:balance;" id="concl-h">Rendre l'information nature exploitable dans l'analyse crédit</h2>
-        <p data-i18n="conclIntro" style="font-size:16.5px;line-height:1.75;color:#4B5563;margin:0;text-wrap:pretty;max-width:760px;margin-bottom:26px;">Le rapport distingue ce que l'enquête constate des pistes qu'il propose à partir de ces constats.</p>
+        <h2 data-i18n="conclTitle" style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:clamp(26px,3.4vw,38px);line-height:1.12;letter-spacing:-0.025em;margin:0 0 14px;text-wrap:balance;" id="concl-h">Faire entrer l'information nature dans le dossier de crédit</h2>
+        <p data-i18n="conclIntro" style="font-size:16.5px;line-height:1.75;color:#4B5563;margin:0;text-wrap:pretty;max-width:760px;margin-bottom:26px;">D'un côté, ce que l'enquête constate. De l'autre, les pistes que le rapport en tire.</p>
       </div>
       <div class="concl" data-reveal="">
         <div class="conclcol">
           <h3 data-i18n="obsLabel" class="colh">Ce que constate l'enquête</h3>
           <ul class="obslist">
-            <li><span data-i18n="obs1">Des outils sont déclarés par une majorité des répondants (62 sur 81), tandis que des difficultés persistent sur les données, les méthodes et leur utilisation dans le travail de crédit.</span></li>
-            <li><span data-i18n="obs2">Les besoins exprimés portent sur une information rapprochée de la réalité économique de l'emprunteur : localisation des actifs, dépendances, approvisionnements, conséquences sur les coûts, les revenus ou les garanties.</span></li>
-            <li><span data-i18n="obs3">Près de la moitié des répondants (40 sur 81) préfèrent une combinaison de formats en comité de crédit, sans qu'une combinaison unique se dégage.</span></li>
+            <li><span data-i18n="obs1">L'outil est souvent là : 62 répondants sur 81 en déclarent un. Les difficultés portent encore sur les données, les méthodes et leur utilisation dans le travail de crédit.</span></li>
+            <li><span data-i18n="obs2">Les répondants demandent une information proche de la réalité économique de l'emprunteur : où sont ses actifs, de quoi il dépend, comment il s'approvisionne, et les conséquences sur ses coûts, ses revenus ou ses garanties.</span></li>
+            <li><span data-i18n="obs3">En comité de crédit, 40 répondants sur 81 préfèrent une combinaison de formats, sans qu'une combinaison unique se dégage.</span></li>
           </ul>
         </div>
         <div class="conclcol conclcol-leads">
           <h3 data-i18n="leadLabel" class="colh">Les pistes proposées par le rapport</h3>
           <ol class="leadlist">
-            <li><strong data-i18n="lead1h">Contextualiser.</strong> <span data-i18n="lead1">Relier les dépendances et l'exposition aux usages, à l'importance du site et aux capacités d'adaptation. Une donnée géographique seule ne suffit pas à établir une conséquence financière.</span></li>
-            <li><strong data-i18n="lead2h">Expliquer.</strong> <span data-i18n="lead2">Présenter les facteurs déterminants, leurs sources et les informations manquantes. Un indicateur peut aider à hiérarchiser les investigations si sa signification, sa couverture et ses limites sont compréhensibles.</span></li>
-            <li><strong data-i18n="lead3h">Organiser la suite.</strong> <span data-i18n="lead3">Identifier les questions à poser au client, les cas à approfondir et les modalités de suivi, avec des équipes formées à l'interprétation des résultats.</span></li>
+            <li><strong data-i18n="lead1h">Contextualiser.</strong> <span data-i18n="lead1">Relier les dépendances et l'exposition à l'usage de la ressource, à l'importance du site et à sa capacité d'adaptation. Une donnée géographique seule ne suffit pas à établir une conséquence financière.</span></li>
+            <li><strong data-i18n="lead2h">Expliquer.</strong> <span data-i18n="lead2">Montrer ce qui pèse dans le résultat, d'où viennent les données et ce qui manque. Un indicateur peut aider à choisir où creuser, si sa signification, sa couverture et ses limites sont compréhensibles.</span></li>
+            <li><strong data-i18n="lead3h">Organiser la suite.</strong> <span data-i18n="lead3">Savoir quelles questions poser au client, quels cas approfondir et comment les suivre, avec des équipes formées à l'interprétation des résultats.</span></li>
           </ol>
-          <p data-i18n="leadSheet" style="font-size:15px;line-height:1.7;color:#4B5563;margin:16px 0 0;padding-top:16px;border-top:1px solid #DCEADF;">Une réponse opérationnelle pourrait prendre la forme d'une fiche intégrée au dossier : activités et actifs concernés, ressources critiques, signaux d'exposition, conséquences possibles pour l'exploitation et points à confirmer auprès du client. Il s'agit d'une piste issue des besoins exprimés, pas d'une solution validée par l'enquête.</p>
+          <p data-i18n="leadSheet" style="font-size:15px;line-height:1.7;color:#4B5563;margin:16px 0 0;padding-top:16px;border-top:1px solid #DCEADF;">Concrètement, cela pourrait être une fiche dans le dossier : activités et actifs concernés, ressources critiques, signaux d'exposition, conséquences possibles pour l'exploitation et points à confirmer auprès du client. C'est une piste issue des besoins exprimés, pas une solution validée par l'enquête.</p>
         </div>
       </div>
       <div class="takeaway" data-reveal="">
         <div data-i18n="takeLabel" style="font-size:12.5px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#3DDC84;margin-bottom:10px;">Ce qu'il faut retenir</div>
-        <p data-i18n="takeBody" style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:600;font-size:clamp(17px,2vw,20px);line-height:1.55;color:#fff;margin:0 0 14px;">Le progrès à rechercher est une information nature qui éclaire une décision de travail : poser une question supplémentaire, documenter une dépendance, approfondir une exposition ou adapter un suivi, en gardant une trace explicite de la manière dont cette information a été prise en compte.</p>
+        <p data-i18n="takeBody" style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:600;font-size:clamp(17px,2vw,20px);line-height:1.55;color:#fff;margin:0 0 14px;">Une information nature est utile quand elle éclaire une décision : poser une question de plus au client, documenter une dépendance, approfondir une exposition ou adapter un suivi. Le dossier doit garder la trace de la manière dont elle a été prise en compte.</p>
         <p data-i18n="takeScope" style="font-size:14.5px;line-height:1.65;color:#B9C2BC;margin:0;">Cette enquête apporte un éclairage sur l'appropriation déclarée et les besoins des professionnels interrogés. Elle ne démontre ni l'efficacité d'un produit ni une immaturité globale du secteur.</p>
       </div>
       <div data-reveal="" style="margin-top:28px;">
@@ -429,7 +446,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #3DDC84;outline-offset:3p
       <div style="position:absolute;top:-200px;right:-160px;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(61,220,132,0.22),rgba(61,220,132,0) 65%);pointer-events:none;"></div>
       <div style="position:relative;">
         <div style="display:flex;align-items:baseline;justify-content:space-between;gap:8px 18px;flex-wrap:wrap;margin-bottom:22px;">
-          <h2 data-i18n="dlRecapTitle" style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:clamp(26px,3.2vw,36px);letter-spacing:-0.025em;line-height:1.1;margin:0;" id="dl-recap-h">Retrouvez l'étude complète</h2>
+          <h2 data-i18n="dlRecapTitle" style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:clamp(26px,3.2vw,36px);letter-spacing:-0.025em;line-height:1.1;margin:0;" id="dl-recap-h">Repartez avec l'étude complète</h2>
           <p data-i18n="dlNote" style="font-size:14px;color:#B9C2BC;margin:0;">Documents en français, en accès libre, sans formulaire.</p>
         </div>
         <div class="dlgrid">
@@ -452,6 +469,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #3DDC84;outline-offset:3p
             </div>
           </div>
         </div>
+        <div class="dlafter"><span data-i18n="dlAfter" style="font-size:15.5px;line-height:1.5;color:#D7DCD8;">Et pour passer de l'étude à un cas concret :</span><a href="mailto:balthazar.courtois@greenance.fr?subject=Analyse%20d%27un%20site" data-analyse="barometre-telechargements" class="sitebtn sitebtn-light"><span data-i18n="siteCta">Recevoir l'analyse d'un site de mon portefeuille</span></a></div>
       </div>
     </div>
   </section>
@@ -523,11 +541,11 @@ class Component extends DCLogic {
       demoCta:"Réserver une démo",
       pageTitle:"Baromètre 2026 : risque nature et analyse crédit | Greenance",
       backLink:"← Ressources",
-      studyEyebrow:"Étude · Octobre 2026",
-      studyTitle:"Baromètre 2026 : la place pour les risques liés à la nature dans l'analyse crédit",
+      studyEyebrow:"Baromètre 2026 · Étude en accès libre",
+      studyTitle:"Où en est le risque nature dans vos dossiers de crédit ? 81 professionnels ont répondu.",
       studyPartners:"Greenance × Junior ESSEC",
-      studyIntro:"Cette enquête exploratoire porte sur les pratiques déclarées de 81 professionnels de la banque, d'autres activités financières et du conseil : la prise en compte des risques liés à la nature, les outils utilisés, les freins rencontrés et les formats attendus pour intégrer ces informations dans l'analyse crédit.",
-      studyIntro2:"Entretiens téléphoniques réalisés par la Junior ESSEC pour Greenance, de juillet à octobre 2026.",
+      studyIntro:"La question peut venir de votre comité, de votre direction ou de votre superviseur. Ce baromètre vous donne un point de comparaison : ce que des professionnels de la banque, d'autres activités financières et du conseil déclarent faire aujourd'hui, les outils qu'ils utilisent, ce qui les bloque et le format qu'ils attendent en comité de crédit.",
+      studyIntro2:"« La place pour les risques liés à la nature dans l'analyse crédit » : enquête exploratoire menée par téléphone par la Junior ESSEC pour Greenance, de juillet à octobre 2026.",
       dlHeading:"Télécharger l'étude",
       dlNote:"Documents en français, en accès libre, sans formulaire.",
       dlSynthName:"Synthèse",
@@ -545,8 +563,8 @@ class Component extends DCLogic {
       dlKfPptxMeta:"PPTX · 301 Ko",
       dlKfPdf:"Télécharger les chiffres clés (PDF)",
       dlKfPdfMeta:"PDF · 554 Ko",
-      keyEyebrow:"Principaux enseignements",
-      keyTitle:"Quatre chiffres à retenir",
+      keyEyebrow:"Où en sont les répondants",
+      keyTitle:"Quatre chiffres pour vous situer",
       chipAll:"Ensemble des répondants",
       chipSub:"Sous-groupe : analystes crédit",
       k1Num:"76,5 %",
@@ -566,16 +584,16 @@ class Component extends DCLogic {
       k4Text:"préfèrent une combinaison de formats pour une information exploitable en comité de crédit.",
       k4Src:"Question 15 · base : 81 répondants",
       keyNote:"Les pourcentages portent sur les 81 répondants, sauf mention d'un sous-groupe. Ils décrivent des répondants, pas une proportion de banques françaises.",
-      f1h:"L'équipement ne renseigne pas, à lui seul, sur l'usage",
-      f1p:"Une majorité de répondants déclare un outil ou une source dédiée, mais la moitié des analystes crédit interrogés répond ne pas en utiliser. Ce contraste invite à examiner l'accès aux outils, leur connaissance et leur usage selon les métiers ; il ne prouve pas une défaillance des dispositifs.",
-      f2h:"Les dépendances sont évaluées selon des modalités diverses",
-      f2p:"53 répondants sur 81 (65,4 %) déclarent évaluer la dépendance des emprunteurs aux ressources naturelles : 16 systématiquement et 37 au cas par cas. 17 répondent non et 11 ne savent pas, deux situations à distinguer. Le questionnaire ne permet pas de juger la profondeur des évaluations.",
-      f3h:"L'information doit pouvoir être utilisée dans le dossier",
-      f3p:"Comme principal blocage, 26 répondants retiennent les données fiables à l'échelle du site, 15 l'absence de méthodologie standard reconnue, 11 le temps analyste et 10 la compatibilité des outils avec les processus de crédit. Les réponses ouvertes évoquent la localisation des actifs productifs, leurs dépendances, les approvisionnements et les conséquences possibles sur les coûts, les revenus ou les garanties.",
-      f4h:"La visibilité sur le dispositif mérite une attention propre",
-      f4p:"29 répondants (35,8 %) se disent totalement prêts aux attentes de la BCE. Parmi eux, 7 ne savent pas si les dépendances sont évaluées et 3 répondent qu'elles ne le sont pas. Le sentiment de préparation et la connaissance d'une pratique précise mesurent des objets différents ; ce croisement ne vaut pas contrôle de conformité.",
+      f1h:"L'outil existe souvent, l'analyste crédit ne s'en sert pas toujours",
+      f1p:"62 répondants sur 81 déclarent un outil ou une source dédiée. Pourtant, la moitié des analystes crédit interrogés, 9 sur 18, répond ne pas en utiliser. Dans votre établissement, qui a accès à l'outil, qui le connaît, qui s'en sert ? Ce contraste invite à poser la question ; il ne prouve pas une défaillance des dispositifs.",
+      f2h:"La dépendance à la nature s'évalue surtout au cas par cas",
+      f2p:"53 répondants sur 81 (65,4 %) déclarent évaluer la dépendance des emprunteurs aux ressources naturelles : 37 au cas par cas et 16 systématiquement. 17 répondent non et 11 ne savent pas, deux situations à distinguer. Le questionnaire ne dit pas jusqu'où vont ces évaluations.",
+      f3h:"Premier blocage : des données fiables à l'échelle du site",
+      f3p:"26 répondants sur 81 le placent en tête, devant l'absence de méthodologie standard reconnue (15), le temps analyste (11) et la compatibilité des outils avec les processus de crédit (10). Les réponses ouvertes montrent ce que les professionnels veulent mieux comprendre : où sont les actifs productifs, de quoi ils dépendent, comment l'entreprise s'approvisionne et ce que cela peut changer pour les coûts, les revenus ou les garanties.",
+      f4h:"On peut se dire prêt pour la BCE sans savoir ce qui est évalué",
+      f4p:"29 répondants (35,8 %) se disent totalement prêts aux attentes de la BCE. Parmi eux, 7 ne savent pas si les dépendances sont évaluées et 3 répondent qu'elles ne le sont pas. Se sentir prêt et connaître une pratique précise sont deux choses différentes ; ce croisement ne vaut pas contrôle de conformité.",
       methodEyebrow:"Méthodologie et limites",
-      methodTitle:"Comment lire ces résultats",
+      methodTitle:"Ce que ces chiffres disent, et ce qu'ils ne disent pas",
       m1l:"Collecte",
       m1t:"Entretiens téléphoniques assistés par ordinateur (CATI), réalisés par la Junior ESSEC pour Greenance, de juillet à octobre 2026.",
       m2l:"Répondants",
@@ -587,26 +605,32 @@ class Component extends DCLogic {
       m5l:"Financement",
       m5t:"Greenance intervient commercialement sur le sujet étudié et finance cette enquête. Le rapport ne présente ni ne compare de solutions.",
       conclEyebrow:"Conclusion",
-      conclTitle:"Rendre l'information nature exploitable dans l'analyse crédit",
-      conclIntro:"Le rapport distingue ce que l'enquête constate des pistes qu'il propose à partir de ces constats.",
+      conclTitle:"Faire entrer l'information nature dans le dossier de crédit",
+      conclIntro:"D'un côté, ce que l'enquête constate. De l'autre, les pistes que le rapport en tire.",
       obsLabel:"Ce que constate l'enquête",
-      obs1:"Des outils sont déclarés par une majorité des répondants (62 sur 81), tandis que des difficultés persistent sur les données, les méthodes et leur utilisation dans le travail de crédit.",
-      obs2:"Les besoins exprimés portent sur une information rapprochée de la réalité économique de l'emprunteur : localisation des actifs, dépendances, approvisionnements, conséquences sur les coûts, les revenus ou les garanties.",
-      obs3:"Près de la moitié des répondants (40 sur 81) préfèrent une combinaison de formats en comité de crédit, sans qu'une combinaison unique se dégage.",
+      obs1:"L'outil est souvent là : 62 répondants sur 81 en déclarent un. Les difficultés portent encore sur les données, les méthodes et leur utilisation dans le travail de crédit.",
+      obs2:"Les répondants demandent une information proche de la réalité économique de l'emprunteur : où sont ses actifs, de quoi il dépend, comment il s'approvisionne, et les conséquences sur ses coûts, ses revenus ou ses garanties.",
+      obs3:"En comité de crédit, 40 répondants sur 81 préfèrent une combinaison de formats, sans qu'une combinaison unique se dégage.",
       leadLabel:"Les pistes proposées par le rapport",
       lead1h:"Contextualiser.",
-      lead1:"Relier les dépendances et l'exposition aux usages, à l'importance du site et aux capacités d'adaptation. Une donnée géographique seule ne suffit pas à établir une conséquence financière.",
+      lead1:"Relier les dépendances et l'exposition à l'usage de la ressource, à l'importance du site et à sa capacité d'adaptation. Une donnée géographique seule ne suffit pas à établir une conséquence financière.",
       lead2h:"Expliquer.",
-      lead2:"Présenter les facteurs déterminants, leurs sources et les informations manquantes. Un indicateur peut aider à hiérarchiser les investigations si sa signification, sa couverture et ses limites sont compréhensibles.",
+      lead2:"Montrer ce qui pèse dans le résultat, d'où viennent les données et ce qui manque. Un indicateur peut aider à choisir où creuser, si sa signification, sa couverture et ses limites sont compréhensibles.",
       lead3h:"Organiser la suite.",
-      lead3:"Identifier les questions à poser au client, les cas à approfondir et les modalités de suivi, avec des équipes formées à l'interprétation des résultats.",
-      leadSheet:"Une réponse opérationnelle pourrait prendre la forme d'une fiche intégrée au dossier : activités et actifs concernés, ressources critiques, signaux d'exposition, conséquences possibles pour l'exploitation et points à confirmer auprès du client. Il s'agit d'une piste issue des besoins exprimés, pas d'une solution validée par l'enquête.",
+      lead3:"Savoir quelles questions poser au client, quels cas approfondir et comment les suivre, avec des équipes formées à l'interprétation des résultats.",
+      leadSheet:"Concrètement, cela pourrait être une fiche dans le dossier : activités et actifs concernés, ressources critiques, signaux d'exposition, conséquences possibles pour l'exploitation et points à confirmer auprès du client. C'est une piste issue des besoins exprimés, pas une solution validée par l'enquête.",
       takeLabel:"Ce qu'il faut retenir",
-      takeBody:"Le progrès à rechercher est une information nature qui éclaire une décision de travail : poser une question supplémentaire, documenter une dépendance, approfondir une exposition ou adapter un suivi, en gardant une trace explicite de la manière dont cette information a été prise en compte.",
+      takeBody:"Une information nature est utile quand elle éclaire une décision : poser une question de plus au client, documenter une dépendance, approfondir une exposition ou adapter un suivi. Le dossier doit garder la trace de la manière dont elle a été prise en compte.",
       takeScope:"Cette enquête apporte un éclairage sur l'appropriation déclarée et les besoins des professionnels interrogés. Elle ne démontre ni l'efficacité d'un produit ni une immaturité globale du secteur.",
       citeLabel:"Pour citer l'étude",
       citeBody:"Greenance / Junior ESSEC (2026), Risque nature et analyse crédit : du risque identifié à l'analyse crédit, où en sont les pratiques déclarées ?, enquête exploratoire, octobre 2026, version révisée du 8 octobre 2026.",
-      dlRecapTitle:"Retrouvez l'étude complète",
+      dlRecapTitle:"Repartez avec l'étude complète",
+      siteCta:"Recevoir l'analyse d'un site de mon portefeuille",
+      inviteEyebrow:"Une proposition de Greenance",
+      inviteTitle:"Et sur un site de votre portefeuille ?",
+      inviteBody:"Vous avez un dossier en tête ? Donnez-nous le nom de l'entreprise : nous vous envoyons l'analyse d'un de ses sites, avec sa dépendance à l'eau, au sol, à la biodiversité et aux aléas physiques, et les sources utilisées.",
+      inviteNote:"Cette proposition est distincte de l'enquête : le rapport ne présente ni ne compare de solutions.",
+      dlAfter:"Et pour passer de l'étude à un cas concret :",
       seeAlsoLabel:"Voir aussi",
       seeAlso1:"Toutes les ressources →",
       seeAlso2:"TNFD et LEAP →",
@@ -638,11 +662,11 @@ class Component extends DCLogic {
       demoCta:"Book a demo",
       pageTitle:"2026 Barometer: Nature Risk and Credit Analysis | Greenance",
       backLink:"← Resources",
-      studyEyebrow:"Study · October 2026",
-      studyTitle:"2026 Barometer: the place of nature-related risks in credit analysis",
+      studyEyebrow:"2026 Barometer · Open-access study",
+      studyTitle:"Where does nature risk stand in your credit files? 81 professionals answered.",
       studyPartners:"Greenance × Junior ESSEC",
-      studyIntro:"This exploratory survey covers the reported practices of 81 professionals from banking, other financial activities and consulting: how nature-related risks are taken into account, the tools used, the obstacles encountered and the formats expected to bring this information into credit analysis.",
-      studyIntro2:"Telephone interviews conducted by Junior ESSEC for Greenance, July to October 2026.",
+      studyIntro:"The question may come from your committee, your management or your supervisor. This barometer gives you a point of comparison: what professionals from banking, other financial activities and consulting say they do today, the tools they use, what holds them back and the format they expect in credit committee.",
+      studyIntro2:"“The place of nature-related risks in credit analysis”: an exploratory survey conducted by telephone by Junior ESSEC for Greenance, July to October 2026.",
       dlHeading:"Download the study",
       dlNote:"Documents in French, freely available, no form to fill in.",
       dlSynthName:"Summary",
@@ -660,8 +684,8 @@ class Component extends DCLogic {
       dlKfPptxMeta:"PPTX · 301 KB",
       dlKfPdf:"Download the key figures (PDF)",
       dlKfPdfMeta:"PDF · 554 KB",
-      keyEyebrow:"Key findings",
-      keyTitle:"Four figures to remember",
+      keyEyebrow:"Where respondents stand",
+      keyTitle:"Four figures to see where you stand",
       chipAll:"All respondents",
       chipSub:"Subgroup: credit analysts",
       k1Num:"76.5%",
@@ -681,16 +705,16 @@ class Component extends DCLogic {
       k4Text:"prefer a combination of formats for information that can be used in a credit committee.",
       k4Src:"Question 15 · base: 81 respondents",
       keyNote:"Percentages are based on the 81 respondents unless a subgroup is stated. They describe respondents, not a share of French banks.",
-      f1h:"Having a tool says little, on its own, about its use",
-      f1p:"A majority of respondents report a dedicated tool or data source, yet half of the credit analysts surveyed say they do not use one. This contrast calls for a closer look at access to tools, awareness of them and their use across roles; it does not prove that existing set-ups are failing.",
-      f2h:"Dependencies are assessed in different ways",
-      f2p:"53 of 81 respondents (65.4%) report assessing borrowers' dependence on natural resources: 16 systematically and 37 case by case. 17 answer no and 11 do not know, two situations to keep apart. The questionnaire cannot gauge how thorough these assessments are.",
-      f3h:"Information has to be usable in the credit file",
-      f3p:"As their main obstacle, 26 respondents choose reliable site-level data, 15 the lack of a recognised standard methodology, 11 analyst time and 10 tools compatible with credit processes. Open answers mention the location of productive assets, their dependencies, supply chains and possible effects on costs, revenues or collateral.",
-      f4h:"Visibility of internal set-ups deserves attention in its own right",
-      f4p:"29 respondents (35.8%) say their institution is fully prepared for ECB expectations. Among them, 7 do not know whether dependencies are assessed and 3 say they are not. Feeling prepared and knowing about a specific practice measure different things; this cross-tabulation is not a compliance check.",
+      f1h:"The tool often exists, but credit analysts do not always use it",
+      f1p:"62 of 81 respondents report a dedicated tool or data source. Yet half of the credit analysts surveyed, 9 of 18, say they do not use one. In your institution, who has access to the tool, who knows about it, who uses it? This contrast is a reason to ask; it does not prove that existing set-ups are failing.",
+      f2h:"Dependence on nature is mostly assessed case by case",
+      f2p:"53 of 81 respondents (65.4%) report assessing borrowers' dependence on natural resources: 37 case by case and 16 systematically. 17 answer no and 11 do not know, two situations to keep apart. The questionnaire does not tell how far these assessments go.",
+      f3h:"The main obstacle: reliable site-level data",
+      f3p:"26 of 81 respondents put it first, ahead of the lack of a recognised standard methodology (15), analyst time (11) and tools compatible with credit processes (10). Open answers show what professionals want to understand better: where productive assets are, what they depend on, how the company is supplied and what this may change for costs, revenues or collateral.",
+      f4h:"You can feel ready for the ECB without knowing what is assessed",
+      f4p:"29 respondents (35.8%) say their institution is fully prepared for ECB expectations. Among them, 7 do not know whether dependencies are assessed and 3 say they are not. Feeling prepared and knowing about a specific practice are two different things; this cross-tabulation is not a compliance check.",
       methodEyebrow:"Method and limitations",
-      methodTitle:"How to read these results",
+      methodTitle:"What these figures say, and what they do not",
       m1l:"Data collection",
       m1t:"Computer-assisted telephone interviews (CATI) conducted by Junior ESSEC for Greenance, July to October 2026.",
       m2l:"Respondents",
@@ -702,26 +726,32 @@ class Component extends DCLogic {
       m5l:"Funding",
       m5t:"Greenance is commercially active on the topic studied and funds this survey. The report neither presents nor compares solutions.",
       conclEyebrow:"Conclusion",
-      conclTitle:"Making nature information usable in credit analysis",
-      conclIntro:"The report separates what the survey observes from the avenues it proposes on the basis of those observations.",
+      conclTitle:"Bringing nature information into the credit file",
+      conclIntro:"On one side, what the survey observes. On the other, the avenues the report draws from it.",
       obsLabel:"What the survey observes",
-      obs1:"A majority of respondents report tools (62 of 81), while difficulties remain around data, methods and their use in credit work.",
-      obs2:"The needs expressed concern information tied to the borrower's economic reality: asset location, dependencies, supply chains, effects on costs, revenues or collateral.",
-      obs3:"Nearly half of respondents (40 of 81) prefer a combination of formats in credit committee, with no single combination standing out.",
+      obs1:"The tool is often there: 62 of 81 respondents report one. Difficulties remain around data, methods and their use in credit work.",
+      obs2:"Respondents ask for information close to the borrower's economic reality: where its assets are, what it depends on, how it is supplied, and the effects on its costs, revenues or collateral.",
+      obs3:"In credit committee, 40 of 81 respondents prefer a combination of formats, with no single combination standing out.",
       leadLabel:"Avenues proposed by the report",
       lead1h:"Contextualise.",
-      lead1:"Link dependencies and exposure to how resources are used, how important the site is and the capacity to adapt. Geographic data alone is not enough to establish a financial consequence.",
+      lead1:"Link dependencies and exposure to how the resource is used, how important the site is and its capacity to adapt. Geographic data alone is not enough to establish a financial consequence.",
       lead2h:"Explain.",
-      lead2:"Present the key drivers, their sources and the missing information. An indicator can help prioritise investigations if its meaning, coverage and limits are understandable.",
+      lead2:"Show what drives the result, where the data comes from and what is missing. An indicator can help decide where to dig deeper, if its meaning, coverage and limits are understandable.",
       lead3h:"Organise the follow-up.",
-      lead3:"Identify the questions to ask the client, the cases to examine further and how to monitor them, with teams trained to interpret the results.",
-      leadSheet:"An operational response could take the form of a sheet built into the credit file: activities and assets concerned, critical resources, exposure signals, possible consequences for operations and points to confirm with the client. This is an avenue drawn from the needs expressed, not a solution validated by the survey.",
+      lead3:"Know which questions to ask the client, which cases to examine further and how to monitor them, with teams trained to interpret the results.",
+      leadSheet:"In practice, this could be a sheet in the credit file: activities and assets concerned, critical resources, exposure signals, possible consequences for operations and points to confirm with the client. This is an avenue drawn from the needs expressed, not a solution validated by the survey.",
       takeLabel:"Key takeaway",
-      takeBody:"The progress to aim for is nature information that informs a working decision: asking an extra question, documenting a dependency, looking further into an exposure or adapting monitoring, while keeping an explicit record of how this information was taken into account.",
+      takeBody:"Nature information is useful when it informs a decision: asking the client one more question, documenting a dependency, looking further into an exposure or adapting monitoring. The credit file should keep a record of how it was taken into account.",
       takeScope:"This survey sheds light on the reported uptake and needs of the professionals interviewed. It demonstrates neither the effectiveness of a product nor an overall lack of maturity in the sector.",
       citeLabel:"How to cite the study",
       citeBody:"Greenance / Junior ESSEC (2026), Risque nature et analyse crédit : du risque identifié à l'analyse crédit, où en sont les pratiques déclarées ?, exploratory survey, October 2026, revised version of 8 October 2026.",
-      dlRecapTitle:"Get the full study",
+      dlRecapTitle:"Take the full study with you",
+      siteCta:"Get the analysis of a site in my portfolio",
+      inviteEyebrow:"An offer from Greenance",
+      inviteTitle:"What about a site in your portfolio?",
+      inviteBody:"Have a file in mind? Give us the name of the company: we will email you the analysis of one of its sites, covering its dependence on water, soil, biodiversity and physical hazards, with the sources used.",
+      inviteNote:"This offer is separate from the survey: the report neither presents nor compares solutions.",
+      dlAfter:"And to move from the study to a real case:",
       seeAlsoLabel:"See also",
       seeAlso1:"All resources →",
       seeAlso2:"TNFD and LEAP →",
