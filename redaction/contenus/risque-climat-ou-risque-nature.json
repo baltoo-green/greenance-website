@@ -1,0 +1,236 @@
+{
+ "sujet": "lot-1/16",
+ "slug": "risque-climat-ou-risque-nature",
+ "date": "2026-12-30",
+ "expression": "risque climatique",
+ "rubrique": "Risques",
+ "title": "Risque climat ou risque nature : quelle différence ?",
+ "h1": "Risque climat ou risque nature : quelle différence ?",
+ "description": "Le risque climat vient du réchauffement. Le risque nature vient de l'eau, des sols et du vivant qui se dégradent. La différence en un schéma et un exemple.",
+ "reponse": "Le <strong>risque climat</strong> vient du réchauffement et des efforts pour le limiter. Le <strong>risque nature</strong> vient de l'eau, des sols et du vivant qui se dégradent. Les deux se recouvrent en partie : une sécheresse relève des deux. Une nappe polluée, elle, est un risque nature sans être un risque climat.",
+ "schema": {
+  "type": "schema",
+  "titre": "Deux cercles qui se recouvrent",
+  "svg": [
+   "<svg viewBox=\"0 0 620 330\" role=\"img\" aria-label=\"Deux cercles qui se recouvrent. Climat seul : canicule, coût du carbone. Nature seule : pollution, sols usés, pollinisateurs en baisse. Les deux : sécheresse, inondation\" xmlns=\"http://www.w3.org/2000/svg\"><title>Deux cercles qui se recouvrent. Climat seul : canicule, coût du carbone. Nature seule : pollution, sols usés, pollinisateurs en baisse. Les deux : sécheresse, inondation</title><circle cx=\"212\" cy=\"165\" r=\"156\" fill=\"#D98A2B\" fill-opacity=\"0.16\" stroke=\"#D98A2B\" stroke-width=\"2\"/><circle cx=\"408\" cy=\"165\" r=\"156\" fill=\"#5A9E6F\" fill-opacity=\"0.18\" stroke=\"#5A9E6F\" stroke-width=\"2\"/><text x=\"158\" y=\"92\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#8A5310\">Climat</text><text x=\"462\" y=\"92\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#2F6B45\">Nature</text><text x=\"150\" y=\"152\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"17\" font-weight=\"500\" fill=\"#4B5563\">Canicule</text><text x=\"150\" y=\"184\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"17\" font-weight=\"500\" fill=\"#4B5563\">Coût du carbone</text><text x=\"478\" y=\"138\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"17\" font-weight=\"500\" fill=\"#4B5563\">Pollution</text><text x=\"478\" y=\"170\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"17\" font-weight=\"500\" fill=\"#4B5563\">Sols usés</text><text x=\"478\" y=\"202\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"17\" font-weight=\"500\" fill=\"#4B5563\">Moins d’abeilles</text><text x=\"310\" y=\"122\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#1A1A1A\">Les deux</text><text x=\"310\" y=\"160\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#1A1A1A\">Sécheresse</text><text x=\"310\" y=\"192\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"17\" font-weight=\"600\" fill=\"#1A1A1A\">Inondation</text></svg>"
+  ],
+  "legende": "Présentation simplifiée par Greenance, avec quelques exemples. D'après le <a href=\"https://www.bankingsupervision.europa.eu/ecb/pub/pdf/ssm.202011finalguideonclimate-relatedandenvironmentalrisks~58213f6564.fr.pdf\" target=\"_blank\" rel=\"noopener\">guide de la BCE, 2020, pages 11 et 13</a>, et le <a href=\"https://www.ecologie.gouv.fr/politiques-publiques/biodiversite-presentation-enjeux\" target=\"_blank\" rel=\"noopener\">ministère de la Transition écologique</a> pour le rôle de la nature face aux inondations."
+ },
+ "blocs": [
+  {
+   "type": "h2",
+   "texte": "Deux risques, deux points de départ"
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "",
+    "Risque climat",
+    "Risque nature"
+   ],
+   "lignes": [
+    [
+     "D'où vient le danger",
+     "De la chaleur et des événements extrêmes",
+     "De l'eau, des sols et du vivant abîmés"
+    ],
+    [
+     "Ce que la loi peut changer",
+     "Le coût des émissions de carbone",
+     "Le droit de pomper, de rejeter ou de construire"
+    ],
+    [
+     "La question posée",
+     "Le site supporte-t-il un climat plus chaud ?",
+     "De quoi le site a-t-il besoin autour de lui, et dans quel état est-ce ?"
+    ]
+   ]
+  },
+  {
+   "type": "deux",
+   "gauche": [
+    {
+     "type": "exemple",
+     "titre": "L'exemple de deux usines",
+     "textes": [
+      "Deux usines fictives. La première fabrique des sirops avec l'eau de son forage. Un solvant venu d'un ancien site atteint la nappe. Le forage ferme. Le climat n'y est pour rien : c'est un <strong>risque nature</strong>.",
+      "La seconde fond du métal et utilise très peu d'eau. Pendant une canicule, l'atelier devient trop chaud et l'équipe s'arrête. C'est un <strong>risque climat</strong>.",
+      "Un dossier qui ne regarde que le climat laisse passer la première."
+     ]
+    }
+   ],
+   "droite": [
+    {
+     "type": "schema",
+     "titre": "Pourquoi ferme-t-on un captage d'eau potable ?",
+     "svg": [
+      "<svg viewBox=\"0 0 620 176\" role=\"img\" aria-label=\"Captages d’eau potable fermés entre 1980 et 2025 : 31,9 % à cause de la qualité de l’eau, 8,6 % à cause d’un débit trop faible\" xmlns=\"http://www.w3.org/2000/svg\"><title>Captages d’eau potable fermés entre 1980 et 2025 : 31,9 % à cause de la qualité de l’eau, 8,6 % à cause d’un débit trop faible</title><text x=\"0\" y=\"24\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#1A1A1A\">L’eau est de mauvaise qualité</text><rect x=\"0\" y=\"38\" width=\"380\" height=\"34\" rx=\"6\" fill=\"#5A9E6F\"/><text x=\"392\" y=\"62\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#1A1A1A\">31,9 %</text><text x=\"0\" y=\"116\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#1A1A1A\">Le débit est trop faible</text><rect x=\"0\" y=\"130\" width=\"102.4\" height=\"34\" rx=\"6\" fill=\"#3B7FB5\"/><text x=\"114.4\" y=\"154\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#1A1A1A\">8,6 %</text></svg>"
+     ],
+     "legende": "Part des captages fermés en France entre 1980 et 2025, selon la cause. 2 causes montrées sur les 6 connues. La mauvaise qualité peut aussi avoir une origine naturelle. Le SDES ne mesure pas la part du climat. Source : <a href=\"https://www.statistiques.developpement-durable.gouv.fr/eaux-superficielles-et-souterraines-en-france-etat-des-connaissances-en-2025\" target=\"_blank\" rel=\"noopener\">SDES, 2026</a>."
+    }
+   ]
+  },
+  {
+   "type": "deux",
+   "gauche": [
+    {
+     "type": "h2",
+     "texte": "Et pour une usine ?"
+    },
+    {
+     "type": "p",
+     "texte": "Une usine peut avoir de l'eau en quantité et ne plus pouvoir s'en servir. Il faut donc regarder le volume, mais aussi la qualité."
+    },
+    {
+     "type": "p",
+     "texte": "La donnée publique à consulter : les analyses des nappes, diffusées par <a href=\"https://hubeau.eaufrance.fr/page/api-qualite-nappes\" target=\"_blank\" rel=\"noopener\">Hub’Eau</a>. On y trouve, forage par forage, les nitrates, les pesticides et les métaux. Une analyse décrit un point et une date, pas toute la nappe."
+    }
+   ],
+   "droite": [
+    {
+     "type": "h2",
+     "texte": "Ce que cela change pour un prêteur"
+    },
+    {
+     "type": "liste",
+     "items": [
+      "<strong>Ne pas s'arrêter au climat.</strong> La BCE juge les banques nettement moins avancées sur la nature que sur le climat (<a href=\"https://www.bankingsupervision.europa.eu/press/speeches/date/2026/html/ssm.sp261026~c0106e3649.en.html\" target=\"_blank\" rel=\"noopener\">discours d’octobre 2026</a>, en anglais).",
+      "<strong>Ne pas compter deux fois.</strong> Une sécheresse touche les deux cercles. Pour le client, c'est un seul arrêt d'usine.",
+      "<strong>Lire les deux ensemble.</strong> Selon la BCE, leurs effets combinés pourraient être encore plus lourds (<a href=\"https://www.bankingsupervision.europa.eu/ecb/pub/pdf/ssm.202011finalguideonclimate-relatedandenvironmentalrisks~58213f6564.fr.pdf\" target=\"_blank\" rel=\"noopener\">guide, page 14</a>)."
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Le risque nature se lit au lieu exact du site : c'est le principe de notre <a href=\"/methodologie.html\">méthodologie</a>."
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Quelle est la différence entre risque climatique et risque environnemental ?",
+   "r": "Le risque environnemental est plus large. L'Autorité bancaire européenne (EBA) y range le climat, mais aussi les risques « autres que ceux liés au climat », comme la dégradation des écosystèmes et la perte de biodiversité (<a href=\"https://www.eba.europa.eu/sites/default/files/2025-04/fb22982a-d69d-42cc-9d62-1023497ad58a/Guidelines%20on%20the%20management%20of%20ESG%20risks%20%28EBA%20GL%202025%2001%29_FR_COR.pdf\" target=\"_blank\" rel=\"noopener\">EBA, page 34</a>)."
+  },
+  {
+   "q": "Le stress hydrique est-il un risque climat ou un risque nature ?",
+   "r": "Les deux à la fois. La BCE le classe parmi les facteurs liés à l'environnement (<a href=\"https://www.bankingsupervision.europa.eu/ecb/pub/pdf/ssm.202011finalguideonclimate-relatedandenvironmentalrisks~58213f6564.fr.pdf\" target=\"_blank\" rel=\"noopener\">guide, page 13</a>). Mais une sécheresse, qui est un événement extrême, peut l'aggraver."
+  },
+  {
+   "q": "Le changement climatique fait-il reculer la biodiversité ?",
+   "r": "Oui. C'est l'une des 5 grandes causes, avec la destruction des habitats, la surexploitation, les pollutions et les espèces exotiques envahissantes (<a href=\"https://ofb.gouv.fr/la-biodiversite-en-danger\" target=\"_blank\" rel=\"noopener\">OFB, d’après l’IPBES</a>)."
+  },
+  {
+   "q": "Une banque peut-elle ne regarder que le risque climat ?",
+   "r": "Ce n'est pas ce qu'attend la BCE des banques qu'elle surveille. Elle leur demande de repérer et de gérer les risques climat importants, et aussi les risques liés à la nature (<a href=\"https://www.bankingsupervision.europa.eu/press/speeches/date/2026/html/ssm.sp261026~c0106e3649.en.html\" target=\"_blank\" rel=\"noopener\">discours d’octobre 2026</a>, en anglais)."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Banque centrale européenne (BCE), « Guide relatif aux risques liés au climat et à l'environnement », novembre 2020",
+   "url": "https://www.bankingsupervision.europa.eu/ecb/pub/pdf/ssm.202011finalguideonclimate-relatedandenvironmentalrisks~58213f6564.fr.pdf"
+  },
+  {
+   "nom": "BCE, supervision bancaire, discours de Frank Elderson, 26 octobre 2026 (en anglais)",
+   "url": "https://www.bankingsupervision.europa.eu/press/speeches/date/2026/html/ssm.sp261026~c0106e3649.en.html"
+  },
+  {
+   "nom": "Autorité bancaire européenne (EBA), « Orientations en matière de gestion des risques ESG », EBA/GL/2025/01, version française",
+   "url": "https://www.eba.europa.eu/sites/default/files/2025-04/fb22982a-d69d-42cc-9d62-1023497ad58a/Guidelines%20on%20the%20management%20of%20ESG%20risks%20%28EBA%20GL%202025%2001%29_FR_COR.pdf"
+  },
+  {
+   "nom": "SDES, « Eaux superficielles et souterraines en France : état des connaissances en 2025 », mars 2026",
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/eaux-superficielles-et-souterraines-en-france-etat-des-connaissances-en-2025"
+  },
+  {
+   "nom": "Office français de la biodiversité (OFB), « La biodiversité en danger »",
+   "url": "https://ofb.gouv.fr/la-biodiversite-en-danger"
+  },
+  {
+   "nom": "Ministère de la Transition écologique, « Biodiversité : présentation et enjeux »",
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/biodiversite-presentation-enjeux"
+  },
+  {
+   "nom": "Hub'Eau, « Qualité des nappes d'eau souterraine »",
+   "url": "https://hubeau.eaufrance.fr/page/api-qualite-nappes"
+  }
+ ],
+ "voir_aussi": [
+  "/methodologie.html",
+  "/tnfd-leap.html",
+  "/glossaire.html"
+ ],
+ "faits": [
+  {
+   "url": "https://www.bankingsupervision.europa.eu/ecb/pub/pdf/ssm.202011finalguideonclimate-relatedandenvironmentalrisks~58213f6564.fr.pdf",
+   "page": 12,
+   "citation": "de la dégradation de l’environnement (comme la pollution de l’air, de l’eau et de la terre, le stress hydrique, la perte de biodiversité et la déforestation)"
+  },
+  {
+   "url": "https://www.bankingsupervision.europa.eu/ecb/pub/pdf/ssm.202011finalguideonclimate-relatedandenvironmentalrisks~58213f6564.fr.pdf",
+   "page": 12,
+   "citation": "tels que la sécheresse, les inondations et les tempêtes"
+  },
+  {
+   "url": "https://www.bankingsupervision.europa.eu/ecb/pub/pdf/ssm.202011finalguideonclimate-relatedandenvironmentalrisks~58213f6564.fr.pdf",
+   "page": 12,
+   "citation": "du fait du processus d’adaptation à une économie sobre en carbone et plus soutenable d’un point de vue environnemental"
+  },
+  {
+   "url": "https://www.bankingsupervision.europa.eu/ecb/pub/pdf/ssm.202011finalguideonclimate-relatedandenvironmentalrisks~58213f6564.fr.pdf",
+   "page": 14,
+   "citation": "Exemples de facteurs de risques liés au climat et à l’environnement"
+  },
+  {
+   "url": "https://www.bankingsupervision.europa.eu/ecb/pub/pdf/ssm.202011finalguideonclimate-relatedandenvironmentalrisks~58213f6564.fr.pdf",
+   "page": 15,
+   "citation": "dont les effets conjugués pourraient avoir des répercussions encore plus lourdes"
+  },
+  {
+   "url": "https://www.bankingsupervision.europa.eu/ecb/pub/pdf/ssm.202011finalguideonclimate-relatedandenvironmentalrisks~58213f6564.fr.pdf",
+   "page": 20,
+   "citation": "La perte de services écosystémiques, comme la pollinisation animale, peut également avoir des répercussions directes sur le rendement des récoltes"
+  },
+  {
+   "url": "https://www.bankingsupervision.europa.eu/press/speeches/date/2026/html/ssm.sp261026~c0106e3649.en.html",
+   "citation": "While banks have made substantial progress on climate risk, nature-related risks remain considerably less mature"
+  },
+  {
+   "url": "https://www.bankingsupervision.europa.eu/press/speeches/date/2026/html/ssm.sp261026~c0106e3649.en.html",
+   "citation": "we expect banks to identify and manage not only material climate risks, but also nature-related risks"
+  },
+  {
+   "url": "https://www.eba.europa.eu/sites/default/files/2025-04/fb22982a-d69d-42cc-9d62-1023497ad58a/Guidelines%20on%20the%20management%20of%20ESG%20risks%20%28EBA%20GL%202025%2001%29_FR_COR.pdf",
+   "page": 34,
+   "citation": "environnementaux autres que ceux liés au climat, par exemple les risques découlant de la dégradation des écosystèmes et de la perte de biodiversité"
+  },
+  {
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/eaux-superficielles-et-souterraines-en-france-etat-des-connaissances-en-2025",
+   "citation": "sur la période 1980-2025, près de 14 640 captages ont été fermés"
+  },
+  {
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/eaux-superficielles-et-souterraines-en-france-etat-des-connaissances-en-2025",
+   "citation": "la dégradation de la qualité de la ressource en eau (31,9 % des situations)"
+  },
+  {
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/eaux-superficielles-et-souterraines-en-france-etat-des-connaissances-en-2025",
+   "citation": "des débits de production trop faibles (8,6 %)"
+  },
+  {
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/eaux-superficielles-et-souterraines-en-france-etat-des-connaissances-en-2025",
+   "citation": "7,1 % du fait de présence d’arsenic"
+  },
+  {
+   "url": "https://ofb.gouv.fr/la-biodiversite-en-danger",
+   "citation": "identifie 5 causes majeures du déclin de la biodiversité"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/biodiversite-presentation-enjeux",
+   "citation": "en atténuant l’intensité des crues et des inondations"
+  },
+  {
+   "url": "https://hubeau.eaufrance.fr/page/api-qualite-nappes",
+   "citation": "concernant différents paramètres physico-chimiques tels que la conductivité, les nitrates, les substances pesticides, les métaux"
+  }
+ ],
+ "calculs": []
+}
