@@ -27,6 +27,7 @@ Built first for banks (credit analysts, risk management, ESG and compliance team
 - [ENCORE: the database behind sector-level nature risk scoring](https://greenance.fr/encore.html)
 
 ## Articles (French)
+- [Risque climat ou risque nature : quelle différence ?](https://greenance.fr/articles/risque-climat-ou-risque-nature.html): Le risque climat vient du réchauffement. Le risque nature vient de l'eau, des sols et du vivant qui se dégradent. La différence en un schéma et un exemple.
 - [Intégrer le risque nature dans l'analyse crédit : où l'écrire dans le dossier](https://greenance.fr/articles/integrer-risque-nature-analyse-credit.html): Prévisions, note interne, garanties, suivi : les 4 endroits du dossier où le risque nature entre dans l'analyse crédit, avec un exemple avant et après.
 - [ICPE : déclaration, enregistrement ou autorisation ?](https://greenance.fr/articles/icpe-declaration-enregistrement-autorisation.html): Une ICPE est un site classé selon le danger qu'il présente. Déclaration, enregistrement, autorisation : les trois régimes, leurs seuils et un exemple concret.
 - [PPRI, PPRN, PPRT : lire un plan de prévention des risques](https://greenance.fr/articles/ppri-pprn-pprt-plan-prevention-risques.html): Un plan de prévention des risques dit où l'on peut construire, et à quelles conditions. PPRI, PPRN, PPRT, zones rouge, bleue et blanche : le mode d'emploi.
