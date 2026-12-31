@@ -1,0 +1,248 @@
+{
+ "sujet": "lot-1/17",
+ "slug": "nappe-phreatique-recharge-usine",
+ "date": "2026-12-31",
+ "expression": "nappe phréatique",
+ "rubrique": "Eau",
+ "title": "Nappe phréatique : recharge et effets pour une usine",
+ "h1": "Nappe phréatique : comment elle se recharge, et ce que ça change pour une usine",
+ "description": "Une nappe phréatique se remplit surtout en automne et en hiver, puis baisse jusqu'à l'automne. Ce que cela change pour une usine qui pompe dans son forage.",
+ "reponse": "Une <strong>nappe phréatique</strong> est l'eau qui remplit les vides de la roche, sous nos pieds. La pluie la recharge surtout en automne et en hiver. En été, les plantes et la chaleur prennent presque toute la pluie. <strong>Une usine qui pompe en août vit donc sur l'eau de l'hiver.</strong>",
+ "schema": {
+  "type": "schema",
+  "titre": "La même pluie, deux destins",
+  "svg": [
+   "<svg viewBox=\"0 0 360 350\" role=\"img\" aria-label=\"En hiver, l’eau de pluie traverse le sol, atteint la nappe et la fait monter jusqu’à un niveau haut dans le forage\" xmlns=\"http://www.w3.org/2000/svg\"><title>En hiver, l’eau de pluie traverse le sol, atteint la nappe et la fait monter jusqu’à un niveau haut dans le forage</title><text x=\"180\" y=\"20\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#1A1A1A\">Automne et hiver</text><rect x=\"0\" y=\"122\" width=\"360\" height=\"180\" fill=\"#EADFCB\"/><rect x=\"0\" y=\"122\" width=\"360\" height=\"12\" fill=\"#B99B6B\"/><rect x=\"0\" y=\"190\" width=\"360\" height=\"112\" fill=\"#8FBFE0\"/><rect x=\"0\" y=\"302\" width=\"360\" height=\"22\" fill=\"#8C8479\"/><text x=\"180\" y=\"318\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#FFFFFF\">Couche imperméable</text><g fill=\"#C9D6DF\"><circle cx=\"72\" cy=\"56\" r=\"14\"/><circle cx=\"92\" cy=\"48\" r=\"18\"/><circle cx=\"114\" cy=\"56\" r=\"14\"/><rect x=\"66\" y=\"54\" width=\"54\" height=\"16\" rx=\"8\"/></g><rect x=\"74.5\" y=\"78\" width=\"3\" height=\"34\" rx=\"1.5\" fill=\"#3B7FB5\"/><rect x=\"91.5\" y=\"78\" width=\"3\" height=\"34\" rx=\"1.5\" fill=\"#3B7FB5\"/><rect x=\"108.5\" y=\"78\" width=\"3\" height=\"34\" rx=\"1.5\" fill=\"#3B7FB5\"/><rect x=\"170\" y=\"92\" width=\"6\" height=\"32\" fill=\"#7A5C3A\"/><path d=\"M173 98L158 74M173 98L188 74M173 92L173 62M165 86L154 84M181 86L192 84\" fill=\"none\" stroke=\"#7A5C3A\" stroke-width=\"3\"/><path d=\"M264 122V84L286 70V84L308 70V84L330 70V122Z\" fill=\"#4B5563\"/><rect x=\"292\" y=\"122\" width=\"10\" height=\"164\" fill=\"#FFFFFF\" stroke=\"#4B5563\" stroke-width=\"1.5\"/><rect x=\"293\" y=\"190\" width=\"8\" height=\"95\" fill=\"#3B7FB5\"/><text x=\"284\" y=\"152\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1A1A1A\">Forage</text><rect x=\"90\" y=\"136\" width=\"6\" height=\"34\" fill=\"#3B7FB5\"/><path d=\"M83 170L103 170L93 184Z\" fill=\"#3B7FB5\"/><text x=\"0\" y=\"158\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#2C5F88\">L’eau descend</text><text x=\"130\" y=\"251.0\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1F4E73\">Nappe haute</text><text x=\"180\" y=\"345\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1A1A1A\">La nappe se remplit</text></svg>",
+   "<svg viewBox=\"0 0 360 350\" role=\"img\" aria-label=\"En été, les plantes reprennent l’eau de pluie avant la nappe, dont le niveau baisse dans le forage\" xmlns=\"http://www.w3.org/2000/svg\"><title>En été, les plantes reprennent l’eau de pluie avant la nappe, dont le niveau baisse dans le forage</title><text x=\"180\" y=\"20\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#1A1A1A\">Printemps et été</text><rect x=\"0\" y=\"122\" width=\"360\" height=\"180\" fill=\"#EADFCB\"/><rect x=\"0\" y=\"122\" width=\"360\" height=\"12\" fill=\"#B99B6B\"/><rect x=\"0\" y=\"246\" width=\"360\" height=\"56\" fill=\"#8FBFE0\"/><rect x=\"0\" y=\"302\" width=\"360\" height=\"22\" fill=\"#8C8479\"/><text x=\"180\" y=\"318\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#FFFFFF\">Couche imperméable</text><g fill=\"#C9D6DF\"><circle cx=\"72\" cy=\"56\" r=\"14\"/><circle cx=\"92\" cy=\"48\" r=\"18\"/><circle cx=\"114\" cy=\"56\" r=\"14\"/><rect x=\"66\" y=\"54\" width=\"54\" height=\"16\" rx=\"8\"/></g><rect x=\"74.5\" y=\"78\" width=\"3\" height=\"34\" rx=\"1.5\" fill=\"#3B7FB5\"/><rect x=\"91.5\" y=\"78\" width=\"3\" height=\"34\" rx=\"1.5\" fill=\"#3B7FB5\"/><rect x=\"108.5\" y=\"78\" width=\"3\" height=\"34\" rx=\"1.5\" fill=\"#3B7FB5\"/><rect x=\"170\" y=\"92\" width=\"6\" height=\"32\" fill=\"#7A5C3A\"/><circle cx=\"173\" cy=\"76\" r=\"24\" fill=\"#5A9E6F\"/><path d=\"M173 134L173 160M173 134L156 152M173 134L190 152\" fill=\"none\" stroke=\"#7A5C3A\" stroke-width=\"3\"/><path d=\"M264 122V84L286 70V84L308 70V84L330 70V122Z\" fill=\"#4B5563\"/><rect x=\"292\" y=\"122\" width=\"10\" height=\"164\" fill=\"#FFFFFF\" stroke=\"#4B5563\" stroke-width=\"1.5\"/><rect x=\"293\" y=\"246\" width=\"8\" height=\"39\" fill=\"#3B7FB5\"/><text x=\"284\" y=\"176\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1A1A1A\">Forage</text><path d=\"M93 138Q93 156 140 154\" fill=\"none\" stroke=\"#3B7FB5\" stroke-width=\"5\"/><path d=\"M138 145L138 163L152 154Z\" fill=\"#3B7FB5\"/><text x=\"8\" y=\"186\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#2F6B45\">Les racines prennent l’eau</text><line x1=\"0\" y1=\"190\" x2=\"250\" y2=\"190\" stroke=\"#3B7FB5\" stroke-width=\"1.5\" stroke-dasharray=\"6 5\"/><text x=\"8\" y=\"208\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"13\" font-weight=\"500\" fill=\"#2C5F88\">Niveau d’hiver</text><text x=\"130\" y=\"280\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1F4E73\">Nappe basse</text><text x=\"180\" y=\"345\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1A1A1A\">La nappe se vide</text></svg>"
+  ],
+  "legende": "Coupes simplifiées, sans échelle. Source : <a href=\"https://www.brgm.fr/fr/nappes-phreatiques-suivi-eau-souterraine\" target=\"_blank\" rel=\"noopener\">BRGM, le cycle de l'eau et la recharge des nappes</a>."
+ },
+ "blocs": [
+  {
+   "type": "h2",
+   "texte": "Deux nappes, deux rythmes"
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "",
+    "Nappe réactive",
+    "Nappe inertielle"
+   ],
+   "lignes": [
+    [
+     "Dans quelle roche",
+     "Sables, graviers, calcaires creusés par l'eau, granites altérés",
+     "Craie, grès, calcaires non creusés"
+    ],
+    [
+     "Sa vitesse",
+     "Elle se remplit et se vide vite, dans la même saison",
+     "Elle réagit lentement, parfois sur plusieurs années"
+    ],
+    [
+     "Ce qui l'expose",
+     "Un seul hiver sec, ou une longue sécheresse",
+     "Plusieurs hivers secs de suite"
+    ]
+   ]
+  },
+  {
+   "type": "deux",
+   "gauche": [
+    {
+     "type": "exemple",
+     "titre": "L'exemple de la brasserie et de son forage",
+     "textes": [
+      "Une brasserie, imaginée pour l'exemple, pompe dans une nappe réactive. L'hiver a été sec. En juillet, de gros orages éclatent et tout le monde se croit tiré d'affaire.",
+      "Mais l'eau ruisselle ou repart par les plantes. La nappe continue de baisser, alors que l'été est la haute saison de la bière. <strong>Le problème d'août s'est joué dès l'hiver.</strong>"
+     ]
+    }
+   ],
+   "droite": [
+    {
+     "type": "schema",
+     "titre": "2026 : la bascule entre l'été et l'automne",
+     "svg": [
+      "<svg viewBox=\"0 0 620 230\" role=\"img\" aria-label=\"Points de mesure des nappes en 2026 : en juin, 93 % en baisse, 5 % stables, 2 % en hausse ; en novembre, 28 % en baisse, 15 % stables, 57 % en hausse\" xmlns=\"http://www.w3.org/2000/svg\"><title>Points de mesure des nappes en 2026 : en juin, 93 % en baisse, 5 % stables, 2 % en hausse ; en novembre, 28 % en baisse, 15 % stables, 57 % en hausse</title><text x=\"0\" y=\"20\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1A1A1A\">En juin</text><rect x=\"0\" y=\"32\" width=\"558\" height=\"44\" fill=\"#D98A2B\"/><text x=\"279\" y=\"60\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1A1A1A\">93 %</text><rect x=\"558\" y=\"32\" width=\"30\" height=\"44\" fill=\"#CBD3CE\"/><rect x=\"588\" y=\"32\" width=\"12\" height=\"44\" fill=\"#3B7FB5\"/><text x=\"0\" y=\"120\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1A1A1A\">En novembre</text><rect x=\"0\" y=\"132\" width=\"168\" height=\"44\" fill=\"#D98A2B\"/><text x=\"84\" y=\"160\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1A1A1A\">28 %</text><rect x=\"168\" y=\"132\" width=\"90\" height=\"44\" fill=\"#CBD3CE\"/><text x=\"213\" y=\"160\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1A1A1A\">15 %</text><rect x=\"258\" y=\"132\" width=\"342\" height=\"44\" fill=\"#3B7FB5\"/><text x=\"429\" y=\"160\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#FFFFFF\">57 %</text><text x=\"600\" y=\"20\" text-anchor=\"end\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"13\" font-weight=\"500\" fill=\"#4B5563\">5 % stables, 2 % en hausse</text><rect x=\"0\" y=\"204\" width=\"14\" height=\"14\" rx=\"3\" fill=\"#D98A2B\"/><text x=\"22\" y=\"216\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"500\" fill=\"#4B5563\">Niveau en baisse</text><rect x=\"190\" y=\"204\" width=\"14\" height=\"14\" rx=\"3\" fill=\"#CBD3CE\"/><text x=\"212\" y=\"216\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"500\" fill=\"#4B5563\">Stable</text><rect x=\"310\" y=\"204\" width=\"14\" height=\"14\" rx=\"3\" fill=\"#3B7FB5\"/><text x=\"332\" y=\"216\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"14\" font-weight=\"500\" fill=\"#4B5563\">Niveau en hausse</text></svg>"
+     ],
+     "legende": "Part des points de mesure selon l'évolution du niveau, France. Deux mois différents de la même année : l'écart montre surtout la saison. Une hausse ne dit pas que le niveau est bon. Sources : BRGM, bulletins <a href=\"https://www.brgm.fr/sites/default/files/documents/2026-07/communique-nappes-eau-souterraine-2026-07-01-note.pdf\" target=\"_blank\" rel=\"noopener\">du 1er juillet</a> et <a href=\"https://www.brgm.fr/sites/default/files/documents/2026-12/communique-nappes-eau-souterraine-2026-12-01-note.pdf\" target=\"_blank\" rel=\"noopener\">du 1er décembre 2026</a>."
+    }
+   ]
+  },
+  {
+   "type": "deux",
+   "gauche": [
+    {
+     "type": "h2",
+     "texte": "Et pour une usine ?"
+    },
+    {
+     "type": "p",
+     "texte": "<strong>Le risque.</strong> Une nappe basse peut couper l'alimentation en eau et créer des conflits avec les autres usagers (<a href=\"https://www.brgm.fr/fr/actualite/dossier-thematique/eau-souterraine-secheresse-inondations-faq-questions-frequentes\" target=\"_blank\" rel=\"noopener\">BRGM</a>)."
+    },
+    {
+     "type": "p",
+     "texte": "<strong>La règle.</strong> En règle générale, pomper plus de 10 000 m³ par an dans une nappe demande une déclaration. À partir de 200 000 m³ par an, c'est une autorisation (<a href=\"https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/mars_2024_nomenclature_tableau_detaille_complete.pdf\" target=\"_blank\" rel=\"noopener\">DRIEAT, mars 2024</a>). Les nappes liées à une rivière et les zones en manque d'eau chronique suivent d'autres seuils."
+    },
+    {
+     "type": "p",
+     "texte": "<strong>La donnée à consulter.</strong> La banque publique ADES donne gratuitement les niveaux mesurés dans les ouvrages suivis (<a href=\"https://www.brgm.fr/fr/actualite/dossier-thematique/eau-souterraine-secheresse-inondations-faq-questions-frequentes\" target=\"_blank\" rel=\"noopener\">BRGM</a>)."
+    }
+   ],
+   "droite": [
+    {
+     "type": "h2",
+     "texte": "Ce que cela change pour un prêteur"
+    },
+    {
+     "type": "liste",
+     "items": [
+      "<strong>L'hiver annonce l'été.</strong> Le niveau de la nappe au début du printemps donne une première idée de l'été.",
+      "<strong>Un bon niveau ne suffit pas.</strong> Une nappe réactive peut être normale au printemps et basse en fin d'été.",
+      "<strong>Trois questions à poser.</strong> Dans quelle nappe pompe le site ? Est-elle réactive ou inertielle ? Le site a-t-il une autre source d'eau ?"
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "La réponse dépend de l'adresse du forage : c'est le principe de notre <a href=\"/methodologie.html\">méthodologie</a>."
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Quand se recharge une nappe phréatique ?",
+   "r": "En général du début de l'automne au début du printemps. La végétation est en sommeil et la pluie peut descendre. Si l'hiver est sec, la recharge est très faible (<a href=\"https://www.brgm.fr/fr/nappes-phreatiques-suivi-eau-souterraine\" target=\"_blank\" rel=\"noopener\">BRGM</a>)."
+  },
+  {
+   "q": "La pluie d'été recharge-t-elle les nappes ?",
+   "r": "Très peu, le plus souvent. Les plantes captent l'eau, et les orages ruissellent. De fortes pluies peuvent aider une nappe réactive, sans changer la tendance (<a href=\"https://www.brgm.fr/fr/actualite/dossier-thematique/eau-souterraine-secheresse-inondations-faq-questions-frequentes\" target=\"_blank\" rel=\"noopener\">BRGM</a>)."
+  },
+  {
+   "q": "Une nappe phréatique est-elle un lac souterrain ?",
+   "r": "Non. C'est de l'eau logée dans les pores ou les fissures d'une roche. On appelle nappe phréatique la première nappe rencontrée sous le sol (<a href=\"https://www.brgm.fr/fr/actualite/dossier-thematique/eau-souterraine-secheresse-inondations-faq-questions-frequentes\" target=\"_blank\" rel=\"noopener\">BRGM</a>)."
+  },
+  {
+   "q": "L'industrie utilise-t-elle beaucoup l'eau des nappes ?",
+   "r": "Environ 39 % de l'eau douce qu'elle prélève directement vient du sous-sol, le reste des rivières et des lacs. Ce chiffre de 2023, pour la France métropolitaine, compte aussi d'autres activités économiques, comme les golfs. La part change beaucoup d'un département à l'autre (<a href=\"https://www.statistiques.developpement-durable.gouv.fr/les-prelevements-deau-douce-par-usage-en-france-en-2023\" target=\"_blank\" rel=\"noopener\">calcul d'après le SDES</a>)."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "BRGM, « Nappes phréatiques : le suivi de l'eau souterraine »",
+   "url": "https://www.brgm.fr/fr/nappes-phreatiques-suivi-eau-souterraine"
+  },
+  {
+   "nom": "BRGM, « Eau souterraine, sécheresse et inondations : questions fréquentes »",
+   "url": "https://www.brgm.fr/fr/actualite/dossier-thematique/eau-souterraine-secheresse-inondations-faq-questions-frequentes"
+  },
+  {
+   "nom": "BRGM, bulletin de situation des nappes au 1er juillet 2026",
+   "url": "https://www.brgm.fr/sites/default/files/documents/2026-07/communique-nappes-eau-souterraine-2026-07-01-note.pdf"
+  },
+  {
+   "nom": "BRGM, bulletin de situation des nappes au 1er décembre 2026",
+   "url": "https://www.brgm.fr/sites/default/files/documents/2026-12/communique-nappes-eau-souterraine-2026-12-01-note.pdf"
+  },
+  {
+   "nom": "SDES, « Les prélèvements d'eau douce par usage en France en 2023 », juillet 2026",
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/les-prelevements-deau-douce-par-usage-en-france-en-2023"
+  },
+  {
+   "nom": "DRIEAT Île-de-France, nomenclature « eau », tableau détaillé, mars 2024",
+   "url": "https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/mars_2024_nomenclature_tableau_detaille_complete.pdf"
+  }
+ ],
+ "voir_aussi": [
+  "/methodologie.html",
+  "/glossaire.html",
+  "/encore.html"
+ ],
+ "faits": [
+  {
+   "url": "https://www.brgm.fr/fr/nappes-phreatiques-suivi-eau-souterraine",
+   "citation": "Elles se rechargent essentiellement en automne et en hiver"
+  },
+  {
+   "url": "https://www.brgm.fr/fr/nappes-phreatiques-suivi-eau-souterraine",
+   "citation": "Si l'hiver est sec, la recharge des nappes est très faible"
+  },
+  {
+   "url": "https://www.brgm.fr/fr/nappes-phreatiques-suivi-eau-souterraine",
+   "citation": "l'évaporation par la chaleur et par les plantes va utiliser toute l'eau qui pénètre dans la terre végétale"
+  },
+  {
+   "url": "https://www.brgm.fr/fr/nappes-phreatiques-suivi-eau-souterraine",
+   "citation": "Leur inertie, caractérisée par des écoulements lents, leur permet de conserver des niveaux peu dégradés à la sortie d'un hiver caractérisé par une recharge déficitaire"
+  },
+  {
+   "url": "https://www.brgm.fr/fr/actualite/dossier-thematique/eau-souterraine-secheresse-inondations-faq-questions-frequentes",
+   "citation": "Une nappe d’eau souterraine est l’eau contenue dans les pores ou les fractures ou fissures d’une roche saturée"
+  },
+  {
+   "url": "https://www.brgm.fr/fr/actualite/dossier-thematique/eau-souterraine-secheresse-inondations-faq-questions-frequentes",
+   "citation": "La première nappe rencontrée sous le sol est dite nappe phréatique"
+  },
+  {
+   "url": "https://www.brgm.fr/fr/actualite/dossier-thematique/eau-souterraine-secheresse-inondations-faq-questions-frequentes",
+   "citation": "réactives (dans des aquifères constitués de sables, graviers, calcaires karstiques, granites altérés)"
+  },
+  {
+   "url": "https://www.brgm.fr/fr/actualite/dossier-thematique/eau-souterraine-secheresse-inondations-faq-questions-frequentes",
+   "citation": "inertielles (dans des aquifères constitués de craie, calcaire non karstique, grès)"
+  },
+  {
+   "url": "https://www.brgm.fr/fr/actualite/dossier-thematique/eau-souterraine-secheresse-inondations-faq-questions-frequentes",
+   "citation": "Leur état de remplissage peut donc varier très rapidement au cours d’une même saison"
+  },
+  {
+   "url": "https://www.brgm.fr/fr/actualite/dossier-thematique/eau-souterraine-secheresse-inondations-faq-questions-frequentes",
+   "citation": "sans toutefois en modifier la tendance globale"
+  },
+  {
+   "url": "https://www.brgm.fr/fr/actualite/dossier-thematique/eau-souterraine-secheresse-inondations-faq-questions-frequentes",
+   "citation": "risque de rupture d’alimentation, conflits d’usage entre consommation d’eau potable, énergie, irrigation, industrie"
+  },
+  {
+   "url": "https://www.brgm.fr/fr/actualite/dossier-thematique/eau-souterraine-secheresse-inondations-faq-questions-frequentes",
+   "citation": "ADES est une banque de données sur les eaux souterraines qui est en accès libre et gratuit"
+  },
+  {
+   "url": "https://www.brgm.fr/sites/default/files/documents/2026-07/communique-nappes-eau-souterraine-2026-07-01-note.pdf",
+   "citation": "la vidange s’opère sur 93% des points d’observation, caractérisés par des niveaux en décroissance"
+  },
+  {
+   "url": "https://www.brgm.fr/sites/default/files/documents/2026-07/communique-nappes-eau-souterraine-2026-07-01-note.pdf",
+   "citation": "5% des points et sont à la hausse pour 2% d’entre eux"
+  },
+  {
+   "url": "https://www.brgm.fr/sites/default/files/documents/2026-12/communique-nappes-eau-souterraine-2026-12-01-note.pdf",
+   "citation": "la vidange s’opère encore sur 28% des points d’observation. Les niveaux sont stables pour 15% des points et sont à la hausse pour 57% d’entre eux"
+  },
+  {
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/les-prelevements-deau-douce-par-usage-en-france-en-2023",
+   "citation": "La proportion de recours aux eaux de surface dans ces prélèvements reste majoritaire au niveau national, autour de 61 %"
+  },
+  {
+   "url": "https://www.brgm.fr/fr/actualite/dossier-thematique/eau-souterraine-secheresse-inondations-faq-questions-frequentes",
+   "citation": "grâce à un abaissement des seuils de déclaration et d’autorisation de prélèvements"
+  },
+  {
+   "url": "https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/mars_2024_nomenclature_tableau_detaille_complete.pdf",
+   "citation": "Supérieur ou égal à 200 000 m³/an",
+   "page": 1
+  },
+  {
+   "url": "https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/mars_2024_nomenclature_tableau_detaille_complete.pdf",
+   "citation": "Supérieur à 10 000 m³/an mais inférieur à 200 000 m³/an",
+   "page": 1
+  }
+ ],
+ "calculs": [
+  {
+   "valeur": 39,
+   "formule": "100 - 61"
+  }
+ ]
+}

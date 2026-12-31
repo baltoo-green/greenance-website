@@ -27,6 +27,7 @@ Built first for banks (credit analysts, risk management, ESG and compliance team
 - [ENCORE: the database behind sector-level nature risk scoring](https://greenance.fr/encore.html)
 
 ## Articles (French)
+- [Nappe phréatique : comment elle se recharge, et ce que ça change pour une usine](https://greenance.fr/articles/nappe-phreatique-recharge-usine.html): Une nappe phréatique se remplit surtout en automne et en hiver, puis baisse jusqu'à l'automne. Ce que cela change pour une usine qui pompe dans son forage.
 - [Risque climat ou risque nature : quelle différence ?](https://greenance.fr/articles/risque-climat-ou-risque-nature.html): Le risque climat vient du réchauffement. Le risque nature vient de l'eau, des sols et du vivant qui se dégradent. La différence en un schéma et un exemple.
 - [Intégrer le risque nature dans l'analyse crédit : où l'écrire dans le dossier](https://greenance.fr/articles/integrer-risque-nature-analyse-credit.html): Prévisions, note interne, garanties, suivi : les 4 endroits du dossier où le risque nature entre dans l'analyse crédit, avec un exemple avant et après.
 - [ICPE : déclaration, enregistrement ou autorisation ?](https://greenance.fr/articles/icpe-declaration-enregistrement-autorisation.html): Une ICPE est un site classé selon le danger qu'il présente. Déclaration, enregistrement, autorisation : les trois régimes, leurs seuils et un exemple concret.
