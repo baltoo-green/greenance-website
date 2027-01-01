@@ -1,0 +1,270 @@
+{
+ "sujet": "lot-1/18",
+ "slug": "zone-repartition-eaux-zre",
+ "date": "2027-01-01",
+ "expression": "zone de répartition des eaux",
+ "rubrique": "Eau",
+ "title": "Zone de répartition des eaux (ZRE) : définition et effets",
+ "h1": "Zone de répartition des eaux (ZRE) : définition et effets sur un site",
+ "description": "Une zone de répartition des eaux manque d'eau de façon durable. Les seuils pour pomper y sont plus bas. Ce que cela change pour une usine et pour un prêteur.",
+ "reponse": "Une <strong>zone de répartition des eaux</strong>, ou ZRE, est un territoire où l'eau manque de façon durable par rapport aux besoins. L'État y surveille les pompages de plus près. <strong>Une petite pompe qui échappait aux seuils peut y demander une autorisation.</strong>",
+ "schema": {
+  "type": "schema",
+  "titre": "Pomper dans une nappe : les seuils avant et après classement",
+  "svg": [
+   "<svg viewBox=\"0 0 360 330\" role=\"img\" aria-label=\"Hors zone : autorisation dès 200 000 m³ par an, déclaration au-dessus de 10 000 m³ par an, aucune démarche de volume en dessous\" xmlns=\"http://www.w3.org/2000/svg\"><title>Hors zone : autorisation dès 200 000 m³ par an, déclaration au-dessus de 10 000 m³ par an, aucune démarche de volume en dessous</title><text x=\"180\" y=\"24\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#1A1A1A\">Hors zone</text><rect x=\"2\" y=\"44\" width=\"356\" height=\"86\" rx=\"12\" fill=\"#F8E3C8\" stroke=\"#D98A2B\" stroke-width=\"2\"/><text x=\"180\" y=\"81.0\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#1A1A1A\">Autorisation</text><text x=\"180\" y=\"106.0\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"500\" fill=\"#374151\">dès 200 000 m³ par an</text><rect x=\"2\" y=\"140\" width=\"356\" height=\"86\" rx=\"12\" fill=\"#D6E7F4\" stroke=\"#3B7FB5\" stroke-width=\"2\"/><text x=\"180\" y=\"177.0\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#1A1A1A\">Déclaration</text><text x=\"180\" y=\"202.0\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"500\" fill=\"#374151\">plus de 10 000 m³ par an</text><rect x=\"2\" y=\"236\" width=\"356\" height=\"86\" rx=\"12\" fill=\"#DDEEE2\" stroke=\"#5A9E6F\" stroke-width=\"2\"/><text x=\"180\" y=\"273.0\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#1A1A1A\">Sous les seuils</text><text x=\"180\" y=\"298.0\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"500\" fill=\"#374151\">jusqu’à 10 000 m³ par an</text></svg>",
+   "<svg viewBox=\"0 0 360 330\" role=\"img\" aria-label=\"En zone de répartition des eaux : autorisation dès 8 m³ par heure, déclaration en dessous de 8 m³ par heure\" xmlns=\"http://www.w3.org/2000/svg\"><title>En zone de répartition des eaux : autorisation dès 8 m³ par heure, déclaration en dessous de 8 m³ par heure</title><text x=\"180\" y=\"24\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#1A1A1A\">En zone (ZRE)</text><rect x=\"2\" y=\"44\" width=\"356\" height=\"182\" rx=\"12\" fill=\"#F8E3C8\" stroke=\"#D98A2B\" stroke-width=\"2\"/><text x=\"180\" y=\"129.0\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#1A1A1A\">Autorisation</text><text x=\"180\" y=\"154.0\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"500\" fill=\"#374151\">dès 8 m³ par heure</text><rect x=\"2\" y=\"236\" width=\"356\" height=\"86\" rx=\"12\" fill=\"#D6E7F4\" stroke=\"#3B7FB5\" stroke-width=\"2\"/><text x=\"180\" y=\"273.0\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#1A1A1A\">Déclaration</text><text x=\"180\" y=\"298.0\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"500\" fill=\"#374151\">moins de 8 m³ par heure</text></svg>"
+  ],
+  "legende": "Règles de la loi sur l'eau au 1er mars 2024, hors usages domestiques. Les nappes liées à une rivière ont d'autres seuils hors zone. Source : <a href=\"https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/mars_2024_nomenclature_tableau_detaille_complete.pdf\" target=\"_blank\" rel=\"noopener\">DRIEAT, rubriques 1.1.2.0 et 1.3.1.0</a>."
+ },
+ "blocs": [
+  {
+   "type": "h2",
+   "texte": "Classement ou sécheresse : ne pas confondre"
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "",
+    "Zone de répartition des eaux",
+    "Arrêté sécheresse"
+   ],
+   "lignes": [
+    [
+     "Le problème",
+     "Un manque d'eau durable",
+     "Un épisode de sécheresse"
+    ],
+    [
+     "La durée",
+     "Jusqu'au retour durable à l'équilibre",
+     "Limitée, fixée par l'arrêté"
+    ],
+    [
+     "L'effet",
+     "Des seuils plus bas pour pomper",
+     "Des usages réduits ou interdits"
+    ]
+   ]
+  },
+  {
+   "type": "deux",
+   "gauche": [
+    {
+     "type": "exemple",
+     "titre": "L'exemple de l'usine qui s'agrandit",
+     "textes": [
+      "Une usine, imaginée pour l'exemple, ajoute un atelier. Elle veut pomper dans une nappe, avec une seule pompe de 8 m³ par heure. En 1 250 heures de marche, elle atteint 10 000 m³ dans l'année.",
+      "Hors zone, ce volume ne dépasse pas le seuil de déclaration. Si la nappe est classée, la même pompe demande une autorisation. <strong>Le projet n'a pas changé, l'adresse si.</strong>"
+     ]
+    }
+   ],
+   "droite": [
+    {
+     "type": "schema",
+     "titre": "La redevance aussi commence plus tôt",
+     "svg": [
+      "<svg viewBox=\"0 0 620 160\" role=\"img\" aria-label=\"Volume annuel à partir duquel la redevance est due : plus de 10 000 m³ hors zone, plus de 7 000 m³ en zone de répartition des eaux\" xmlns=\"http://www.w3.org/2000/svg\"><title>Volume annuel à partir duquel la redevance est due : plus de 10 000 m³ hors zone, plus de 7 000 m³ en zone de répartition des eaux</title><text x=\"0\" y=\"18\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1A1A1A\">Hors zone</text><rect x=\"0\" y=\"30\" width=\"450\" height=\"34\" rx=\"6\" fill=\"#3B7FB5\"/><text x=\"462\" y=\"53\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1A1A1A\">10 000 m³ par an</text><text x=\"0\" y=\"98\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1A1A1A\">En zone (ZRE)</text><rect x=\"0\" y=\"110\" width=\"315\" height=\"34\" rx=\"6\" fill=\"#D98A2B\"/><text x=\"327\" y=\"133\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1A1A1A\">7 000 m³ par an</text></svg>"
+     ],
+     "legende": "Volume prélevé au-delà duquel la redevance est due, en France. Source : <a href=\"https://www.eaufrance.fr/sites/default/files/2024-02/memO_n4_VF_web.pdf\" target=\"_blank\" rel=\"noopener\">Eaufrance, mémO n° 4, février 2024</a>."
+    }
+   ]
+  },
+  {
+   "type": "deux",
+   "gauche": [
+    {
+     "type": "h2",
+     "texte": "Et pour une usine ?"
+    },
+    {
+     "type": "p",
+     "texte": "<strong>Le risque.</strong> L'administration peut plus facilement s'opposer à un nouveau pompage. Le classement protège aussi les usages déjà en place (<a href=\"https://www.rhone-mediterranee.eaufrance.fr/sites/sierm/files/content/migrate_documents/20170614-RAP-CadrageClassementZre-V02.pdf\" target=\"_blank\" rel=\"noopener\">DREAL de bassin Rhône-Méditerranée, 2017</a>)."
+    },
+    {
+     "type": "p",
+     "texte": "<strong>La donnée à consulter.</strong> L'arrêté du préfet de département donne la liste des communes. La <a href=\"https://www.data.gouv.fr/datasets/zones-de-repartition-des-eaux-zre-metropole\" target=\"_blank\" rel=\"noopener\">carte nationale</a> est en accès libre."
+    },
+    {
+     "type": "p",
+     "texte": "<strong>Le piège.</strong> Une commune classée ne l'est pas pour toutes ses eaux. Le classement vise une rivière ou une nappe précise. Pour une nappe, l'arrêté indique la profondeur concernée (<a href=\"https://www.rhone-mediterranee.eaufrance.fr/sites/sierm/files/content/migrate_documents/20170614-RAP-CadrageClassementZre-V02.pdf\" target=\"_blank\" rel=\"noopener\">même source</a>)."
+    }
+   ],
+   "droite": [
+    {
+     "type": "h2",
+     "texte": "Ce que cela change pour un prêteur"
+    },
+    {
+     "type": "liste",
+     "items": [
+      "<strong>Un projet peut attendre son eau.</strong> Si le plan de financement suppose de pomper plus, l'autorisation devient une pièce du dossier.",
+      "<strong>Le classement ne dit pas tout.</strong> Il reconnaît un déséquilibre, mais ne mesure pas la tension du moment (<a href=\"https://www.data.gouv.fr/datasets/donnee-zones-de-repartition-des-eaux-grand-est\" target=\"_blank\" rel=\"noopener\">DREAL Grand Est</a>).",
+      "<strong>Trois questions à poser.</strong> Dans quelle eau pompe le site ? Cette eau est-elle classée ? L'autorisation couvre-t-elle le projet ?"
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Tout dépend du point de pompage, pas du siège : c'est le principe de notre <a href=\"/methodologie.html\">méthodologie</a>."
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Comment savoir si ma commune est en ZRE ?",
+   "r": "Cherchez l'arrêté du préfet de votre département : il donne la liste des communes concernées (<a href=\"https://www.rhone-mediterranee.eaufrance.fr/sites/sierm/files/content/migrate_documents/20170614-RAP-CadrageClassementZre-V02.pdf\" target=\"_blank\" rel=\"noopener\">DREAL de bassin Rhône-Méditerranée</a>). Vérifiez ensuite quelle rivière ou quelle nappe est visée."
+  },
+  {
+   "q": "Peut-on encore pomper dans une ZRE ?",
+   "r": "Oui, avec une autorisation ou une déclaration. Un nouveau pompage peut toutefois être refusé. En Loire-Bretagne, tant que le volume d'eau disponible n'est pas fixé, aucun nouveau prélèvement ne peut être autorisé en période de basses eaux, sauf motif d'intérêt général (<a href=\"https://www.pays-de-la-loire.developpement-durable.gouv.fr/IMG/pdf/annexe_2_20200505_zre_incidence.pdf\" target=\"_blank\" rel=\"noopener\">DREAL Pays de la Loire, 2020</a>)."
+  },
+  {
+   "q": "Un particulier est-il concerné par la ZRE ?",
+   "r": "En général non. Les prélèvements domestiques de moins de 1 000 m³ par an échappent à ces seuils (<a href=\"https://www.rhone-mediterranee.eaufrance.fr/sites/sierm/files/content/migrate_documents/20170614-RAP-CadrageClassementZre-V02.pdf\" target=\"_blank\" rel=\"noopener\">DREAL de bassin Rhône-Méditerranée</a>)."
+  },
+  {
+   "q": "Une ZRE peut-elle être supprimée ?",
+   "r": "Oui, après un retour durable à l'équilibre. Dans le bassin Rhône-Méditerranée, il faut le constater pendant au moins 5 ans, ou 10 ans pour les nappes lentes (<a href=\"https://www.rhone-mediterranee.eaufrance.fr/sites/sierm/files/content/migrate_documents/20170614-RAP-CadrageClassementZre-V02.pdf\" target=\"_blank\" rel=\"noopener\">DREAL de bassin, 2017</a>)."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "DRIEAT Île-de-France, « Nomenclature eau au 1er mars 2024 », article R. 214-1 du code de l'environnement",
+   "url": "https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/mars_2024_nomenclature_tableau_detaille_complete.pdf"
+  },
+  {
+   "nom": "Eaufrance, mémO n° 4 sur les prélèvements d'eau, février 2024",
+   "url": "https://www.eaufrance.fr/sites/default/files/2024-02/memO_n4_VF_web.pdf"
+  },
+  {
+   "nom": "DREAL de bassin Rhône-Méditerranée, « Classement en zone de répartition des eaux », juin 2017",
+   "url": "https://www.rhone-mediterranee.eaufrance.fr/sites/sierm/files/content/migrate_documents/20170614-RAP-CadrageClassementZre-V02.pdf"
+  },
+  {
+   "nom": "DREAL Pays de la Loire, « Incidences du classement en zone de répartition des eaux », 2020",
+   "url": "https://www.pays-de-la-loire.developpement-durable.gouv.fr/IMG/pdf/annexe_2_20200505_zre_incidence.pdf"
+  },
+  {
+   "nom": "DREAL Grand Est, « Zones de répartition des eaux », data.gouv.fr",
+   "url": "https://www.data.gouv.fr/datasets/donnee-zones-de-repartition-des-eaux-grand-est"
+  },
+  {
+   "nom": "Système d'information sur l'eau, « Zones de répartition des eaux (ZRE) - Métropole », data.gouv.fr",
+   "url": "https://www.data.gouv.fr/datasets/zones-de-repartition-des-eaux-zre-metropole"
+  },
+  {
+   "nom": "Ministère de la Transition écologique, « Origine et gestion de la sécheresse »",
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/origine-gestion-secheresse"
+  }
+ ],
+ "voir_aussi": [
+  "/methodologie.html",
+  "/glossaire.html",
+  "/encore.html"
+ ],
+ "faits": [
+  {
+   "url": "https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/mars_2024_nomenclature_tableau_detaille_complete.pdf",
+   "citation": "1° Supérieur ou égal à 200 000 m³/an"
+  },
+  {
+   "url": "https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/mars_2024_nomenclature_tableau_detaille_complete.pdf",
+   "citation": "2° Supérieur à 10 000 m³/an mais inférieur à 200 000 m³/an"
+  },
+  {
+   "url": "https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/mars_2024_nomenclature_tableau_detaille_complete.pdf",
+   "citation": "1° Capacité supérieure ou égale à 8 m³/h"
+  },
+  {
+   "url": "https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/mars_2024_nomenclature_tableau_detaille_complete.pdf",
+   "citation": "2° Dans les autres cas"
+  },
+  {
+   "url": "https://www.eaufrance.fr/sites/default/files/2024-02/memO_n4_VF_web.pdf",
+   "citation": "supérieur à 10 000 m³/an ou supérieur à 7 000 m³/an dans les zones dites de répartition des eaux"
+  },
+  {
+   "url": "https://www.eaufrance.fr/sites/default/files/2024-02/memO_n4_VF_web.pdf",
+   "citation": "est durablement installé : les zones de répartition des eaux (ZRE)"
+  },
+  {
+   "url": "https://www.eaufrance.fr/sites/default/files/2024-02/memO_n4_VF_web.pdf",
+   "citation": "constat d’un retour durable à l’équilibre quantitatif"
+  },
+  {
+   "url": "https://www.rhone-mediterranee.eaufrance.fr/sites/sierm/files/content/migrate_documents/20170614-RAP-CadrageClassementZre-V02.pdf",
+   "citation": "zone présentant une insuffisance autre qu’exceptionnelle des ressources en eau par rapport aux besoins"
+  },
+  {
+   "url": "https://www.rhone-mediterranee.eaufrance.fr/sites/sierm/files/content/migrate_documents/20170614-RAP-CadrageClassementZre-V02.pdf",
+   "citation": "soumis à autorisation (supérieur ou égal à 8 m3/h) ou déclaration (inférieur à 8 m3/h)"
+  },
+  {
+   "url": "https://www.rhone-mediterranee.eaufrance.fr/sites/sierm/files/content/migrate_documents/20170614-RAP-CadrageClassementZre-V02.pdf",
+   "citation": "contribue à sécuriser les usages déjà en place en renforçant les possibilités d’opposition de l’administration face aux nouvelles demandes"
+  },
+  {
+   "url": "https://www.rhone-mediterranee.eaufrance.fr/sites/sierm/files/content/migrate_documents/20170614-RAP-CadrageClassementZre-V02.pdf",
+   "citation": "Le préfet de département constate ensuite par arrêté la liste des communes concernées"
+  },
+  {
+   "url": "https://www.rhone-mediterranee.eaufrance.fr/sites/sierm/files/content/migrate_documents/20170614-RAP-CadrageClassementZre-V02.pdf",
+   "citation": "pour chaque commune est précisée la profondeur ou la cote en dessous de laquelle les dispositions relatives à la ZRE deviennent applicables"
+  },
+  {
+   "url": "https://www.rhone-mediterranee.eaufrance.fr/sites/sierm/files/content/migrate_documents/20170614-RAP-CadrageClassementZre-V02.pdf",
+   "citation": "la ZRE s’appliquant uniquement sur la masse d’eau visée"
+  },
+  {
+   "url": "https://www.rhone-mediterranee.eaufrance.fr/sites/sierm/files/content/migrate_documents/20170614-RAP-CadrageClassementZre-V02.pdf",
+   "citation": "une période minimale de 5 ans à partir de la mise en place des mesures du PGRE"
+  },
+  {
+   "url": "https://www.rhone-mediterranee.eaufrance.fr/sites/sierm/files/content/migrate_documents/20170614-RAP-CadrageClassementZre-V02.pdf",
+   "citation": "une période minimale de 10 ans pour les systèmes hydrogéologiques à dynamique lente"
+  },
+  {
+   "url": "https://www.rhone-mediterranee.eaufrance.fr/sites/sierm/files/content/migrate_documents/20170614-RAP-CadrageClassementZre-V02.pdf",
+   "citation": "des prélèvements réputés domestiques inférieurs à 1000 m"
+  },
+  {
+   "url": "https://www.pays-de-la-loire.developpement-durable.gouv.fr/IMG/pdf/annexe_2_20200505_zre_incidence.pdf",
+   "citation": "1000 m3/an (prélèvement domestique)"
+  },
+  {
+   "url": "https://www.pays-de-la-loire.developpement-durable.gouv.fr/IMG/pdf/annexe_2_20200505_zre_incidence.pdf",
+   "citation": "en l’absence d’identification du volume prélevable, aucun nouveau prélèvement ne peut être"
+  },
+  {
+   "url": "https://www.pays-de-la-loire.developpement-durable.gouv.fr/IMG/pdf/annexe_2_20200505_zre_incidence.pdf",
+   "citation": "autorisé en étiage, sauf pour motif d’intérêt général"
+  },
+  {
+   "url": "https://www.data.gouv.fr/datasets/donnee-zones-de-repartition-des-eaux-grand-est",
+   "citation": "ne permet pas de caractériser à elle seule l'état actuel de la ressource en eau ni l'intensité des tensions observées"
+  },
+  {
+   "url": "https://www.data.gouv.fr/datasets/zones-de-repartition-des-eaux-zre-metropole",
+   "citation": "L'arrêté pris par les préfets de département concernés traduit la ZRE en une liste de communes"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/origine-gestion-secheresse",
+   "citation": "Les arrêtés sécheresse ne peuvent être prescrits que pour une durée limitée, sur un périmètre déterminé."
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/origine-gestion-secheresse",
+   "citation": "Les niveaux d’alerte et d’alerte renforcée exigent de réduire tous les prélèvements"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/origine-gestion-secheresse",
+   "citation": "Le niveau de crise déclenche des interdictions"
+  }
+ ],
+ "calculs": [
+  {
+   "valeur": 1250,
+   "formule": "10000 / 8"
+  }
+ ]
+}
