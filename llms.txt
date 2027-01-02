@@ -27,6 +27,7 @@ Built first for banks (credit analysts, risk management, ESG and compliance team
 - [ENCORE: the database behind sector-level nature risk scoring](https://greenance.fr/encore.html)
 
 ## Articles (French)
+- [SDAGE ou SAGE : quelle différence ?](https://greenance.fr/articles/sdage-ou-sage-difference.html): Le SDAGE fixe le cap pour un grand bassin. Le SAGE l'adapte à une rivière ou à une nappe, avec des règles strictes. Ce que cela change pour un site industriel.
 - [Zone de répartition des eaux (ZRE) : définition et effets sur un site](https://greenance.fr/articles/zone-repartition-eaux-zre.html): Une zone de répartition des eaux manque d'eau de façon durable. Les seuils pour pomper y sont plus bas. Ce que cela change pour une usine et pour un prêteur.
 - [Nappe phréatique : comment elle se recharge, et ce que ça change pour une usine](https://greenance.fr/articles/nappe-phreatique-recharge-usine.html): Une nappe phréatique se remplit surtout en automne et en hiver, puis baisse jusqu'à l'automne. Ce que cela change pour une usine qui pompe dans son forage.
 - [Risque climat ou risque nature : quelle différence ?](https://greenance.fr/articles/risque-climat-ou-risque-nature.html): Le risque climat vient du réchauffement. Le risque nature vient de l'eau, des sols et du vivant qui se dégradent. La différence en un schéma et un exemple.

@@ -1,0 +1,251 @@
+{
+ "sujet": "lot-1/19",
+ "slug": "sdage-ou-sage-difference",
+ "date": "2027-01-02",
+ "expression": "sdage",
+ "rubrique": "Eau",
+ "title": "SDAGE ou SAGE : quelle différence pour une usine ?",
+ "h1": "SDAGE ou SAGE : quelle différence ?",
+ "description": "Le SDAGE fixe le cap pour un grand bassin. Le SAGE l'adapte à une rivière ou à une nappe, avec des règles strictes. Ce que cela change pour un site industriel.",
+ "reponse": "Ce sont deux plans publics pour gérer l'eau. Le <strong>SDAGE</strong> fixe le cap pour un grand bassin. Le <strong>SAGE</strong> l'adapte à une rivière ou à une nappe. <strong>Le SAGE peut contenir des règles strictes, capables de bloquer un forage.</strong>",
+ "schema": {
+  "type": "schema",
+  "titre": "Deux plans, l'un dans l'autre",
+  "svg": [
+   "<svg viewBox=\"0 0 620 330\" role=\"img\" aria-label=\"Le SDAGE couvre un grand bassin. Le SAGE, plus petit, est à l’intérieur : il couvre une rivière ou une nappe. L’usine est dans les deux.\" xmlns=\"http://www.w3.org/2000/svg\"><title>Le SDAGE couvre un grand bassin. Le SAGE, plus petit, est à l’intérieur : il couvre une rivière ou une nappe. L’usine est dans les deux.</title><rect x=\"2\" y=\"2\" width=\"616\" height=\"326\" rx=\"18\" fill=\"#D6E7F4\" stroke=\"#3B7FB5\" stroke-width=\"2\"/><text x=\"310\" y=\"38\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#1A1A1A\">SDAGE : un grand bassin</text><text x=\"310\" y=\"64\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"500\" fill=\"#374151\">Il fixe le cap pour 6 ans</text><rect x=\"90\" y=\"88\" width=\"440\" height=\"216\" rx=\"16\" fill=\"#DDEEE2\" stroke=\"#5A9E6F\" stroke-width=\"2\"/><text x=\"310\" y=\"124\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#1A1A1A\">SAGE : une rivière ou une nappe</text><text x=\"310\" y=\"150\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"500\" fill=\"#374151\">Il adapte le cap et peut écrire des règles</text><path d=\"M262 276V226L290 242V226L318 242V200H340V276Z\" fill=\"#D98A2B\"/><text x=\"356\" y=\"262\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#1A1A1A\">L’usine</text></svg>"
+  ],
+  "legende": "Schéma de principe. Source : <a href=\"https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/guide_sage_2025_vf.pdf\" target=\"_blank\" rel=\"noopener\">ministère chargé de l’écologie, guide SAGE, août 2025</a>."
+ },
+ "blocs": [
+  {
+   "type": "h2",
+   "texte": "Le cap et la règle locale"
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "",
+    "SDAGE",
+    "SAGE"
+   ],
+   "lignes": [
+    [
+     "Le nom complet",
+     "Schéma directeur d'aménagement et de gestion des eaux",
+     "Schéma d'aménagement et de gestion des eaux"
+    ],
+    [
+     "Qui l'écrit",
+     "<a href=\"https://www.ecologie.gouv.fr/politiques-publiques/gestion-leau-france\" target=\"_blank\" rel=\"noopener\">Le comité de bassin</a>",
+     "Une commission locale de l'eau"
+    ],
+    [
+     "Sa force",
+     "Ne pas le contredire : il reste une marge",
+     "Son règlement se respecte à la lettre"
+    ]
+   ]
+  },
+  {
+   "type": "deux",
+   "gauche": [
+    {
+     "type": "exemple",
+     "titre": "L'exemple du forage dans la plaine de Valence",
+     "textes": [
+      "Une usine, imaginée pour l'exemple, veut pomper dans la molasse, une nappe souterraine de la Drôme. Cette nappe sert surtout à l'eau potable.",
+      "Le SAGE local, approuvé en 2019, a tranché. Sous une partie de la plaine, sa règle n° 7 interdit les nouveaux prélèvements soumis à la loi sur l'eau ou au régime des installations classées (<a href=\"https://rhone-mediterranee.eaufrance.fr/sites/sierm/files/content/2021-11/20191223_SAGE_BDPV_REGLEMENT.pdf\" target=\"_blank\" rel=\"noopener\">règlement du SAGE</a>).",
+      "L'eau potable collective fait exception, pas l'usine. <strong>La règle qui bloque le projet est locale.</strong>"
+     ]
+    }
+   ],
+   "droite": [
+    {
+     "type": "schema",
+     "titre": "Il n'y a pas de SAGE partout",
+     "svg": [
+      "<svg viewBox=\"0 0 620 190\" role=\"img\" aria-label=\"En 2025, 56 % du territoire français est couvert par un SAGE et 44 % ne l’est pas\" xmlns=\"http://www.w3.org/2000/svg\"><title>En 2025, 56 % du territoire français est couvert par un SAGE et 44 % ne l’est pas</title><text x=\"0\" y=\"22\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1A1A1A\">Avec un SAGE</text><rect x=\"0\" y=\"34\" width=\"280\" height=\"40\" rx=\"6\" fill=\"#5A9E6F\"/><text x=\"294\" y=\"61\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#1A1A1A\">56 %</text><text x=\"0\" y=\"116\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1A1A1A\">Sans SAGE</text><rect x=\"0\" y=\"128\" width=\"220\" height=\"40\" rx=\"6\" fill=\"#9CA3AF\"/><text x=\"234\" y=\"155\" text-anchor=\"start\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#1A1A1A\">44 %</text></svg>"
+     ],
+     "legende": "Part du territoire français en 2025, pour 204 SAGE. La France compte 12 bassins, chacun avec son SDAGE. Source : <a href=\"https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/guide_sage_2025_vf.pdf\" target=\"_blank\" rel=\"noopener\">guide SAGE, août 2025</a>."
+    }
+   ]
+  },
+  {
+   "type": "deux",
+   "gauche": [
+    {
+     "type": "h2",
+     "texte": "Et pour une usine ?"
+    },
+    {
+     "type": "p",
+     "texte": "<strong>Le risque.</strong> Un projet contraire au règlement du SAGE se voit refuser son autorisation (<a href=\"https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/guide_sage_2025_vf.pdf\" target=\"_blank\" rel=\"noopener\">guide SAGE</a>). Les règles peuvent même viser des projets trop petits pour une déclaration."
+    },
+    {
+     "type": "p",
+     "texte": "<strong>La donnée à consulter.</strong> Les contours des SAGE sont <a href=\"https://www.data.gouv.fr/datasets/66719e12735d9874a8a76314\" target=\"_blank\" rel=\"noopener\">en accès libre</a>. Le site public Gest'eau donne ensuite le règlement de chacun."
+    },
+    {
+     "type": "p",
+     "texte": "<strong>Le piège.</strong> Un SAGE a deux parties. Le plan d'aménagement laisse une marge. Le règlement n'en laisse pas : c'est lui qu'il faut lire en premier."
+    }
+   ],
+   "droite": [
+    {
+     "type": "h2",
+     "texte": "Ce que cela change pour un prêteur"
+    },
+    {
+     "type": "liste",
+     "items": [
+      "<strong>Un projet peut dépendre d'une règle locale.</strong> Deux usines identiques, dans deux vallées, peuvent avoir des droits à l'eau différents.",
+      "<strong>Une autorisation ancienne peut bouger.</strong> Elle doit être rendue compatible avec le plan d'aménagement du SAGE, dans le délai qu'il fixe (<a href=\"https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/guide_sage_2025_vf.pdf\" target=\"_blank\" rel=\"noopener\">guide SAGE</a>).",
+      "<strong>Trois questions à poser.</strong> Le site est-il dans un SAGE ? Son règlement limite-t-il les pompages ? Le SAGE est-il en révision ?"
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Tout part du lieu de pompage, pas du siège : c'est le principe de notre <a href=\"/methodologie.html\">méthodologie</a>."
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Que veulent dire SDAGE et SAGE ?",
+   "r": "SDAGE : schéma directeur d'aménagement et de gestion des eaux. SAGE : schéma d'aménagement et de gestion des eaux. Le mot « directeur » signale le plan du grand bassin."
+  },
+  {
+   "q": "Le SAGE doit-il respecter le SDAGE ?",
+   "r": "Oui. Il doit être compatible avec lui. Quand un nouveau SDAGE est approuvé, le SAGE a 3 ans pour s'adapter (<a href=\"https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/guide-sdage-sage-vdef.pdf\" target=\"_blank\" rel=\"noopener\">DRIEAT, 2022</a>)."
+  },
+  {
+   "q": "Le SAGE est-il obligatoire ?",
+   "r": "Le plus souvent, c'est une démarche volontaire des acteurs locaux. Mais les SDAGE peuvent en demander : 24 SAGE ont été jugés nécessaires pour la période 2022-2027 (<a href=\"https://www.data.gouv.fr/datasets/66719e12735d9874a8a76314\" target=\"_blank\" rel=\"noopener\">data.gouv.fr</a>)."
+  },
+  {
+   "q": "Que risque-t-on si on ne respecte pas un SAGE ?",
+   "r": "Le non-respect de certaines règles du SAGE est puni d'une amende, celle des contraventions de 5e classe. Les travaux ou l'exploitation peuvent aussi être suspendus (<a href=\"https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/guide_sage_2025_vf.pdf\" target=\"_blank\" rel=\"noopener\">guide SAGE, août 2025</a>)."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Ministère chargé de l'écologie, « Guide d'aide à la rédaction et à la mise en œuvre des SAGE », août 2025",
+   "url": "https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/guide_sage_2025_vf.pdf"
+  },
+  {
+   "nom": "DRIEAT Île-de-France, guide sur la compatibilité des SAGE avec le SDAGE Seine-Normandie, avril 2022",
+   "url": "https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/guide-sdage-sage-vdef.pdf"
+  },
+  {
+   "nom": "Commission locale de l'eau, règlement du SAGE Bas Dauphiné Plaine de Valence, décembre 2019",
+   "url": "https://rhone-mediterranee.eaufrance.fr/sites/sierm/files/content/2021-11/20191223_SAGE_BDPV_REGLEMENT.pdf"
+  },
+  {
+   "nom": "Agence de l'eau Seine-Normandie, « Schémas d'aménagement et de gestion de l'eau (SAGE) », data.gouv.fr",
+   "url": "https://www.data.gouv.fr/datasets/66719e12735d9874a8a76314"
+  },
+  {
+   "nom": "Ministère de la Transition écologique, « Gestion de l'eau en France »",
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/gestion-leau-france"
+  }
+ ],
+ "voir_aussi": [
+  "/methodologie.html",
+  "/glossaire.html",
+  "/encore.html"
+ ],
+ "faits": [
+  {
+   "url": "https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/guide_sage_2025_vf.pdf",
+   "citation": "se décline à l’échelle des 12 bassins hydrographiques français",
+   "page": 9
+  },
+  {
+   "url": "https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/guide_sage_2025_vf.pdf",
+   "citation": "durée de 6 ans, les orientations et les actions opérationnelles à mettre en œuvre",
+   "page": 9
+  },
+  {
+   "url": "https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/guide_sage_2025_vf.pdf",
+   "citation": "à l’échelle d’un bassin versant ou d’une nappe phréatique, le SAGE décline les objectifs du SDAGE",
+   "page": 9
+  },
+  {
+   "url": "https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/guide_sage_2025_vf.pdf",
+   "citation": "En 2025, le territoire français est couvert à 56 % par 204 SAGE",
+   "page": 9
+  },
+  {
+   "url": "https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/guide_sage_2025_vf.pdf",
+   "citation": "La gouvernance de chaque SAGE est assurée par une commission locale de l’eau",
+   "page": 9
+  },
+  {
+   "url": "https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/guide_sage_2025_vf.pdf",
+   "citation": "à l’inverse de la notion de compatibilité qui laisse une marge de manœuvre à la décision administrative"
+  },
+  {
+   "url": "https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/guide_sage_2025_vf.pdf",
+   "citation": "il est également possible de fixer des règles de SAGE allant sous les seuils IOTA"
+  },
+  {
+   "url": "https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/guide_sage_2025_vf.pdf",
+   "citation": "La conformité exige le respect strict de la règle"
+  },
+  {
+   "url": "https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/guide_sage_2025_vf.pdf",
+   "citation": "doivent être rendus compatibles avec le PAGD et ses documents cartographiques dans les délais qu’il fixe"
+  },
+  {
+   "url": "https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/guide_sage_2025_vf.pdf",
+   "citation": "Est puni de l'amende prévue pour les contraventions de la 5ème classe"
+  },
+  {
+   "url": "https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/guide_sage_2025_vf.pdf",
+   "citation": "la suspension des travaux ou de l’exploitation"
+  },
+  {
+   "url": "https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/guide-sdage-sage-vdef.pdf",
+   "citation": "Les SAGE doivent être compatibles ou rendus compatibles avec le SDAGE dans un délai de 3 ans"
+  },
+  {
+   "url": "https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/guide_sage_2025_vf.pdf",
+   "citation": "Le non-respect du règlement de SAGE entraîne un refus de demande d’autorisation"
+  },
+  {
+   "url": "https://rhone-mediterranee.eaufrance.fr/sites/sierm/files/content/2021-11/20191223_SAGE_BDPV_REGLEMENT.pdf",
+   "citation": "Dans la molasse sous couverture des alluvions de la plaine de Valence, sont interdits les nouveaux prélèvements relevant des nomenclatures des IOTA et ICPE"
+  },
+  {
+   "url": "https://rhone-mediterranee.eaufrance.fr/sites/sierm/files/content/2021-11/20191223_SAGE_BDPV_REGLEMENT.pdf",
+   "citation": "La nappe de la molasse est majoritairement utilisée pour l’usage AEP"
+  },
+  {
+   "url": "https://rhone-mediterranee.eaufrance.fr/sites/sierm/files/content/2021-11/20191223_SAGE_BDPV_REGLEMENT.pdf",
+   "citation": "aux nouveaux prélèvements destinés à l’AEP collective"
+  },
+  {
+   "url": "https://www.data.gouv.fr/datasets/66719e12735d9874a8a76314",
+   "citation": "24 SAGE ont été identifiés comme nécessaires par les SDAGE approuvés en 2022 (période 2022-2027)"
+  },
+  {
+   "url": "https://www.data.gouv.fr/datasets/66719e12735d9874a8a76314",
+   "citation": "Il repose sur une démarche volontaire de concertation avec les acteurs locaux"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/gestion-leau-france",
+   "citation": "est élaboré pour chacun des bassins hydrographiques"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/gestion-leau-france",
+   "citation": "L’élaboration de ces schémas est l’œuvre des comités de bassin"
+  }
+ ],
+ "calculs": [
+  {
+   "valeur": 44,
+   "formule": "100 - 56"
+  }
+ ]
+}
